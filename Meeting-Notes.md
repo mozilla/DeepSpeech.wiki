@@ -7,6 +7,8 @@
   * Working on Mycroft partnership (1-2 more devs + contributions to Common Voice)
   * PC Mag covered Common Voice "[Mozilla Asks Everyone to Donate Their Voice](http://uk.pcmag.com/news/90310/mozilla-asks-everyone-to-donate-their-voice)"
   * Common Voice getting 14k contributions per day
+  * RiseML porting code to Google Cloud
+  * RiseML creating blog post on distributed Deep Speech
 
 * **Future work**
   * **Kelly** Text To Speech & [Automatic Summarization](https://github.com/mozilla/automatic-summarization/wiki)  
