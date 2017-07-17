@@ -16,7 +16,7 @@
   * **Kelly** NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
 
 * Future work
-  * **Kelly** Text To Speech & Automatic Summarization  
+  * **Kelly** Text To Speech & [Automatic Summarization](https://github.com/mozilla/automatic-summarization/wiki)  
   * **Anurag** DeepCompression
 
 ***
