@@ -22,4 +22,8 @@
   * **Kelly** NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
   * **Alexandre** Getting RNN and tfcompile happy together
 
+* **TODO**
+
+  * Look into getting Nanshu access to the Berlin cluster [Kelly]
+
 ***
