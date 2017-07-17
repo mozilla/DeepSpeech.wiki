@@ -18,5 +18,6 @@
   * **Anurag** Benchmarking[[1](https://github.com/mozilla/DeepSpeech/issues/375)][[2](https://github.com/mozilla/DeepSpeech/issues/373)][[3](https://github.com/mozilla/DeepSpeech/issues/364)][[4](https://github.com/mozilla/DeepSpeech/issues/362)][[5](https://github.com/mozilla/DeepSpeech/issues/360)]... + Early Stopping
   * **Nanshu** VoxForge Importer][6](https://github.com/mozilla/DeepSpeech/pull/716)]
   * **Kelly** NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+  * **Alexandre** Getting RNN and tfcompile happy together
 
 ***
