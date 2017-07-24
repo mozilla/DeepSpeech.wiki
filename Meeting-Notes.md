@@ -1,5 +1,24 @@
 # DeepSpeech Weekly
 
+## Agenda (24/7/2017)
+* **Announcements**
+  * Working on Mycroft partnership (1-2 more devs + contributions to Common Voice) meeting tomorrow
+  * Common Voice getting 20k-40k contributions per day
+  * RiseML created blog post on distributed Deep Speech but hasn't made it public yet
+  * European Language Resource Association interested in partnering on Common Voice
+  * Tons of [Common Voice pres](https://www.google.de/search?q=%22Common+Voice%22&client=firefox-b&source=lnms&tbm=nws&sa=X&ved=0ahUKEwjciYjqmqLVAhVGsxQKHYOID9MQ_AUIDCgD&biw=1440&bih=821)
+
+* **Review of on-going work**
+  * **Reuben** CTC Decoder
+  * **Tilman** [Segfault Distributed Tensorflow](https://github.com/mozilla/DeepSpeech/issues/719) + Dynamic Batch Sizing
+  * **Anurag** Deep Compression[[0](https://arxiv.org/abs/1510.00149)] + Benchmarking[[1](https://github.com/mozilla/DeepSpeech/issues/375)][[2](https://github.com/mozilla/DeepSpeech/issues/373)][[3](https://github.com/mozilla/DeepSpeech/issues/364)][[4](https://github.com/mozilla/DeepSpeech/issues/362)][[5](https://github.com/mozilla/DeepSpeech/issues/360)]... + Early Stopping
+  * **Kelly** Journal Club [Kronecker Recurrent Units](https://arxiv.org/abs/1705.10142) + Common Voice Press + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+  * **Alexandre** Getting RNN and tfcompile happy together + OS X TC builds
+
+* **TODO**
+
+  * Look into getting Nanshu access to the Berlin cluster (On hold until segfault is solved)
+
 ## Agenda (17/7/2017)
 * **Welcome** - Nanshu Wang, Rob Smith, Nicholas Lane
 
@@ -13,17 +32,5 @@
 * **Future work**
   * **Kelly** Text To Speech & [Automatic Summarization](https://github.com/mozilla/automatic-summarization/wiki)  
   * **Anurag** DeepCompression
-
-* **Review of on-going work**
-  * **Reuben** Machine Learning Journal Club, CTC Decoder
-  * **Tilman** Segfault using Distributed Tensorflow[[0](https://github.com/mozilla/DeepSpeech/issues/719)]
-  * **Anurag** Benchmarking[[1](https://github.com/mozilla/DeepSpeech/issues/375)][[2](https://github.com/mozilla/DeepSpeech/issues/373)][[3](https://github.com/mozilla/DeepSpeech/issues/364)][[4](https://github.com/mozilla/DeepSpeech/issues/362)][[5](https://github.com/mozilla/DeepSpeech/issues/360)]... + Early Stopping
-  * **Nanshu** VoxForge Importer[[6](https://github.com/mozilla/DeepSpeech/pull/716)]
-  * **Kelly** NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
-  * **Alexandre** Getting RNN and tfcompile happy together
-
-* **TODO**
-
-  * Look into getting Nanshu access to the Berlin cluster [Kelly]
 
 ***
