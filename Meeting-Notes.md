@@ -19,6 +19,8 @@
 
   * Look into getting Nanshu access to the Berlin cluster (On hold until segfault is solved)
 
+***
+
 ## Agenda (17/7/2017)
 * **Welcome** - Nanshu Wang, Rob Smith, Nicholas Lane
 
