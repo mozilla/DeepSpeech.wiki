@@ -6,7 +6,7 @@
   * Common Voice getting 20k-40k contributions per day
   * RiseML created blog post on distributed Deep Speech but hasn't made it public yet
   * European Language Resource Association interested in partnering on Common Voice
-  * Tons of [Common Voice pres](https://www.google.de/search?q=%22Common+Voice%22&client=firefox-b&source=lnms&tbm=nws&sa=X&ved=0ahUKEwjciYjqmqLVAhVGsxQKHYOID9MQ_AUIDCgD&biw=1440&bih=821)
+  * Tons of [Common Voice press](https://www.google.de/search?q=%22Common+Voice%22&client=firefox-b&source=lnms&tbm=nws&sa=X&ved=0ahUKEwjciYjqmqLVAhVGsxQKHYOID9MQ_AUIDCgD&biw=1440&bih=821)
 
 * **Review of on-going work**
   * **Reuben** CTC Decoder (Integrated in to Tensorflow, but how to expose to external devs)
