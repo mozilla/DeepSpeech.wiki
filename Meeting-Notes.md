@@ -9,11 +9,11 @@
   * Tons of [Common Voice pres](https://www.google.de/search?q=%22Common+Voice%22&client=firefox-b&source=lnms&tbm=nws&sa=X&ved=0ahUKEwjciYjqmqLVAhVGsxQKHYOID9MQ_AUIDCgD&biw=1440&bih=821)
 
 * **Review of on-going work**
-  * **Reuben** CTC Decoder
+  * **Reuben** CTC Decoder (Integrated in to Tensorflow, but how to expose to external devs)
   * **Tilman** [Segfault Distributed Tensorflow](https://github.com/mozilla/DeepSpeech/issues/719) + Dynamic Batch Sizing
   * **Anurag** Deep Compression[[0](https://arxiv.org/abs/1510.00149)] + Benchmarking[[1](https://github.com/mozilla/DeepSpeech/issues/375)][[2](https://github.com/mozilla/DeepSpeech/issues/373)][[3](https://github.com/mozilla/DeepSpeech/issues/364)][[4](https://github.com/mozilla/DeepSpeech/issues/362)][[5](https://github.com/mozilla/DeepSpeech/issues/360)]... + Early Stopping
   * **Kelly** Journal Club [Kronecker Recurrent Units](https://arxiv.org/abs/1705.10142) + Common Voice Press + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
-  * **Alexandre** Getting RNN and tfcompile happy together + OS X TC builds
+  * **Alexandre** Getting RNN and tfcompile happy together + OS X TC builds + nodejs builds
 
 * **TODO**
 
