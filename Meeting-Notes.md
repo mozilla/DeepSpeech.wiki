@@ -18,8 +18,8 @@
 * **TODO**
 
   * Look into getting Nanshu access to the Berlin cluster (On hold until segfault is solved)
-  * Contact Urdu, Macedonian... developers to see if they want to open source models and we host them on S3 say [kelly]
-  * Open issue to allow our code to work on various languages easily [kelly]
+  * Contact Urdu, Macedonian... developers to see if they want to open source models and we host them on S3 say [done]
+  * Open issue to allow our code to work on various languages easily [done]
 
 ***
 
