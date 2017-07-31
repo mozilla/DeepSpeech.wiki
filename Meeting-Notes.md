@@ -13,7 +13,7 @@
 * **Review of on-going work**
   * **Reuben** CTC Decoder + Language model
   * **Tilman** Dynamic Batch Sizing
-  * **Anurag** Deep Compression[[0](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
+  * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
   * **Kelly** New Berlin Office Servers + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
   * **Alexandre** OS X TC builds + nodejs builds
 
