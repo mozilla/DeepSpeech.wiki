@@ -3,6 +3,7 @@
 ## Agenda (31/7/2017)
 * **Announcements**
   * Segfault looks to be solved by transparent huge pages being switched off!!!
+  * Currently doing a TED+Librivox+Fisher run
   * Mycroft is making PR's in Common Voice and Deep Speech to follow
   * Deep Speech + Common Voice blog post live Mozilla Blog[[1](https://blog.mozilla.org/blog/2017/07/28/machine-learning-speech-recognition/)]
   * [SoftAtHome](https://www.softathome.com/) interested in helping with putting DeepSpeech on RPi3
