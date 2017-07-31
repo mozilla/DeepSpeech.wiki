@@ -1,5 +1,28 @@
 # DeepSpeech Weekly
 
+## Agenda (31/7/2017)
+* **Announcements**
+  * Segfault looks to be solved by transparent huge pages being switched off!!!
+  * Mycroft is making PR's in Common Voice and Deep Speech to follow
+  * Deep Speech + Common Voice blog post live Mozilla Blog[[1](https://blog.mozilla.org/blog/2017/07/28/machine-learning-speech-recognition/)]
+  * [SoftAtHome](https://www.softathome.com/) interested in helping with putting DeepSpeech on RPi3
+  * Meeting with [i2x](https://i2x.ai/) to discuss possible collaborations
+  * New servers will be offline sometime this week when moved from the colocation facility to the new offices
+  * Old server will be offline this week until new hardware is delivered to "rack it"
+
+* **Review of on-going work**
+  * **Reuben** CTC Decoder + Language model
+  * **Tilman** Dynamic Batch Sizing
+  * **Anurag** Deep Compression[[0](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
+  * **Kelly** New Berlin Office Servers + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+  * **Alexandre** OS X TC builds + nodejs builds
+
+* **TODO**
+
+  * Look into getting Nanshu access to the Berlin cluster [kelly]
+
+***
+
 ## Agenda (24/7/2017)
 * **Announcements**
   * Working on Mycroft partnership (1-2 more devs + contributions to Common Voice) meeting tomorrow
