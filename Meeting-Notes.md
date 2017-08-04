@@ -1,5 +1,23 @@
 # DeepSpeech Weekly
 
+## Agenda (7/8/2017)
+* **Announcements**
+  * Currently doing a TED+Librivox+Fisher run
+  * New servers back online at the new offices
+  * Old server still not back online at the new offices
+  * Distributing models, how do we want to do this?
+
+* **Review of on-going work**
+  * **Reuben** CTC Decoder + Language model
+  * **Tilman** Dynamic Batch Sizing
+  * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
+  * **Kelly** New Berlin Office Servers + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+  * **Alexandre** OS X TC builds + nodejs builds
+
+* **TODO**
+
+  * Look into getting Nanshu access to the Berlin cluster [kelly]
+
 ## Agenda (31/7/2017)
 * **Announcements**
   * Segfault looks to be solved by transparent huge pages being switched off!!!
