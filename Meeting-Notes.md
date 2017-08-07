@@ -5,6 +5,8 @@
   * Currently doing a TED+Librivox+Fisher run
   * New servers back online at the new offices
   * Old server still not back online at the new offices
+
+* **Discussion**
   * Distributing models, how do we want to do this?
 
 * **Review of on-going work**
