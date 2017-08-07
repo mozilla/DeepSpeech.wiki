@@ -16,7 +16,7 @@
   * **Kelly**
     * New Berlin Office Servers
     * Automatic Summarization Roadmap
-    * NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+    * NPR Importer
     * Mycroft PR partnership
     * 6 Month Plan for Common Voice
     * Presentation to Sean on Common Voice 6 Month Plan
