@@ -7,10 +7,11 @@
   * Old server still not back online at the new offices
 
 * **Discussion**
-  * Distributing models, how do we want to do this?
+  * Distributing models, how do we want to do this? 
+  * Discussion results
     * Distribute protobuf + checkpoint and tf_compile result
     * Need to choose distribution of training data, i.e. which training sets to use
-    * Fine tune model with a custom data set to target particular use case 
+    * Fine tune model with a custom data set to target particular use case, TDB
 
 * **Review of on-going work**
   * **Reuben** CTC Decoder + Language model + Journal Club
