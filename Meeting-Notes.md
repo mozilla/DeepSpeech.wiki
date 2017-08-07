@@ -10,10 +10,16 @@
   * Distributing models, how do we want to do this?
 
 * **Review of on-going work**
-  * **Reuben** CTC Decoder + Language model
+  * **Reuben** CTC Decoder + Language model + Journal Club
   * **Tilman** Dynamic Batch Sizing
   * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
-  * **Kelly** New Berlin Office Servers + Automatic Summarization + NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+  * **Kelly**
+    * New Berlin Office Servers
+    * Automatic Summarization Roadmap
+    * NPR Importer[[7](https://github.com/mozilla/DeepSpeech/issues/625)]
+    * Mycroft PR partnership
+    * 6 Month Plan for Common Voice
+    * Presentation to Sean on Common Voice 6 Month Plan
   * **Alexandre** OS X TC builds + nodejs builds
 
 * **TODO**
