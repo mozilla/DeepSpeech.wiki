@@ -8,6 +8,9 @@
 
 * **Discussion**
   * Distributing models, how do we want to do this?
+    * Distribute protobuf + checkpoint and tf_compile result
+    * Need to choose distribution of training data, i.e. which training sets to use
+    * Fine tune model with a custom data set to target read speech or spontaneous or... 
 
 * **Review of on-going work**
   * **Reuben** CTC Decoder + Language model + Journal Club
