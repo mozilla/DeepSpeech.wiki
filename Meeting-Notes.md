@@ -14,12 +14,12 @@
   * **Tilman** Dynamic Batch Sizing
   * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking (On hold until old server installed in new Berlin office) + Early Stopping
   * **Kelly**
-    * New Berlin Office Servers
-    * Automatic Summarization Roadmap
     * NPR Importer
     * Mycroft PR partnership
-    * 6 Month Plan for Common Voice
-    * Presentation to Sean on Common Voice 6 Month Plan
+    * New Berlin Office Servers
+    * Automatic Summarization Roadmap
+    * Six Month Plan for Common Voice
+    * Presentation to Sean on Common Voice Six Month Plan
   * **Alexandre** OS X TC builds + nodejs builds
 
 * **TODO**
