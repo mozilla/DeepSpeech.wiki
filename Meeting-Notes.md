@@ -8,7 +8,7 @@
 
 * **Discussion**
   * Distributing models, how do we want to do this? 
-  * Discussion results
+  * Discussion results:
     * Distribute protobuf + checkpoint and tf_compile result
     * Need to choose distribution of training data, i.e. which training sets to use
     * Fine tune model with a custom data set to target particular use case, TDB
