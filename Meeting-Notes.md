@@ -9,7 +9,7 @@
   * Do we want to revise a site that reports on WER?
 
 * **Review of on-going work**
-  * **Reuben** CTC Decoder + Language model + DS2
+  * **Reuben** CTC Decoder + Language model + DS2 Tests
   * **Tilman** Dynamic Batch Sizing
   * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking + Early Stopping
   * **Kelly**
@@ -18,6 +18,7 @@
     * Automatic Summarization parameter study
     * Six Month Plan for Common Voice
     * Presentation to Sean on Common Voice Six Month Plan
+    * Talk with Voice Fill
   * **Alexandre(PTO)**
 
 ## Agenda (7/8/2017)
