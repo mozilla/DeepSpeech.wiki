@@ -9,7 +9,7 @@
   * Do we want to revise a site that reports on WER?
 
 * **Review of on-going work**
-  * **Reuben** CTC Decoder + Language model
+  * **Reuben** CTC Decoder + Language model + DS2
   * **Tilman** Dynamic Batch Sizing
   * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking + Early Stopping
   * **Kelly**
