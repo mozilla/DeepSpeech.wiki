@@ -1,5 +1,25 @@
 # DeepSpeech Weekly
 
+## Agenda (14/8/2017)
+* **Announcements**
+  * Currently doing a TED+Librivox+Fisher (Dealing with continuation strangeness)
+  * Old server back online at the new offices (Internally accessible. VPN?) 
+
+* **Discussion**
+  * Do we want to revise a site that reports on WER?
+
+* **Review of on-going work**
+  * **Reuben** CTC Decoder + Language model
+  * **Tilman** Dynamic Batch Sizing
+  * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] + Benchmarking + Early Stopping
+  * **Kelly**
+    * Mycroft PR partnership
+    * Automatic Summarization data set creation
+    * Automatic Summarization parameter study
+    * Six Month Plan for Common Voice
+    * Presentation to Sean on Common Voice Six Month Plan
+  * **Alexandre(PTO)**
+
 ## Agenda (7/8/2017)
 * **Announcements**
   * Currently doing a TED+Librivox+Fisher run
