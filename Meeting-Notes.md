@@ -11,8 +11,17 @@
 
 * **Discussion**
   * Early stopping architecture
+    * Checkpoint every epoch in dir1
+    * Checkpoint every 10 min in dir2
+    * Flag to switch which checkpoint is used
   * Packaging model for "alpha soft release"
-  * Adapting engine to any Custom Language
+    * Baby step TED+Librivox+Fisher+SWD training [Kelly]
+    * Baby step verify deployment infra works [Alex]
+    * Baby step NPR importer [Kelly]
+    * Baby step TED+Librivox+Fisher+SWD+NPR training [Kelly]
+  * Adapting engine to any custom Language
+    * Reuben integrating this with current LM work
+    * Should create an alphabet file with the alphabet in use
 
 * **Review of on-going work**
   * **Reuben** CTC Decoder + Language model + DS2 Tests
