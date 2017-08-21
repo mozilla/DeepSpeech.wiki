@@ -25,6 +25,8 @@
     * Preperation for Weekly Journal Club Meeting
   * **Alexandre** C++, Python, and nodejs bindings
 
+***
+
 ## Agenda (14/8/2017)
 * **Announcements**
   * Currently doing a TED+Librivox+Fisher (Dealing with continuation strangeness)
@@ -45,6 +47,8 @@
     * Presentation to Sean on Common Voice Six Month Plan
     * Talk with Voice Fill
   * **Alexandre(PTO)**
+
+***
 
 ## Agenda (7/8/2017)
 * **Announcements**
@@ -75,6 +79,8 @@
 * **TODO**
 
   * Look into getting Nanshu access to the Berlin cluster [kelly]
+
+***
 
 ## Agenda (31/7/2017)
 * **Announcements**
