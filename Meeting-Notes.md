@@ -3,7 +3,7 @@
 ## Agenda (21/8/2017)
 * **Announcements**
   *  Running [Issue 759 (More BiRNN layers no LM)](https://github.com/mozilla/DeepSpeech/issues/759) on the server
-  * Presentation to Sean+Azita+Katarina on Common Voice "Six Month Plan" wen well
+  * Presentation to Sean+Azita+Katarina on Common Voice "Six Month Plan" went well
   * Finished TED+Librivox+Fisher 13 epoch run WER 27.19% on TED test set (Google's WER for TED test is 27.32%[[1](https://github.com/mozilla/DeepSpeech/issues/435#issuecomment-312628294)])
 
 * **Discussion**
