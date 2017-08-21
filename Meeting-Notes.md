@@ -1,5 +1,30 @@
 # DeepSpeech Weekly
 
+## Agenda (21/8/2017)
+* **Announcements**
+  *  Running [Issue 759 (More BiRNN layers no LM)](https://github.com/mozilla/DeepSpeech/issues/759) on the server
+  * Presentation to Sean+Azita+Katarina on Common Voice "Six Month Plan" wen well
+  * Finished TED+Librivox+Fisher 13 epoch run WER 27.19% on TED test set (Google's WER for TED test is 27.32%[[1](https://github.com/mozilla/DeepSpeech/issues/435#issuecomment-312628294)])
+
+* **Discussion**
+  * Early stopping architecture
+  * Packaging model for "alpha soft release"
+  * Adapting engine to any Custom Language
+
+* **Review of on-going work**
+  * **Reuben** CTC Decoder + Language model + DS2 Tests
+  * **Tilman(PTO)**
+  * **Anurag** Deep Compression[[2](https://arxiv.org/abs/1510.00149)] training
+  * **Kelly**
+    * Automatic Summarization data set creation
+    * Automatic Summarization parameter study
+    * Automatic Summarization data set pre-processing for seq2seq framework
+    * Issue 759+760 (Add more BRNN layers subtract language model)
+    * Issue 625 (Create NewsML Importer) [doing]
+    * Issue 692 (Adapting engine to any Custom Language) [doing]
+    * Preperation for Weekly Journal Club Meeting
+  * **Alexandre** C++, Python, and nodejs bindings
+
 ## Agenda (14/8/2017)
 * **Announcements**
   * Currently doing a TED+Librivox+Fisher (Dealing with continuation strangeness)
