@@ -7,6 +7,7 @@
   * Finished TED+Librivox+Fisher 13 epoch run
     * WER 27.19% on TED test set
     * Google's WER for TED test is 27.32%[[1](https://github.com/mozilla/DeepSpeech/issues/435#issuecomment-312628294)].
+    * TED test is hard!
 
 * **Discussion**
   * Early stopping architecture
