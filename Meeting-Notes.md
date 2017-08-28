@@ -1,5 +1,27 @@
 # DeepSpeech Weekly
 
+## Agenda (28/8/2017)
+* **Announcements**
+  * Running TED+Librivox+Fisher+Switchboard training on both cluster nodes
+    * Librivox clean test a data set
+    * Librivox 4-gram language model
+    * Librivox clean validation a data set
+
+* **Review of on-going work**
+  * **Tilman(PTO)**
+  * **Reuben** CTC Decoder + Language model & DS2 Tests
+  * **Kelly**
+    * Automatic Summarization massive param study
+      * Preparing yaml for basline model
+      * Preparing yaml for basline model variations
+      * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
+    * Training TED+LibriVox+Fisher+Switchboad for 13 epochs
+    * Issue 625 (Create NewsML Importer) [doing]
+    * Issue 791 (Switch language model to OpenSLR's standard LibriSpeech 4gram model)
+  * **Alexandre** C++, Python, and nodejs bindings
+
+***
+
 ## Agenda (21/8/2017)
 * **Announcements**
   *  Running [Issue 759 (More BiRNN layers no LM)](https://github.com/mozilla/DeepSpeech/issues/759) on the server
