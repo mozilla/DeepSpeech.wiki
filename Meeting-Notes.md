@@ -9,7 +9,7 @@
 
 * **Review of on-going work**
   * **Tilman(PTO)**
-  * **Reuben** CTC Decoder + Language model & DS2 Tests
+  * **Reuben** CTC Decoder + Language model & DS2 Tests & WER Report debugging
   * **Kelly**
     * Automatic Summarization massive param study
       * Preparing yaml for basline model
@@ -18,7 +18,7 @@
     * Training TED+LibriVox+Fisher+Switchboad for 13 epochs
     * Issue 625 (Create NewsML Importer) [doing]
     * Issue 791 (Switch language model to OpenSLR's standard LibriSpeech 4gram model)
-  * **Alexandre** C++, Python, and nodejs bindings
+  * **Alexandre** C++, Python, and nodejs bindings + AOT (Dealing with compiled in wav file length problem)
 
 ***
 
