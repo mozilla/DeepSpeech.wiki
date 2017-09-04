@@ -1,5 +1,30 @@
 # DeepSpeech Weekly
 
+## Agenda (04/09/2017)
+* **Announcements**
+  * Reuben's PR un-hackifying the language model gives **WER of 6.48% on Librivox clean**
+  * With WER of 6.48% on Librivox clean it appears[[1](https://github.com/syhw/wer_are_we)] as if we're the best FOSS STT engine
+  * Talked with Pete Warden, tech lead of embedded TF + lead of the Google open speech corpus, from Google
+    * Possibility of collaboration on Common Voice 
+    * Wants to work with us on fixing TF bugs preventing Alex from progressing on quantization
+  * Tomorrow TV interview with NTN24 on Common Voice + Speech at Mozilla
+
+* **Review of on-going work**
+  * **Tilman** Debugging PR
+  * **Reuben** Journal Club & DS2 Tests & WER Report debugging
+  * **Kelly**
+    * Automatic Summarization massive param study
+      * Preparing yaml for basline model variations
+      * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
+    * Issue 625 (Create NewsML Importer) (VAD is getting tripped us in music)
+    * Interview with NTN24 and Vozpopuli
+    * Interviewing job candidates
+    * Reviewing PR 805 (Score CTC prefix beams with KenLM)
+    * Review Bug 1396158 (Removal of Pocketsphinx from Firefox)
+  * **Alexandre** C++, Python, and nodejs bindings + AOT (Dealing with compiled in wav file length problem)
+
+***
+
 ## Agenda (28/8/2017)
 * **Announcements**
   * Running TED+Librivox+Fisher+Switchboard training on both cluster nodes
