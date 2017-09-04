@@ -10,7 +10,7 @@
   * Tomorrow TV interview with NTN24 on Common Voice + Speech at Mozilla
 
 * **Review of on-going work**
-  * **Tilman** Debugging PR
+  * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
   * **Reuben** Journal Club & DS2 Tests & WER Report debugging
   * **Kelly**
     * Automatic Summarization massive param study
@@ -21,7 +21,7 @@
     * Interviewing job candidates
     * Reviewing PR 805 (Score CTC prefix beams with KenLM)
     * Review Bug 1396158 (Removal of Pocketsphinx from Firefox)
-  * **Alexandre** C++, Python, and nodejs bindings + AOT (Dealing with compiled in wav file length problem)
+  * **Alexandre (Sick)**
 
 ***
 
