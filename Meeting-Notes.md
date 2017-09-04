@@ -16,7 +16,7 @@
     * Automatic Summarization massive param study
       * Preparing yaml for basline model variations
       * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
-    * Issue 625 (Create NewsML Importer) (VAD is getting tripped us in music)
+    * Issue 625 (Create NewsML Importer) (VAD is getting tripped up in music)
     * Interview with NTN24 and Vozpopuli
     * Interviewing job candidates
     * Reviewing PR 805 (Score CTC prefix beams with KenLM)
