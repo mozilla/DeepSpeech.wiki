@@ -2,7 +2,7 @@
 
 ## Agenda (04/09/2017)
 * **Announcements**
-  * Reuben's PR new language model integration gives **WER of 6.48% on Librivox clean**
+  * Reuben's PR[[2](https://github.com/mozilla/DeepSpeech/pull/805)] new language model integration gives **WER of 6.48% on Librivox clean**
   * With WER of 6.48% on Librivox clean it appears[[1](https://github.com/syhw/wer_are_we)] as if we're the best FOSS STT engine
   * Talked with Pete Warden, tech lead of embedded TF + lead of the Google open speech corpus, from Google
     * Possibility of collaboration on Common Voice 
