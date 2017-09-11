@@ -9,8 +9,9 @@
 * **Review of on-going work**
   * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
   * **Reuben**
-    * Language Model Blog Post
     * PR 805 (Score CTC prefix beams with KenLM)
+    * Language Model Blog Post
+    * Review PR 810 (Local/Remote benchmarking tool)
     * WER Report debugging
   * **Kelly**
     * Creating Common Voice presentation for Mozilla Developer Conference
