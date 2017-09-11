@@ -1,5 +1,35 @@
 # DeepSpeech Weekly
 
+## Agenda (11/09/2017)
+* **Announcements**
+  * Working with legal on:
+    * Possible integration of Google open speech corpus in to Common Voice corpus
+    * Possible integration of Mythic's open speech corpus in to Common Voice corpus
+
+* **Review of on-going work**
+  * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
+  * **Reuben**
+    * Language Model Blog Post
+    * PR 805 (Score CTC prefix beams with KenLM)
+    * WER Report debugging
+  * **Kelly**
+    * Creating Common Voice presentation for Mozilla Developer Conference
+    * Creating Deep Speech presentation for [Berlin NLP](https://www.meetup.com/BerlinNLP/events/242957116/) Meetup
+    * Automatic Summarization massive param study
+      * Preparing yaml for basline model variations
+      * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
+    * Issue 625 (Create NewsML Importer) (VAD is getting tripped up in music)
+    * Interview with Vozpopuli
+    * Interviewing job candidates
+    * Reviewing PR 805 (Score CTC prefix beams with KenLM)
+  * **Alexandre**
+    * PR 820 (Issue818+819)
+    * PR 810 (Local/Remote benchmarking tool)
+    * Reviewing PR 805 (Score CTC prefix beams with KenLM)
+    * Journal Club Pete Warden's Book "Building Mobile Applications with TensorFlow"
+
+***
+
 ## Agenda (04/09/2017)
 * **Announcements**
   * Reuben's PR[[2](https://github.com/mozilla/DeepSpeech/pull/805)] integrating the language model deeper in to the CTC decoder gives **WER of 6.48% on Librivox clean**
