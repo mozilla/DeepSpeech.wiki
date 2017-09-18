@@ -1,5 +1,32 @@
 # DeepSpeech Weekly
 
+## Agenda (18/09/2017)
+* **Announcements**
+  * Tomorrow Kelly will talk at [BerlinNLP](https://www.meetup.com/BerlinNLP/events/242957116/) about Deep Speech, will be recorded.
+
+* **Discussion**
+  * Packaging for alpha release, what needs to be done?
+
+* **Review of on-going work**
+  * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
+  * **Reuben**
+    * Language Model Blog Post
+  * **Kelly**
+    * Traveling to Taipei for Mozilla Developer Conference
+    * Creating Common Voice presentation for Mozilla Developer Conference
+    * Creating Deep Speech presentation for [Berlin NLP](https://www.meetup.com/BerlinNLP/events/242957116/) Meetup
+    * Automatic Summarization massive param study
+      * Preparing yaml for basline model variations
+      * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
+    * Issue 625 (Create NewsML Importer) (Trying new Opus VAD)
+    * Interviewing job candidates
+  * **Alexandre**
+    * PR 834 (TaskCluster Decision Task)
+  * **Anurag**
+    * Automatic summarization literature review
+
+***
+
 ## Agenda (11/09/2017)
 * **Announcements**
   * Working with legal on:
