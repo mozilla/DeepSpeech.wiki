@@ -6,6 +6,10 @@
 
 * **Discussion**
   * Packaging for alpha release, what needs to be done?
+    * Setup testing of model on TaskCluster
+    * Decide where to store models(Language Models + DeepSpeech Models)
+    * Decide how to package models protopbuffer + models
+    * Include a demo? (native client or Reuben’s GUI or…)
 
 * **Review of on-going work**
   * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
