@@ -5,16 +5,20 @@
   * Tomorrow Kelly will talk at [BerlinNLP](https://www.meetup.com/BerlinNLP/events/242957116/) about Deep Speech, will be recorded.
 
 * **Discussion**
-  * Packaging for alpha release, what needs to be done?
-    * Setup testing of model on TaskCluster
-    * Decide where to store models(Language Models + DeepSpeech Models)
-    * Decide how to package models protopbuffer + models
-    * Include a demo? (native client or Reuben’s GUI or…)
+  * Packaging for alpha release, what needs to be done? (Unblocking community)
+    * Setup testing of model on TaskCluster ("Should be easy" -Alex) [Alex]
+    * Write script that loads checkpoint + does inference [Reuben]
+    * Write documentation [Kelly]
+    * Decide where to store models (Language Models + DeepSpeech Models) [gitlfs (LM) + release (GitHub Release)]
+    * Native client binaries how they're obtained + installed? [gitlfs, s3...]
+    * Release should contain everything: language models + DeepSpeech model + code...
+    * Decide how to package: models + frozen model 
+    * Include a demo? (native client, Reuben’s GUI merged after release [Reuben])
 
 * **Review of on-going work**
-  * **Tilman** Debugging PR on dynamic batch size & Cocktail Party
+  * **Tilman** Debugging PR on dynamic batch size & In graph replication & Cocktail Party
   * **Reuben**
-    * Language Model Blog Post
+    * Language Model Blog Post (The Deep Speech Journey)
   * **Kelly**
     * Traveling to Taipei for Mozilla Developer Conference
     * Creating Common Voice presentation for Mozilla Developer Conference
@@ -24,9 +28,11 @@
       * Getting seq2seq framework to work on the cluster using our enqueue/SLURM framework
     * Issue 625 (Create NewsML Importer) (Trying new Opus VAD)
     * Interviewing job candidates
+    * Creating Pocket Corpus
   * **Alexandre**
     * PR 834 (TaskCluster Decision Task)
   * **Anurag**
+    * Benchmark checkpoints upload
     * Automatic summarization literature review
 
 ***
