@@ -21,7 +21,8 @@
   * **Alexandre**
     * PR 834 (TaskCluster Decision Task)
   * **Anurag**
-    * Benchmark checkpoints upload
+    * Journal club presentation
+    * Reading Google's NMT paper
     * Automatic summarization literature review
 
 ***
