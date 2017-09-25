@@ -5,7 +5,7 @@
   * Talk from [BerlinNLP](https://www.meetup.com/BerlinNLP/events/242957116/) about Deep Speech + Yandex's STT    
     * Kelly's slides[[1](https://docs.google.com/presentation/d/1UkTJYZx-wAM0e7b_vUisuFxPK6lL45py5X2jbW8HGgQ/edit?usp=sharing)]
     * Illya's slides[[2](https://drive.google.com/file/d/0BzR4URW9Vv2la29ObWMzRExJUWs/view)]
-    * Video[[3](https://youtu.be/NHTfhkDOOX4)])
+    * Video[[3](https://youtu.be/NHTfhkDOOX4)]
 
 * **Discussion**
   * Packaging progress
