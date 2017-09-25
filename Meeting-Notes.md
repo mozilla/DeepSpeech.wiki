@@ -8,7 +8,7 @@
     * Video[[3](https://youtu.be/NHTfhkDOOX4)]
 
 * **Discussion**
-  * Packaging progress
+  * Packaging progress?
 
 * **Review of on-going work**
   * **Tilman** Debugging PR on dynamic batch size & In graph replication & Cocktail Party
