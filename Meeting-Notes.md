@@ -21,15 +21,24 @@
     * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
 
 * **Review of on-going work**
-  * **Tilman** Debugging PR on dynamic batch size & In graph replication & Cocktail Party
+  * **Tilman**
+    * Added module based logging
+    * In graph replication single mode working
+    * In graph replication cluster mode working
+    * Checkpoint logic re-write to do early stopping
   * **Reuben**
     * Language Model Blog Post (The Deep Speech Journey)
+    * Custom CTC in all native clients
+    * Demo tool
+    * Reach out to hacks
   * **Kelly**
     * Gave talk in Taipei on Common Voice for Mozilla Developer Conference
     * Writing with IAS[[4](https://www.math.ias.edu/theoretical_machine_learning)] Mozilla Research Grant Proposal
     * Writing initial 2018 plan for the Machine Learning group
   * **Alexandre**
-    * PR 834 (TaskCluster Decision Task)
+    * OS X taskcluster integration with new MacBook Pro!
+    * Optimized task cluster build!
+    * Hosting two meetups!
   * **Anurag**
     * Journal club presentation
     * Reading Google's NMT paper
