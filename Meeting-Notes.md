@@ -9,6 +9,16 @@
 
 * **Discussion**
   * Packaging progress?
+    * Packing script done
+    * Train model [Kelly]
+    * Documentation [Kelly]
+    * Marketing, comic, Hacks [Kelly]
+    * Discourse forum on Deep Speech [Kelly]
+    * Host model/release on github releases
+    * Model testing on Task Cluster [Kelly+ Alex]
+    * Client allows batch processing [No]
+    * Custom CTC decoder in native clients [Reuben]
+    * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
 
 * **Review of on-going work**
   * **Tilman** Debugging PR on dynamic batch size & In graph replication & Cocktail Party
