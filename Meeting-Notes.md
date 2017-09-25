@@ -1,5 +1,28 @@
 # DeepSpeech Weekly
 
+## Agenda (25/09/2017)
+* **Announcements**
+  * Talk from [BerlinNLP](https://www.meetup.com/BerlinNLP/events/242957116/) about Deep Speech + Yandex's STT (Kelly's slides[[1](https://docs.google.com/presentation/d/1UkTJYZx-wAM0e7b_vUisuFxPK6lL45py5X2jbW8HGgQ/edit?usp=sharing)], Illy's slides[[2](https://drive.google.com/file/d/0BzR4URW9Vv2la29ObWMzRExJUWs/view)], and Video[[3](https://youtu.be/NHTfhkDOOX4)])
+
+* **Discussion**
+  * Packaging progress
+
+* **Review of on-going work**
+  * **Tilman** Debugging PR on dynamic batch size & In graph replication & Cocktail Party
+  * **Reuben**
+    * Language Model Blog Post (The Deep Speech Journey)
+  * **Kelly**
+    * Gave talk in Taipei on Common Voice for Mozilla Developer Conference
+    * Writing with IAS[[4](https://www.math.ias.edu/theoretical_machine_learning)] Mozilla Research Grant Proposal
+    * Writing initial 2018 plan for the Machine Learning group
+  * **Alexandre**
+    * PR 834 (TaskCluster Decision Task)
+  * **Anurag**
+    * Benchmark checkpoints upload
+    * Automatic summarization literature review
+
+***
+
 ## Agenda (18/09/2017)
 * **Announcements**
   * Tomorrow Kelly will talk at [BerlinNLP](https://www.meetup.com/BerlinNLP/events/242957116/) about Deep Speech, will be recorded.
