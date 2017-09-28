@@ -31,10 +31,6 @@ We save checkpoints ([documentation](https://www.tensorflow.org/programmers_guid
 
 Currently we train on our own hardware with NVIDIA Titan X's, so we don't have answers for those questions. Contributions are welcome!
 
-### Is there a way to share/download the training result instead of run the training process again in my system?
-
-Please add your own questions and answers
-
 ### Add your own question/answer
 
 Please add your own questions and answers
