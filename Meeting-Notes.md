@@ -14,11 +14,13 @@
     * Model testing on Task Cluster [Kelly+ Alex]
     * Custom CTC decoder in native clients [Reuben]
     * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
+    * Update export/loading to new API [?]
 
 * **Review of on-going work**
   * **Tilman**
     * Rebasing code
     * Testing rebased code
+    * Cocktail Party Noise importer 
   * **Reuben**
     * Language Model Blog Post (The Deep Speech Journey)
     * Custom CTC in all native clients
@@ -26,12 +28,11 @@
   * **Kelly**
      * Setting up demo on my laptop
      * Setting up current master to run on cluster
-     * Setting up C-Level Deep Speech demo to run on laptop
      * Setting up C-Level Common Voice demo
      * Got funding for more servers
   * **Alexandre**
     * Progresses on the use of tfcompile
-      * Build time the tfcompile configuration file,
+      * Build time the tfcompile configuration file
       * Audio length now variable
       * Simplifying AOT use
   * **Anurag**
