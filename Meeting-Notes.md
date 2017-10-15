@@ -1,9 +1,6 @@
 # DeepSpeech Weekly
 
 ## Agenda (16/10/2017)
-* **Announcements**
-  * Report on managers meeting
-
 * **Discussion**
   * Work week on week of Nov 13 in Berlin
   * Packaging progress?
