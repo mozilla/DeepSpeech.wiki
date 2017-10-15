@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (16/10/2017)
+* **Announcements**
+  * Report on managers meeting
+
+* **Discussion**
+  * Work week on week of Nov 13 in Berlin
+  * Packaging progress?
+    * Packing script done
+    * Train model [Kelly]
+    * Documentation [Kelly]
+    * Marketing, comic, Hacks [Kelly]
+    * Discourse forum on Deep Speech [Kelly]
+    * Model testing on Task Cluster [Kelly+ Alex]
+    * Custom CTC decoder in native clients [Reuben]
+    * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
+    * Update export/loading to new API [?]
+
+* **Review of on-going work**
+  * **Tilman**
+    * Rebasing code
+    * Testing rebased code
+    * Cocktail Party Noise importer 
+  * **Reuben**
+    * Language Model Blog Post (The Deep Speech Journey)
+    * Custom CTC in all native clients
+    * Reach out to hacks
+  * **Kelly**
+     * Setting up current master to run on cluster
+     * Specing out more servers
+  * **Alexandre**
+    * Progresses on the use of tfcompile
+      * Build time the tfcompile configuration file
+      * Audio length now variable
+      * Simplifying AOT use
+  * **Anurag**
+    * Automatic summarization literature review
+    * Working on Wikipedia based data sets
+
+***
+
 ## Agenda (09/10/2017)
 * **Announcements**
   * Report on managers meeting
