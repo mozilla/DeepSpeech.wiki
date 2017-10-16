@@ -37,6 +37,9 @@
     * Automatic summarization literature review
     * Working on Wikipedia based data sets
 
+* **TODO**
+  * One-pagers motivation on github
+
 ***
 
 ## Agenda (09/10/2017)
