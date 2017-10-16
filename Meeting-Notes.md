@@ -1,9 +1,10 @@
 # DeepSpeech Weekly
 
 ## Agenda (16/10/2017)
-* **Discussion**
+* **Announcements**
   * Update on Berlin office opening, C-Level demos, press coverage
   * Work week on week of Nov 13 in Berlin
+* **Discussion**
   * Packaging progress?
     * Packing script done
     * Train model [Kelly]
