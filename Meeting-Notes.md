@@ -2,6 +2,7 @@
 
 ## Agenda (16/10/2017)
 * **Discussion**
+  * Update on Berlin office opening, C-Level demos, press coverage
   * Work week on week of Nov 13 in Berlin
   * Packaging progress?
     * Packing script done
