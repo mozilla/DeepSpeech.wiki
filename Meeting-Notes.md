@@ -7,7 +7,7 @@
   * Packaging progress?
     * Train model [Kelly]
     * Documentation [Kelly+Reuben]
-    * Marketing, comic, Hacks [Kelly]
+    * Communications [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
     * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
