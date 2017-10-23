@@ -24,6 +24,7 @@
      * Specing out more servers
      * Journal Club _Get To The Point: Summarization with Pointer-Generator Networks_
   * **Alexandre**
+    * Reviewing Tilman's PR
     * Progresses on the use of tfcompile
       * Build time the tfcompile configuration file
       * Audio length now variable
