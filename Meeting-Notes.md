@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (23/10/2017)
+* **Announcements**
+  * Work week on week of Nov 13 in Berlin
+* **Discussion**
+  * Packaging progress?
+    * Packing script done
+    * Train model [Kelly]
+    * Documentation [Kelly]
+    * Marketing, comic, Hacks [Kelly]
+    * Discourse forum on Deep Speech [Kelly]
+    * Model testing on Task Cluster [Kelly+ Alex]
+    * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
+    * Update export/loading to new API [?]
+
+* **Review of on-going work**
+  * **Tilman**
+    * Cocktail Party Noise importer 
+  * **Reuben**
+    * Language Model Blog Post (The Deep Speech Journey)
+    * Reach out to hacks
+  * **Kelly**
+     * Setting up current master to run on cluster
+     * Specing out more servers
+     * Journal Club _Get To The Point: Summarization with Pointer-Generator Networks_
+  * **Alexandre**
+    * Progresses on the use of tfcompile
+      * Build time the tfcompile configuration file
+      * Audio length now variable
+      * Simplifying AOT use
+  * **Anurag**
+    * Working on Wikipedia based data sets
+
+* **TODO**
+  * One-pagers motivation on github
+
+***
+
 ## Agenda (16/10/2017)
 * **Announcements**
   * Update on Berlin office opening, C-Level demos, press coverage
