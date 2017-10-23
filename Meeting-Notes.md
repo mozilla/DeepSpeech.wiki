@@ -5,7 +5,6 @@
   * Work week on week of Nov 13 in Berlin
 * **Discussion**
   * Packaging progress?
-    * Packing script done
     * Train model [Kelly]
     * Documentation [Kelly]
     * Marketing, comic, Hacks [Kelly]
