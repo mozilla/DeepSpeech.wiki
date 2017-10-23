@@ -10,12 +10,14 @@
     * Communications [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
-
+    
 * **Review of on-going work**
   * **Tilman**
     * Cocktail Party Noise importer 
+    * Re-Review Germany blog post
   * **Reuben**
-    * Language Model Blog Post (The Deep Speech Journey)
+    * Documentation native client README.md
+    * Fixing native client little problems, e.g. error messages, what happens when a param is not there 
     * Reach out to hacks
   * **Kelly**
      * Setting up current master to run on cluster
