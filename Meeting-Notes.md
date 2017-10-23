@@ -6,7 +6,7 @@
 * **Discussion**
   * Packaging progress?
     * Train model [Kelly]
-    * Documentation [Kelly]
+    * Documentation [Kelly+Reuben]
     * Marketing, comic, Hacks [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
