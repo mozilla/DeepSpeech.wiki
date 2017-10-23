@@ -10,7 +10,6 @@
     * Communications [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
-    * Tool to load checkpoint (Refactor Deep Speech) [Reuben]
     * Update export/loading to new API [?]
 
 * **Review of on-going work**
