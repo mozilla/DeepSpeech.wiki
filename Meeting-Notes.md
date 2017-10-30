@@ -1,5 +1,41 @@
 # DeepSpeech Weekly
 
+## Agenda (30/10/2017)
+* **Announcements**
+  * Work week on week of Nov 13 in Berlin
+* **Discussion**
+  * Packaging progress?
+    * Train model (Fisher export corrupt, re-exporting) [Kelly]
+    * Documentation [Kelly+Reuben]
+    * Communications ([Golem](https://www.golem.de/) coming to video/interview us on the release) [Kelly]
+    * Discourse forum on Deep Speech [Kelly]
+    * Model testing on Task Cluster [Kelly+ Alex]
+    
+* **Review of on-going work**
+  * **Tilman (PTO)**
+  * **Reuben**
+    * Documentation native client README.md
+    * Fixing native client little problems, e.g. error messages, what happens when a param is not there 
+    * Reach out to hacks
+  * **Kelly**
+     * Setting up current master to run on cluster
+       * Completed run with out Fisher
+       * Re-exporting Fisher as it seems to be corrupted
+     * Specing out more servers
+     * Journal Club _A Neural Conversation Model_ plus other related work?
+  * **Alexandre**
+    * Reviewing Tilman's PR
+    * Progresses on the use of tfcompile
+      * Build time the tfcompile configuration file
+      * Audio length now variable
+      * Simplifying AOT use
+  * **Anurag (In NY,NY)**
+
+* **TODO**
+  * One-pagers motivation on github
+
+***
+
 ## Agenda (23/10/2017)
 * **Announcements**
   * Work week on week of Nov 13 in Berlin
