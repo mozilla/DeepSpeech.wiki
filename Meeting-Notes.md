@@ -11,6 +11,7 @@
     * Communications ([Golem](https://www.golem.de/) coming to video/interview us on the release) [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
+      * Give large model to Alex [Kelly]
     
 * **Review of on-going work**
   * **Tilman (PTO)**
