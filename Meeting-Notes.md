@@ -25,7 +25,7 @@
      * Specing out more servers
      * Journal Club _A Neural Conversation Model_ plus other related work?
   * **Alexandre**
-    * Reviewing Tilman's PR
+    * Python & Node packages cross-compilation locally
     * Progresses on the use of tfcompile
       * Build time the tfcompile configuration file
       * Audio length now variable
