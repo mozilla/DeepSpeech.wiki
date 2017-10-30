@@ -7,7 +7,7 @@
   * Packaging progress?
     * Training (Trained w/out Fisher. Fisher export corrupted, re-exporting) [Kelly]
     * Documentation [Kelly+Reuben]
-      * native_client README.md re-written [Reuben]
+      * native_client [README.md](https://github.com/mozilla/DeepSpeech/blob/master/native_client/README.md) re-written [Reuben]
     * Communications ([Golem](https://www.golem.de/) coming to video/interview us on the release) [Kelly]
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
