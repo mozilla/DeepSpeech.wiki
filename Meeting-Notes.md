@@ -12,6 +12,7 @@
     * Discourse forum on Deep Speech [Kelly]
     * Model testing on Task Cluster [Kelly+ Alex]
       * Give large model to Alex [Kelly]
+    * Finding beta testers [Michael]
     
 * **Review of on-going work**
   * **Tilman (PTO)**
