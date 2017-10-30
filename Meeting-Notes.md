@@ -5,7 +5,7 @@
   * Work week on week of Nov 13 in Berlin
 * **Discussion**
   * Packaging progress?
-    * Train model (Trained model w/out Fisher. Fisher export corrupted, re-exporting) [Kelly]
+    * Training (Trained model w/out Fisher. Fisher export corrupted, re-exporting) [Kelly]
     * Documentation [Kelly+Reuben]
     * Communications ([Golem](https://www.golem.de/) coming to video/interview us on the release) [Kelly]
     * Discourse forum on Deep Speech [Kelly]
