@@ -1,5 +1,34 @@
 # DeepSpeech Weekly
 
+## Agenda (04/11/2017)
+* **Announcements**
+  * Work week on week of Nov 13 in Berlin
+  * Comms wants us to release later because of 57
+* **Discussion**
+  * Packaging progress?
+    * Training (Looking good but with LM decoder a bit slow) [Kelly]
+    * Documentation [Kelly+Reuben]
+    * Communications ([Golem](https://www.golem.de/) coming to video/interview us on Nov 15) [Kelly]
+    * Discourse forum on Deep Speech (Done) [Kelly]
+    * Model testing on Task Cluster [Kelly+ Alex]
+      * Give large model to Alex (Done) [Kelly]
+    * Finding beta testers [Michael]
+    
+* **Review of on-going work**
+  * **Tilman**
+    * Audio augmentation
+    * Addressing PR comments
+  * **Reuben**
+    * Reach out to hacks
+    * Reviewing Tilman's PR
+    * NPR Importer
+  * **Kelly**
+     * Training production model on cluster
+     * Specing out more servers
+     * Working on getting new hardware
+  * **Alexandre (PTO)**
+  * **Anurag (In NY,NY)**
+
 ## Agenda (30/10/2017)
 * **Announcements**
   * Work week on week of Nov 13 in Berlin
