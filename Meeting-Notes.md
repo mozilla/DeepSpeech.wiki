@@ -3,7 +3,7 @@
 ## Agenda (04/11/2017)
 * **Announcements**
   * Work week on week of Nov 13 in Berlin
-  * Comms wants us to release later because of 57
+  * Comms wants us to release on the 21st because of 57
 * **Discussion**
   * Packaging progress?
     * Training (Looking good but with LM decoder a bit slow) [Kelly]
