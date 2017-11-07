@@ -3,6 +3,7 @@
 ## Agenda (04/11/2017)
 * **Announcements**
   * Work week on week of Nov 13 in Berlin
+    * Talk about corpus targets (Street, office....)
   * Comms wants us to release on the 21st because of 57
 * **Discussion**
   * Packaging progress?
@@ -16,11 +17,13 @@
     
 * **Review of on-going work**
   * **Tilman**
+    * Corpus creation
     * Audio augmentation
     * Addressing PR comments
   * **Reuben**
-    * Reach out to hacks
     * Reviewing Tilman's PR
+    * Trying TensorFlow 1.4 MFCC's
+    * Reach out to hacks
     * NPR Importer
   * **Kelly**
      * Training production model on cluster
@@ -28,6 +31,8 @@
      * Working on getting new hardware
   * **Alexandre (PTO)**
   * **Anurag (In NY,NY)**
+     * Creating ORNN presentation
+     * Formalize corpus creation
 
 ## Agenda (30/10/2017)
 * **Announcements**
