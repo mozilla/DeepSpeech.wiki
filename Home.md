@@ -15,6 +15,8 @@ Welcome to the DeepSpeech wiki. This space is meant to hold answers to questions
 
 # Frequently Asked Questions
 
+### Can I just use the model without any training? If no, can I download a pretrained model?
+
 ### How can I train using my own data?
 
 The easiest way to train on a custom dataset is to write your own importer that knows the structure of your audio and text files. All you have to do is generate CSV files for your splits with three columns `wav_filename`, `wav_filesize` and `transcript` that specify the path to the WAV file, its size, and the corresponding transcript text for each of your train, validation and test splits.
