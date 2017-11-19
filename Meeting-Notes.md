@@ -1,5 +1,15 @@
 # DeepSpeech Weekly
 
+## Agenda (04/19/2017)
+
+* **Release TODO**
+  * Test CV data set [Tilman]
+  * Add GPU whl's to PyPI [Reuben]
+  * Add node packages by hand [Reuben + Alex]
+  * Upload model + LibriVox clean audio samples to github releases [Kelly]
+  * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
+  * Update docs with new gif using github releases model + LibriVox clean audio samples [Kelly]
+
 ## Agenda (04/11/2017)
 * **Announcements**
   * Work week on week of Nov 13 in Berlin
