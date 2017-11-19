@@ -7,6 +7,7 @@
   * Add GPU whl's to PyPI [Reuben]
   * Change contact point for PyPI packages [Reuben]
   * Add node packages by hand [Reuben + Alex]
+  * Tag release [Reuben + Alex]
   * Upload model + LibriVox clean audio samples to github releases [Kelly]
   * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
   * Update docs with new gif [Kelly]
