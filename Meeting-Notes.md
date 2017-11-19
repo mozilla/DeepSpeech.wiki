@@ -9,7 +9,7 @@
   * Add node packages by hand [Reuben + Alex]
   * Upload model + LibriVox clean audio samples to github releases [Kelly]
   * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
-  * Update docs with new gif using github releases model + LibriVox clean audio samples [Kelly]
+  * Update docs with new gif [Kelly]
 
 ## Agenda (04/11/2017)
 * **Announcements**
