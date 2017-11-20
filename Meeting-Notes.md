@@ -4,6 +4,7 @@
 
 * **Release TODO**
   * Test CV data set [Tilman]
+  * Update documents to suggest virtual env [Alex]
   * Add GPU whl's to PyPI + update docs [Reuben]
   * Change contact point for PyPI packages [Reuben]
   * Add node packages by hand + update docs [Reuben + Alex]
