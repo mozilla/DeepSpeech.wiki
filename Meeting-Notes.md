@@ -15,6 +15,7 @@
   * Go live with the Hacks blog post [Reuben]
   * Inform partners of release [Kelly]
   * Add documentation on GPU vs CPU speed (Talk about numbers from Rueben's computer) [Kelly]
+  * Apply roundings of graph (Nice to have) [Reuben]
 
 ## Agenda (04/11/2017)
 * **Announcements**
