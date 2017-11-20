@@ -12,6 +12,7 @@
   * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
   * Update docs with new gif [Kelly]
   * Go live with the Hacks blog post [Reuben]
+  * Inform partners of release [Kelly]
 
 ## Agenda (04/11/2017)
 * **Announcements**
