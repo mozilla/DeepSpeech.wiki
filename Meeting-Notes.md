@@ -11,6 +11,8 @@
   * Upload model + LibriVox clean audio samples to github releases [Kelly]
   * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
   * Update docs with new gif [Kelly]
+  * Update docs with pip install instructions for GPU [Reuben]
+  * Go live with the Hacks blog post [Reuben]
 
 ## Agenda (04/11/2017)
 * **Announcements**
