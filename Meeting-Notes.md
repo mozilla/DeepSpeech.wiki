@@ -4,14 +4,13 @@
 
 * **Release TODO**
   * Test CV data set [Tilman]
-  * Add GPU whl's to PyPI [Reuben]
+  * Add GPU whl's to PyPI + update docs [Reuben]
   * Change contact point for PyPI packages [Reuben]
-  * Add node packages by hand [Reuben + Alex]
+  * Add node packages by hand + update docs [Reuben + Alex]
   * Tag release [Reuben + Alex]
   * Upload model + LibriVox clean audio samples to github releases [Kelly]
   * Remake gif using github releases model + LibriVox clean audio samples [Kelly]
   * Update docs with new gif [Kelly]
-  * Update docs with pip install instructions for GPU [Reuben]
   * Go live with the Hacks blog post [Reuben]
 
 ## Agenda (04/11/2017)
