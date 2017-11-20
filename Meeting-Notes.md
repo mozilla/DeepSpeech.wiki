@@ -17,7 +17,7 @@
   * Add documentation on GPU vs CPU speed (Talk about numbers from Rueben's computer) [Kelly]
   * Add documentation that model size is not optimized [Kelly]
   * Apply roundings of graph (Nice to have) [Reuben]
-  * Write release notes [Kelly]
+  * Write release notes (Send out for review) [Kelly]
 
 ## Agenda (04/11/2017)
 * **Announcements**
