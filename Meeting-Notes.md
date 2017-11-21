@@ -18,7 +18,7 @@
   * Add documentation that model size is not optimized [Kelly]
   * Apply roundings of graph (Nice to have) [Reuben]
   * Write release notes (Send out for review) [Kelly]
-  * Email testers to create virtual env [Kelly]
+  * Email testers to create virtual env (Done) [Kelly]
   * Link to discourse in release notes/readme [Kelly]
 
 ## Agenda (04/11/2017)
