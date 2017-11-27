@@ -8,6 +8,7 @@
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
   * Inform partners of release [Kelly]
   * Add documentation on GPU vs CPU speed (PR Submitted) [Kelly]
+  * Get GPU K80 speed [Michael]
 
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
