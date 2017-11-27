@@ -9,6 +9,7 @@
   * Inform partners of release [Kelly]
   * Add documentation on GPU vs CPU speed (PR Submitted) [Kelly]
   * Get GPU K80 speed [Michael]
+  * Add issue template [Reuben]
 
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
