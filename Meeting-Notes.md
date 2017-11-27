@@ -15,6 +15,10 @@
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
 
+* **Discussion**
+  * TF 1.4 support finish at all-hands
+  * How to support JS in future with no SWIG support
+
 ## Agenda (04/19/2017)
 
 * **Release TODO**
