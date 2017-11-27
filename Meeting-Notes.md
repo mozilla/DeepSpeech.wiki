@@ -3,7 +3,7 @@
 ## Agenda (04/19/2017)
 
 * **Release TODO**
-  * Re-Test CV data set [Tilman]
+  * Re-Generate and Re-Test CV data set [Tilman]
   * Remake gif using github releases model + LibriVox clean audio samples, update docs [Kelly]
   * Go live with the Hacks blog post [Reuben]
   * Inform partners of release [Kelly]
