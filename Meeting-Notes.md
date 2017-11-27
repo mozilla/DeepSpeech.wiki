@@ -7,7 +7,7 @@
   * Remake gif using github releases model + LibriVox clean audio samples, update docs [Kelly]
   * Go live with the Hacks blog post [Reuben]
   * Inform partners of release [Kelly]
-  * Add documentation on GPU vs CPU speed (Talk about numbers from Rueben's computer) [Kelly]
+  * Add documentation on GPU vs CPU speed (PR Submitted) [Kelly]
 
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
