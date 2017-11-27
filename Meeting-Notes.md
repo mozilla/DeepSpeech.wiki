@@ -3,6 +3,18 @@
 ## Agenda (04/19/2017)
 
 * **Release TODO**
+  * Re-Test CV data set [Tilman]
+  * Remake gif using github releases model + LibriVox clean audio samples, update docs [Kelly]
+  * Go live with the Hacks blog post [Reuben]
+  * Inform partners of release [Kelly]
+  * Add documentation on GPU vs CPU speed (Talk about numbers from Rueben's computer) [Kelly]
+
+* **All-Hands TODO**
+  * Demo using pb? [Reuben]
+
+## Agenda (04/19/2017)
+
+* **Release TODO**
   * Test CV data set [Tilman]
   * Update documents to suggest virtual env [Alex]
   * Add GPU whl's to PyPI + update docs [Reuben]
