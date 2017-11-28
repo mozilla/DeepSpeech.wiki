@@ -7,7 +7,6 @@
   * Remake gif using github releases model + LibriVox clean audio samples, update docs [Kelly]
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
   * Inform partners of release [Kelly]
-  * Add documentation on GPU vs CPU speed (PR Submitted) [Kelly]
   * Get GPU K80 speed [Michael]
   * Add issue template [Reuben]
   * Add link to Rust binding [Kelly]
