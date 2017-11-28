@@ -7,7 +7,7 @@
   * Remake gif using github releases model + LibriVox clean audio samples, update docs [Kelly]
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
   * Inform partners of release [Kelly]
-  * Add link to Rust binding [Kelly]
+  * Add link to Rust binding (In Release notes) [Kelly]
 
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
