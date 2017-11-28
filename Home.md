@@ -15,8 +15,6 @@ Welcome to the DeepSpeech wiki. This space is meant to hold answers to questions
 
 # Frequently Asked Questions
 
-### Can I just use the model without any training? If no, can I download a pretrained model?
-
 ### How can I train using my own data?
 
 The easiest way to train on a custom dataset is to write your own importer that knows the structure of your audio and text files. All you have to do is generate CSV files for your splits with three columns `wav_filename`, `wav_filesize` and `transcript` that specify the path to the WAV file, its size, and the corresponding transcript text for each of your train, validation and test splits.
@@ -32,6 +30,22 @@ We save checkpoints ([documentation](https://www.tensorflow.org/programmers_guid
 ### How can I train on Amazon AWS/Google CloudML/my favorite platform?
 
 Currently we train on our own hardware with NVIDIA Titan X's, so we don't have answers for those questions. Contributions are welcome!
+
+### I get an error about lm::FormatLoadException during training
+
+If you get an error that looks like this:
+
+```
+Loading the LM will be faster if you build a binary file.
+Reading data/lm/lm.binary
+----5---10---15---20---25---30---35---40---45---50---55---60---65---70---75---80---85---90---95--100
+terminate called after throwing an instance of 'lm::FormatLoadException'
+  what():  native_client/kenlm/lm/read_arpa.cc:65 in void lm::ReadARPACounts(util::FilePiece&, std::vector<long unsigned int>&) threw FormatLoadException.
+first non-empty line was "version https://git-lfs.github.com/spec/v1" not \data\. Byte: 43
+Aborted (core dumped)
+```
+
+Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
 ### Add your own question/answer
 
