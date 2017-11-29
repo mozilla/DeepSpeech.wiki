@@ -3,8 +3,6 @@
 ## Agenda (04/19/2017)
 
 * **Release TODO**
-  * Re-Generate and Re-Test CV data set [Tilman]
-  * Remake gif (PR in queue) [Kelly]
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
   * Inform partners of release [Kelly]
 
