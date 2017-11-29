@@ -4,7 +4,6 @@
 
 * **Release TODO**
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
-  * Inform partners of release [Kelly]
 
 * **All-Hands TODO**
   * Demo using pb? [Reuben]
