@@ -8,7 +8,7 @@
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
-    - [How to build your homemade DEEPSPEECH model, from scratch! TUTO](#How-to-build-your-homemade-DEEPSPEECH-model-from-scratch-TUTO)
+    - [How to build your homemade DEEPSPEECH model, from scratch! TUTO](#How-to-build-your-homemade-deepspeech-model-from-scratch-tuto)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -96,7 +96,7 @@ Note about the textfiles :
 
 * Each CSV file must start with lign: 
 **wav_filename,wav_filesize,transcript**
-* And an example of my train.csv content: 
+* And an example of my test.csv content: 
 ```
     /home/nvidia/DeepSpeech/data/alfred/test/record.1.wav,85484,qui es-tu et qui est-il
     /home/nvidia/DeepSpeech/data/alfred/test/record.2.wav,97004,quel est ton nom ou comment tu t'appelles...
@@ -249,6 +249,7 @@ My Model : (I didn't really respect percentage LOL)
 * dev dir : 1500
 * test dir : 170
 * model stopped by Early_stop param with a 0.06 Wer.
+
 Sure I'll do better with more material (wav's and transcripts)
 
 Enjoy your model with inferences.               Vincent FOUCAULT
