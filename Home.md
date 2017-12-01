@@ -8,6 +8,7 @@
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
+    - [How to build your homemade DEEPSPEECH model, from scratch! TUTO](#How-to-build-your-homemade-DEEPSPEECH-model,-from-scratch!-TUTO)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -49,7 +50,7 @@ Aborted (core dumped)
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
 
-### COMPLETE TUTO : How to build your homemade DEEPSPEECH model, from scratch!** 
+### How to build your homemade DEEPSPEECH model, from scratch! TUTO 
 ---
 
 > For my robotic project, I needed to create a monospeaker model, with nearly 1000 sentences orders (not just single word !)
