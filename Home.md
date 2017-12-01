@@ -97,8 +97,11 @@ Note about the textfiles :
 ```
 
 * It seems that we should separe all wav's with the following ratio : 70 - 20 - 10 !
+
 **70%** of all wav's content in train dir, with corresponding **train.csv** file,
+
 **20%** in valid dir, with corresponding **valid.csv** file,
+
 **10%** in test dir, with corresponding **test.csv** file.
 
 **IMPORTANT : A wav file can only appear in one directory file.**
