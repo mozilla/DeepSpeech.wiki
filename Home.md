@@ -52,9 +52,7 @@ Then you forgot to install Git LFS before cloning the repository. Make sure you 
 
 ### How to build your homemade DEEPSPEECH mode from scratch TUTO 
 
-Personal experience. 
-
-Adapt with your needs...
+Adapt links and params with your needs...
 
  For my robotic project, I needed to create a small monospeaker model, with nearly 1000 sentences orders (not just single word !)
 
@@ -87,14 +85,14 @@ MATERIAL PREPARATION :
 * with your best editor, clean the file : all its characters MUST be present in alphabet.txt
 remove any punctuation, but you can keep the apostroph, if present in alphabet, as a character.
 
-2 - create 3 directories : **train**, **valid**, **test**.
+2 - create 3 directories : **train**, **dev**, **test**.
 
 3 - feed each dir. with corresponding wav's and a new transcript's textfile, as **CSV** file, 
 containing those specific wav's transcript..
 
 Note about the textfiles :  
 
-* you must have **train.csv  in** the **train dir**, **valid.csv  in valid dir** and  **test.csv  in test dir**
+* you should have **train.csv  in** the **train dir**, **dev.csv  in dev dir** and  **test.csv  in test dir**
 
 * Each CSV file must start with lign: 
 **wav_filename,wav_filesize,transcript**
@@ -108,7 +106,7 @@ Note about the textfiles :
 
 **70%** of all wav's content in train dir, with corresponding **train.csv** file,
 
-**20%** in valid dir, with corresponding **valid.csv** file,
+**20%** in dev dir, with corresponding **dev.csv** file,
 
 **10%** in test dir, with corresponding **test.csv** file.
 
@@ -151,9 +149,9 @@ We'll use the native_client "generate_trie" binary to create our trie file,
 ***Adapt your links !***
 ```
 /home/nvidia/tensorflow/bazel-bin/native_client/generate_trie /
-/home/nvidia/DeepSpeech/data/vocabulary.txt /
+/home/nvidia/DeepSpeech/data/alphabet.txt /
 /home/nvidia/DeepSpeech/data/lm.binary /
-/home/nvidia/DeepSpeech/data/texte_complet_allege.txt /
+/home/nvidia/DeepSpeech/data/vocabulary.txt /
 /home/nvidia/DeepSpeech/data/trie
 ```
 ---
@@ -161,8 +159,8 @@ We'll use the native_client "generate_trie" binary to create our trie file,
 RUN MODEL CREATION :
 
 ---
- *Well, we can pause, and take a coffe...*
 
+Verify your directories : 
 
 
 * TRAIN
@@ -174,9 +172,9 @@ RUN MODEL CREATION :
   record.2.wav...(remember : all wav's are different)
 
  
-* VALID
+* DEV
 
-  valid.csv
+  dev.csv
 
   record.1.wav
 
@@ -244,7 +242,16 @@ Now, run the file IN YOUR DEEPSPEECH directory :
 
 IF everything worked correctly, you should now have a ```/model_export/output_graph.pb``` ,your model.
 
-Enjoy your model with inferences.
+My Model : (I didn't really respect percentage LOL)
+
+* model size (bp) : 17.9mo
+* train dir : 5700 wav's (3-5s/wav)
+* dev dir : 1500
+* test dir : 170
+* model stopped by Early_stop param with a 0.06 Wer.
+Sure I'll do better with more material (wav's and transcripts)
+
+Enjoy your model with inferences.               Vincent FOUCAULT
 
 ---
 
