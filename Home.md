@@ -8,7 +8,7 @@
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
-    - [How to build your homemade DEEPSPEECH model, from scratch! TUTO](#How-to-build-your-homemade-DEEPSPEECH-model,-from-scratch!-TUTO)
+    - [How to build your homemade DEEPSPEECH model, from scratch! TUTO](#How-to-build-your-homemade-DEEPSPEECH-model-from-scratch-TUTO)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
