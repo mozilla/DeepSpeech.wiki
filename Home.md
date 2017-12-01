@@ -8,7 +8,7 @@
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
-    - [Tutorial How to build your homemade deepspeech mode from scratch](#Tutorial-How-to-build-your-homemade-deepspeech-mode-from-scratch)
+    - [Tutorial How to build your homemade deepspeech model from scratch](#Tutorial-How-to-build-your-homemade-deepspeech-model-from-scratch)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -50,7 +50,7 @@ Aborted (core dumped)
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
 
-### Tutorial How to build your homemade deepspeech mode from scratch 
+### Tutorial How to build your homemade deepspeech model from scratch 
 
 
 Adapt links and params with your needs...
