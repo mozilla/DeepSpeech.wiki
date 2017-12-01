@@ -168,20 +168,20 @@ RUN MODEL CREATION :
  
 * VALID
 
- valid.csv
+  valid.csv
 
- record.1.wav
+  record.1.wav
 
- record.2.wav...
+  record.2.wav...
 
 
 * TEST
 
- test.csv
+  test.csv
 
- record.1.wav
+  record.1.wav
 
- record.2.wav...
+  record.2.wav...
 
  
 * vocabulary.txt
@@ -228,6 +228,10 @@ python -u DeepSpeech.py \
   "$@"
 ```
 Adapt links to fit your needs...
+
+Now, run the file IN YOUR DEEPSPEECH directory : 
+``` /bin/run-alfred.sh  ```
+
 IF everything worked correctly, you should now have a ```/model_export/output_graph.pb``` ,your model.
 
 Enjoy your model with inferences.
