@@ -52,12 +52,18 @@ Then you forgot to install Git LFS before cloning the repository. Make sure you 
 
 ### How to build your homemade DEEPSPEECH mode from scratch TUTO 
 
-Personal experience. Adapt with your needs...
+Personal experience. 
+
+Adapt with your needs...
+
  For my robotic project, I needed to create a small monospeaker model, with nearly 1000 sentences orders (not just single word !)
+
  I recorded wav's with a *Respeaker Microphone Array* : 
+
  https://www.seeedstudio.com/ReSpeaker-Mic-Array-Far-field-w%2F-7-PDM-Microphones-p-2719.html
 
  Wav's were recorder with the following params :   **mono / 16 bits / 16 k**.
+
  The use of the *google vad* lib helped me to limit white space before/after each wav, but Deepspeech seems to process wav, and un-necessary white sound too. (But, removing white sound before processing, limits time spent for model creation !)
 
 ---
@@ -66,7 +72,9 @@ MATERIAL PREPARATION :
 
 ---
  * you should have a directory with all your waves (the more, the better !!)
+
  * and a textfile containing each wav complete transcript per lign (utf8 encoded)
+
  we'll call this textfile, ***the original textfile.***
 
 
@@ -114,7 +122,7 @@ LANGUAGE MODEL CREATION :
 ---
 Here, we use the **original textfile**, containing 100% of wav's transcripts, and we **rename** it **vocabulary.txt**
 
-We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
+We'll use the powerfull Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
 
 1 - Creating arpa file for binary build :
 ```
@@ -231,6 +239,8 @@ Adapt links to fit your needs...
 
 Now, run the file IN YOUR DEEPSPEECH directory : 
 ``` /bin/run-alfred.sh  ```
+
+ *you can leave the computer, watch an entire 12 episodes serie...before end process*
 
 IF everything worked correctly, you should now have a ```/model_export/output_graph.pb``` ,your model.
 
