@@ -113,6 +113,7 @@ LANGUAGE MODEL CREATION :
 
 ---
 Here, we use the **original textfile**, containing 100% of wav's transcripts, and we **rename** it **vocabulary.txt**
+
 We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
 
 1 - Creating arpa file for binary build :
@@ -120,7 +121,9 @@ We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/
 /bin/bin/./lmplz --text vocabulary.txt --arpa  words.arpa --o 3
 ```
  I asked Kenneth Heafield about  -o param ("order model to estimate")
+
  It seems that for small corpus (my case), a value from 3 to 4 seems to be the best way to success
+
  See lmplz params on web link, if needed.
 
 2 - creating binary file :
@@ -136,6 +139,7 @@ TRIE CREATION :
 We'll use the native_client "generate_trie" binary to create our trie file,
 
 -creating trie file :
+
 ***Adapt your links !***
 ```
 /home/nvidia/tensorflow/bazel-bin/native_client/generate_trie /
@@ -154,19 +158,31 @@ RUN MODEL CREATION :
 
 
 * TRAIN
+
   train.csv
+
   record.1.wav
+
   record.2.wav...(remember : all wav's are different)
+
  
 * VALID
+
  valid.csv
+
  record.1.wav
+
  record.2.wav...
 
+
 * TEST
+
  test.csv
+
  record.1.wav
+
  record.2.wav...
+
  
 * vocabulary.txt
 
