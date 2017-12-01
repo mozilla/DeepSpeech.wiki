@@ -48,6 +48,124 @@ Aborted (core dumped)
 
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
+
+### COMPLETE TUTO : How to build your homemade DEEPSPEECH model, from scratch!** 
+---
+
+> For my robotic project, I needed to create a monospeaker model, with nearly 1000 sentences orders (not just single word !)
+> I recorded wav's with a *Respeaker Microphone Array* : 
+> https://www.seeedstudio.com/ReSpeaker-Mic-Array-Far-field-w%2F-7-PDM-Microphones-p-2719.html
+
+> Wav's were recorder with the following params :   **mono / 16 bits / 16 k**.
+> The use of the *google vad* lib helped me to limit white space before/after each wav, but Deepspeech seems to process wav, and un-necessary white sound too. (But, removing white sound before processing, limits time spent for model creation !)
+
+---
+
+Material preparation :
+---
+---
+> * you should have a directory with all your waves (the more, the better !!)
+> * and a textfile containing each wav complete transcript per lign (utf8 encoded)
+> we'll call this textfile, ***the original textfile.***
+
+1 - original textfile cleaning : 
+
+* open the alphabet.txt textfile,
+* feed in your own alphabet,
+* save it
+* open the original textfile,
+* with your best editor, clean the file : all its characters MUST be present in alphabet.txt
+remove any punctuation, but you can keep the apostroph, if present in alphabet, as a character.
+
+2 - create 3 directories : **train**, **valid**, **test**.
+
+3 - feed each dir. with corresponding wav's and a new transcript's textfile, as **CSV** file, 
+containing those specific wav's transcript..
+
+Note about the textfiles :  
+
+* you must have **train.csv  in** the **train dir**, **valid.csv  in valid dir** and  **test.csv  in test dir**
+
+* Each CSV file must start with lign: 
+**wav_filename,wav_filesize,transcript**
+* And an example of my train.csv content: 
+**/home/nvidia/DeepSpeech/data/alfred/test/record.1.wav,85484,qui es-tu et qui est-il**
+**/home/nvidia/DeepSpeech/data/alfred/test/record.2.wav,97004,quel est ton nom ou comment tu t'appelles**
+...
+
+* It seems that we should separe all wav's with the following ratio : 70 - 20 - 10 !
+**70%** of all wav's content in train dir, with corresponding **train.csv** file,
+**20%** in valid dir, with corresponding **valid.csv** file,
+**10%** in test dir, with corresponding **test.csv** file.
+
+> IMPORTANT : A wav file can only appear in one directory file.
+> It's needed for good model creation (it could result in overfitting...)
+
+---
+
+Language model creation :
+---
+---
+> Here, we use the **original textfile**, containing 100% of wav's transcripts, and we **rename** it **vocabulary.txt**
+> We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
+
+1 - Creating arpa file for binary build :
+**/bin/bin/./lmplz --text vocabulary.txt --arpa  words.arpa --o 3**
+> I asked Kenneth Heafield about  -o param ("order model to estimate")
+> It seems that for small corpus (my case), a value from 3 to 4 seems to be the best way to success
+> See lmplz params on web link, if needed.
+
+2 - creating binary file :
+**/bin/bin/./build_binary -T -s words.arpa  lm.binary**
+
+---
+
+Trie creation :
+---
+---
+> We'll use the native_client "generate_trie" binary to create our trie file,
+
+-creating trie file :
+> Adapt your links !
+**/home/nvidia/tensorflow/bazel-bin/native_client/generate_trie /**
+**/home/nvidia/DeepSpeech/data/vocabulary.txt /**
+**/home/nvidia/DeepSpeech/data/lm.binary /**
+**/home/nvidia/DeepSpeech/data/texte_complet_allege.txt /**
+**/home/nvidia/DeepSpeech/data/trie**
+
+---
+
+Run model creation :
+---
+---
+> Well, we can pause, and take a coffe...
+
+Now, we have :
+
+* TRAIN
+ train.csv
+ wav1
+ wav2 
+ wav3... (remember : all wav's are different)
+ 
+* VALID
+valid.csv
+ wav1
+ wav2
+ wav3...
+
+* TEST
+test.csv
+ wav1
+ wav2
+ wav3...
+* vocabulary.txt
+
+* lm.binary
+
+* trie
+
+NEXT SOON...
 ### Add your own question/answer
 
 Please add your own questions and answers
