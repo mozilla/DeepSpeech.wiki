@@ -50,24 +50,25 @@ Aborted (core dumped)
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
 
-### How to build your homemade DEEPSPEECH model, from scratch! TUTO 
+### How to build your homemade DEEPSPEECH mode from scratch TUTO 
+
+Personal experience. Adapt with your needs...
+ For my robotic project, I needed to create a small monospeaker model, with nearly 1000 sentences orders (not just single word !)
+ I recorded wav's with a *Respeaker Microphone Array* : 
+ https://www.seeedstudio.com/ReSpeaker-Mic-Array-Far-field-w%2F-7-PDM-Microphones-p-2719.html
+
+ Wav's were recorder with the following params :   **mono / 16 bits / 16 k**.
+ The use of the *google vad* lib helped me to limit white space before/after each wav, but Deepspeech seems to process wav, and un-necessary white sound too. (But, removing white sound before processing, limits time spent for model creation !)
+
 ---
 
-> For my robotic project, I needed to create a monospeaker model, with nearly 1000 sentences orders (not just single word !)
-> I recorded wav's with a *Respeaker Microphone Array* : 
-> https://www.seeedstudio.com/ReSpeaker-Mic-Array-Far-field-w%2F-7-PDM-Microphones-p-2719.html
-
-> Wav's were recorder with the following params :   **mono / 16 bits / 16 k**.
-> The use of the *google vad* lib helped me to limit white space before/after each wav, but Deepspeech seems to process wav, and un-necessary white sound too. (But, removing white sound before processing, limits time spent for model creation !)
+MATERIAL PREPARATION :
 
 ---
+ * you should have a directory with all your waves (the more, the better !!)
+ * and a textfile containing each wav complete transcript per lign (utf8 encoded)
+ we'll call this textfile, ***the original textfile.***
 
-Material preparation :
----
----
-> * you should have a directory with all your waves (the more, the better !!)
-> * and a textfile containing each wav complete transcript per lign (utf8 encoded)
-> we'll call this textfile, ***the original textfile.***
 
 1 - original textfile cleaning : 
 
@@ -90,83 +91,130 @@ Note about the textfiles :
 * Each CSV file must start with lign: 
 **wav_filename,wav_filesize,transcript**
 * And an example of my train.csv content: 
-**/home/nvidia/DeepSpeech/data/alfred/test/record.1.wav,85484,qui es-tu et qui est-il**
-**/home/nvidia/DeepSpeech/data/alfred/test/record.2.wav,97004,quel est ton nom ou comment tu t'appelles**
-...
+```
+    /home/nvidia/DeepSpeech/data/alfred/test/record.1.wav,85484,qui es-tu et qui est-il
+    /home/nvidia/DeepSpeech/data/alfred/test/record.2.wav,97004,quel est ton nom ou comment tu t'appelles...
+```
 
 * It seems that we should separe all wav's with the following ratio : 70 - 20 - 10 !
 **70%** of all wav's content in train dir, with corresponding **train.csv** file,
 **20%** in valid dir, with corresponding **valid.csv** file,
 **10%** in test dir, with corresponding **test.csv** file.
 
-> IMPORTANT : A wav file can only appear in one directory file.
-> It's needed for good model creation (it could result in overfitting...)
+**IMPORTANT : A wav file can only appear in one directory file.**
+**It's needed for good model creation (it could result in overfitting...)**
 
 ---
 
-Language model creation :
+LANGUAGE MODEL CREATION :
+
 ---
----
-> Here, we use the **original textfile**, containing 100% of wav's transcripts, and we **rename** it **vocabulary.txt**
-> We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
+Here, we use the **original textfile**, containing 100% of wav's transcripts, and we **rename** it **vocabulary.txt**
+We'll use the powerful Kenlm tools for our LM build : http://kheafield.com/code/kenlm/estimation/
 
 1 - Creating arpa file for binary build :
-**/bin/bin/./lmplz --text vocabulary.txt --arpa  words.arpa --o 3**
-> I asked Kenneth Heafield about  -o param ("order model to estimate")
-> It seems that for small corpus (my case), a value from 3 to 4 seems to be the best way to success
-> See lmplz params on web link, if needed.
+```
+/bin/bin/./lmplz --text vocabulary.txt --arpa  words.arpa --o 3
+```
+ I asked Kenneth Heafield about  -o param ("order model to estimate")
+ It seems that for small corpus (my case), a value from 3 to 4 seems to be the best way to success
+ See lmplz params on web link, if needed.
 
 2 - creating binary file :
-**/bin/bin/./build_binary -T -s words.arpa  lm.binary**
+```
+/bin/bin/./build_binary -T -s words.arpa  lm.binary
+```
 
 ---
 
-Trie creation :
+TRIE CREATION :
+
 ---
----
-> We'll use the native_client "generate_trie" binary to create our trie file,
+We'll use the native_client "generate_trie" binary to create our trie file,
 
 -creating trie file :
-> Adapt your links !
-**/home/nvidia/tensorflow/bazel-bin/native_client/generate_trie /**
-**/home/nvidia/DeepSpeech/data/vocabulary.txt /**
-**/home/nvidia/DeepSpeech/data/lm.binary /**
-**/home/nvidia/DeepSpeech/data/texte_complet_allege.txt /**
-**/home/nvidia/DeepSpeech/data/trie**
-
+***Adapt your links !***
+```
+/home/nvidia/tensorflow/bazel-bin/native_client/generate_trie /
+/home/nvidia/DeepSpeech/data/vocabulary.txt /
+/home/nvidia/DeepSpeech/data/lm.binary /
+/home/nvidia/DeepSpeech/data/texte_complet_allege.txt /
+/home/nvidia/DeepSpeech/data/trie
+```
 ---
 
-Run model creation :
----
----
-> Well, we can pause, and take a coffe...
+RUN MODEL CREATION :
 
-Now, we have :
+---
+ *Well, we can pause, and take a coffe...*
+
+
 
 * TRAIN
- train.csv
- wav1
- wav2 
- wav3... (remember : all wav's are different)
+  train.csv
+  record.1.wav
+  record.2.wav...(remember : all wav's are different)
  
 * VALID
-valid.csv
- wav1
- wav2
- wav3...
+ valid.csv
+ record.1.wav
+ record.2.wav...
 
 * TEST
-test.csv
- wav1
- wav2
- wav3...
+ test.csv
+ record.1.wav
+ record.2.wav...
+ 
 * vocabulary.txt
 
 * lm.binary
 
 * trie
 
-NEXT SOON...
+2 - Write your run file :
+
+***run-alfred.sh***:
+```
+#!/bin/sh
+set -xe
+if [ ! -f DeepSpeech.py ]; then
+    echo "Please make sure you run this from DeepSpeech's top level directory."
+    exit 1
+fi;
+
+python -u DeepSpeech.py \
+  --train_files /home/nvidia/DeepSpeech/data/alfred/train/train.csv \
+  --dev_files /home/nvidia/DeepSpeech/data/alfred/dev/dev.csv \
+  --test_files /home/nvidia/DeepSpeech/data/alfred/test/test.csv \
+  --train_batch_size 80 \
+  --dev_batch_size 80 \
+  --test_batch_size 40 \
+  --n_hidden 375 \
+  --epoch 33 \
+  --validation_step 1 \
+  --early_stop True \
+  --earlystop_nsteps 6 \
+  --estop_mean_thresh 0.1 \
+  --estop_std_thresh 0.1 \
+  --dropout_rate 0.22 \
+  --learning_rate 0.00095 \
+  --report_count 100 \
+  --use_seq_length False \
+  --export_dir /home/nvidia/DeepSpeech/data/alfred/results/model_export/ \
+  --checkpoint_dir /home/nvidia/DeepSpeech/data/alfred/results/checkout/ \
+  --decoder_library_path /home/nvidia/tensorflow/bazel-bin/native_client/libctc_decoder_with_kenlm.so \
+  --alphabet_config_path /home/nvidia/DeepSpeech/data/alfred/vocabulary.txt \
+  --lm_binary_path /home/nvidia/DeepSpeech/data/alfred/lm.binary \
+  --lm_trie_path /home/nvidia/DeepSpeech/data/alfred/trie \
+  "$@"
+```
+Adapt links to fit your needs...
+IF everything worked correctly, you should now have a ```/model_export/output_graph.pb``` ,your model.
+
+Enjoy your model with inferences.
+
+---
+
 ### Add your own question/answer
 
 Please add your own questions and answers
