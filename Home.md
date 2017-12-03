@@ -4,6 +4,7 @@
 
 - [Introduction](#introduction)
 - [Frequently Asked Questions](#frequently-asked-questions)
+    - [Where do I get pre-trained models?](#where-do-i-get-pre-trained-models)
     - [How can I train using my own data?](#how-can-i-train-using-my-own-data)
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
@@ -15,6 +16,10 @@
 Welcome to the DeepSpeech wiki. This space is meant to hold answers to questions that are not related to the code or the project's goals, so it should not to be an issue, and are common enough to warrant a dedicated place for documentation. Some examples of good topics are how to deploy our code on your favorite cloud provider, how to train on your own custom dataset, or how to use the native client on your favorite platform or framework. We don't currently have answers to all of those questions, so contributions are welcome!
 
 # Frequently Asked Questions
+
+### Where do I get pre-trained models?
+
+DeepSpeech cannot do speech-to-text without a trained model file. You can create your own (see below), or use pre-trained model files available on the [releases page](https://github.com/mozilla/DeepSpeech/releases).
 
 ### How can I train using my own data?
 
