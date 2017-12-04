@@ -1,5 +1,30 @@
 # DeepSpeech Weekly
 
+## Agenda (04/12/2017)
+
+**Review of on-going work**
+* TF 1.4 support landed [Alex]
+* Python 2.7, 3.4, 3.5 and 3.6 builds of our TensorFlow fork [Alex]
+* General fixes for problems encountered by users [Alex]
+* Removed dependency on older version of SciPy [Alex]
+* TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
+* Ran benchmarks comparing impact of AVX/AVX2 instructions. [Almost no difference in inference time.](https://user-images.githubusercontent.com/1645737/33563216-a3f015ea-d917-11e7-8753-35ec773f6820.png) [Alex]
+* Almost done collecting dataset for summarization [Anurag]
+* Ran benchmarks on GRU vs LSTM. LSTM converging faster [Anurag]
+* TODO: tune hyperparameters over current architecture [Anurag]
+* TODO: test orthogonal RNNs [Anurag]
+* Got test epochs to work with frozen models [Reuben]
+* Fixed data race in feeding code that caused non-deterministic Word Error Rates when running on a single machine [Reuben]
+* TODO: Integrating frozen model testing into our main code [Reuben]
+* Working on voice agent demo [Tilman]
+* Looking into making inference streamable [Tilman]
+* TODO: benchmark runs with different architectures (unidirectional vs. bidirectional) [Tilman]
+
+**Discussion**
+* Should we disable AVX2 in our TensorFlow packages?
+* Should we do tests on macOS? Alex checking if we can get mac minis as workers.
+
+
 ## Agenda (04/19/2017)
 
 * **Release TODO**
