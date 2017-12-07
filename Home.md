@@ -53,6 +53,7 @@ Aborted (core dumped)
 
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
+### Is it possible to use AMD GPUs with DeepSpeech?
 
 ### Add your own question/answer
 
