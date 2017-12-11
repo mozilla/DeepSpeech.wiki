@@ -25,7 +25,7 @@
 * Should we do tests on macOS? Alex checking if we can get mac minis as workers.
 
 
-## Agenda (04/19/2017)
+## Agenda (19/11/2017)
 
 * **Release TODO**
   * Go live with the Hacks blog post (Wait until Wednesday 8am PST) [Reuben]
@@ -37,7 +37,7 @@
   * TF 1.4 support finish at all-hands
   * How to support JS in future with no SWIG support
 
-## Agenda (04/19/2017)
+## Agenda (12/11/2017)
 
 * **Release TODO**
   * Test CV data set [Tilman]
