@@ -3,7 +3,7 @@
 ## Agenda (20/12/2017)
 
 * **Release TODO**
-  * Harmonize WER with Kaldi's WER
+  * Harmonize WER with Kaldi's WER [Kelly or Tilman]
   * Train model with same hyperparameters as in 0.1.0 model [Kelly]
   * TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
   * TODO: Integrating frozen model testing into our main code [Reuben]
