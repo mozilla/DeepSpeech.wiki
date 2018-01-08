@@ -3,7 +3,7 @@
 ## Agenda (08/01/2018)
 
 * **Announcements**
-  * Eren!
+  * **Eren**!
   * Work week: Week of February 12
 
 * **Release 0.1.1**
