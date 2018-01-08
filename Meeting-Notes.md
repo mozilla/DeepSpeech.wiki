@@ -4,7 +4,7 @@
 
 * **Release 0.1.1**
   * Train model with same hyperparameters as in 0.1.0 model [Kelly] (done)
-  * Harmonize WER with Kaldi's WER [Kelly, Tilman, Reuben] (done) [WER 5.6% on librivox clean test]
+  * Harmonize WER with Kaldi's WER (done) [WER 5.6% on librivox clean test]
   * TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
   * TODO: Integrating frozen model testing into our main code [Reuben]
 
