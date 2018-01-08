@@ -12,13 +12,13 @@
 * **Discussion**
   * Broad 2018 Goals
     * Ship 3 ML based technologies and/or services in Firefox
-    * Explore ML + Data business models
     * Release Speech-to-Text engine + models w/<10% WER on 2 other data sets
     * Release Speech-to-Text engine and non-English model
     * Release RiP3 Speech-to-Text engine and English model(s)
     * Release Text-to-Speech engine + English model(s)
     * Common Voice as Largest Open English Corpus + another language
     * Support Assistants group with required ML algorithms and models
+    * Explore ML + Data business models
   * Work week initial agenda
     * Deep Speech additional languages
     * Pipsqueak (Deep Speech on RPi3)
