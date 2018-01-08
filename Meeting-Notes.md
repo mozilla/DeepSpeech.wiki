@@ -31,7 +31,7 @@
     * Virtual Assistant Work (Details dependent upon Jofish's team's needs)
 
 * **Review of on-going work**
-  * **Eren **
+  * **Eren**
      * Orientation
      * STT Engine
   * **Tilman**
