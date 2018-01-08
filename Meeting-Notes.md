@@ -3,7 +3,7 @@
 ## Agenda (08/01/2018)
 
 * **Release 0.1.1**
-  * Harmonize WER with Kaldi's WER [Kelly] (done)
+  * Harmonize WER with Kaldi's WER [Kelly] (done) [WER 5.6% on librivox clean test]
   * Train model with same hyperparameters as in 0.1.0 model [Kelly] (done)
   * TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
   * TODO: Integrating frozen model testing into our main code [Reuben]
