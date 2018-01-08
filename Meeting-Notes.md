@@ -34,7 +34,7 @@
 * **Review of on-going work**
   * **Eren**
      * Orientation
-     * STT Engine
+     * TTS Engine
   * **Tilman**
     * Corpus creation
     * Audio augmentation
@@ -42,7 +42,7 @@
     * Addressing PR comments
   * **Reuben**
     * Issue 1156 (Language model incorrectly drops spaces)
-    * STT Engine
+    * TTS Engine
   * **Kelly**
      * Training production model on cluster [done]
      * Spec'ing out more servers [done]
