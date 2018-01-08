@@ -12,6 +12,7 @@
   * Integrating frozen model testing into our main code [Reuben] (done not merged)
   * TODO: Create pb file [Kelly]
   * TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
+  * TODO: Document training from pb [Reuben]
 
 * **Discussion**
   * Broad 2018 Goals
