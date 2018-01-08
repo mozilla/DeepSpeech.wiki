@@ -1,5 +1,48 @@
 # DeepSpeech Weekly
 
+## Agenda (08/01/2018)
+
+* **Release 0.1.1**
+  * Harmonize WER with Kaldi's WER [Kelly] (done)
+  * Train model with same hyperparameters as in 0.1.0 model [Kelly] (done)
+  * TODO: Link deepspeech properly on macOS (@executable_path) [Alex]
+  * TODO: Integrating frozen model testing into our main code [Reuben]
+
+* **Discussion**
+  * Broad 2018 Goals
+    * Ship 3 ML based technologies and/or services in Firefox
+    * Explore ML + Data business models
+    * Release Speech-to-Text engine + models w/<10% WER on 2 other data sets
+    * Release Speech-to-Text engine and non-English model
+    * Release RiP3 Speech-to-Text engine and English model(s)
+    * Release Text-to-Speech engine + English model(s)
+    * Common Voice as Largest Open English Corpus + another language
+    * Support Assistants group with required ML algorithms and models
+  * Work week initial agenda
+    * Deep Speech additional languages
+    * Pipsqueak (Deep Speech on RPi3)
+    * TTS engine initial architecture
+    * Virtual Assistant Work (Details dependent upon Jofish's team's needs)
+
+* **Review of on-going work**
+  * **Tilman**
+    * Corpus creation
+    * Audio augmentation
+    * Job scheduler
+    * Addressing PR comments
+  * **Reuben**
+    * Issue 1156 (Language model incorrectly drops spaces)
+    * STT Engine
+  * **Kelly**
+     * Training production model on cluster [done]
+     * Specing out more servers [done]
+     * Working on getting new hardware [done]
+     * Working on getting UPS+PDU [doing]
+  * **Alexandre (Sick)**
+  * **Eren (In NY,NY)**
+     * Orientation
+     * STT Engine
+
 ## Agenda (20/12/2017)
 
 * **Release 0.1.1**
