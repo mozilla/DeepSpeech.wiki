@@ -20,6 +20,7 @@
     * Support Assistants group with required ML algorithms and models
     * Explore ML + Data business models
   * Work week initial agenda
+    * Deep Speech streaming support
     * Deep Speech additional languages
     * Pipsqueak (Deep Speech on RPi3)
     * TTS engine initial architecture
