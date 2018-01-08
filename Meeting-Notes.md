@@ -36,9 +36,9 @@
     * STT Engine
   * **Kelly**
      * Training production model on cluster [done]
-     * Specing out more servers [done]
-     * Working on getting new hardware [done]
-     * Working on getting UPS+PDU [doing]
+     * Spec'ing out more servers [done]
+     * Working on getting new hardware (Everything signed, waiting on payment + delivery) [done]
+     * Working on getting UPS+PDU (Waiting on Bebenita) [doing]
   * **Alexandre (Sick)**
   * **Eren (In NY,NY)**
      * Orientation
