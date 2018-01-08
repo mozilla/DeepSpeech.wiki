@@ -2,6 +2,10 @@
 
 ## Agenda (08/01/2018)
 
+* **Announcements**
+  * Eren!
+  * Work week: Week of February 12
+
 * **Release 0.1.1**
   * Train model with same hyperparameters as in 0.1.0 model [Kelly] (done)
   * Harmonize WER with Kaldi's WER (done) [WER 5.6% on librivox clean test]
