@@ -31,6 +31,9 @@
     * Virtual Assistant Work (Details dependent upon Jofish's team's needs)
 
 * **Review of on-going work**
+  * **Eren **
+     * Orientation
+     * STT Engine
   * **Tilman**
     * Corpus creation
     * Audio augmentation
@@ -45,9 +48,6 @@
      * Working on getting new hardware (Everything signed, waiting on payment + delivery) [done]
      * Working on getting UPS+PDU (Waiting on Bebenita) [doing]
   * **Alexandre (Sick)**
-  * **Eren (In NY,NY)**
-     * Orientation
-     * STT Engine
 
 ## Agenda (20/12/2017)
 
