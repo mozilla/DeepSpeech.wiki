@@ -11,7 +11,7 @@
   * Harmonize WER with Kaldi's WER (done) [WER 5.6% on librivox clean test]
   * Integrating frozen model testing into our main code [Reuben] (done not merged)
   * TODO: Create pb file [Kelly]
-  * --TODO: Link deepspeech properly on macOS (@executable_path) [Alex]-- Fixed in #1051
+  * ~~TODO: Link deepspeech properly on macOS (@executable_path) [Alex]~~ Fixed in #1051
   * TODO: Document training from pb [Reuben]
 
 * **Discussion**
