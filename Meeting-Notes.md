@@ -17,7 +17,7 @@
     * Job Scheduler 
     * Deep Speech streaming support [Point Person:Tilman]
     * Deep Speech additional languages [Point Person:Kelly]
-    * Pipsqueak (Deep Speech on RPi3) [Point Person:Alex]
+    * Pipsqueak (Deep Speech on RPi3) (Should also explore arch variations) [Point Person:Alex]
     * TTS engine initial architecture [Point People:Reuben+Eren]
     * Virtual Assistant Work (Initial possibilities: Intent parser, keyword spotter, conversational agent...)
     * Automatic summarization
