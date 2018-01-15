@@ -7,6 +7,7 @@
   * Create pb file [Kelly] (done)
   * TODO: Document training from pb [Reuben]
   * TODO: Create release notes [All]
+    * Add list of contributors since last release [Kelly]
 
 * **Discussion**
   * Adversarial Attacks ([1801.01944](https://arxiv.org/abs/1801.01944), [1801.00554](https://arxiv.org/abs/1801.00554)...)
