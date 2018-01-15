@@ -7,7 +7,7 @@
   * Create pb file [Kelly] (done)
   * TODO: Document training from pb [Reuben]
   * TODO: Create release notes [All]
-    * Add leading section of Changes
+    * Add leading section of Changes [All]
     * Add list of contributors since last release [Kelly]
 
 * **Discussion**
