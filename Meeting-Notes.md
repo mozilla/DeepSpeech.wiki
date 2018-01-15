@@ -34,6 +34,7 @@
      * Working on getting new hardware (Everything signed, waiting on payment + delivery) [done]
      * Working on getting UPS+PDU (Quote took too long to process, new quote active and in flight) [doing]
      * Conversational agent research
+     * Preparations for Release 0.1.1
   * **Alexandre**
      * New OS X workers
 
