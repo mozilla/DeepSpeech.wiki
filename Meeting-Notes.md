@@ -7,6 +7,7 @@
   * Create pb file [Kelly] (done)
   * TODO: Document training from pb [Reuben]
   * TODO: Create release notes [All]
+  * Nice to have: Monolithic TF [Alex]
 
 * **Discussion**
   * Adversarial Attacks ([1801.01944](https://arxiv.org/abs/1801.01944), [1801.00554](https://arxiv.org/abs/1801.00554)...)
