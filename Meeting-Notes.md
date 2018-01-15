@@ -15,7 +15,7 @@
     * Deep Speech additional languages
     * Pipsqueak (Deep Speech on RPi3)
     * TTS engine initial architecture
-    * Virtual Assistant Work
+    * Virtual Assistant Work (Initial possibilities: Intent parser, keyword spotter, conversational agent...)
     * Automatic summarization
 
 * **Review of on-going work**
