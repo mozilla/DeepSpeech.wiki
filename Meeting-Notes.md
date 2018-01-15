@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (15/01/2018)
+
+* **Release 0.1.1**
+  * Integrating frozen model testing into our main code [Reuben] (done)
+  * Create pb file [Kelly] (done)
+  * TODO: Document training from pb [Reuben]
+
+* **Discussion**
+  * Adversarial Attacks (1801.01944, 1801.00554...)
+  * Work week initial agenda
+    * Job Scheduler
+    * Deep Speech streaming support
+    * Deep Speech additional languages
+    * Pipsqueak (Deep Speech on RPi3)
+    * TTS engine initial architecture
+    * Virtual Assistant Work
+    * Automatic summarization
+
+* **Review of on-going work**
+  * **Eren**
+     * Orientation
+     * TTS Engine
+  * **Tilman**
+    * Corpus creation
+    * Audio augmentation
+    * Job scheduler
+    * Addressing PR comments
+  * **Reuben**
+    * Issue 1156 (Language model incorrectly drops spaces)
+    * TTS Engine
+  * **Kelly**
+     * Working on getting new hardware (Everything signed, waiting on payment + delivery) [done]
+     * Working on getting UPS+PDU (Quote took too long to process, new quote active and in flight) [doing]
+     * Conversational agent research
+  * **Alexandre**
+     * New OS X workers
+
 ## Agenda (08/01/2018)
 
 * **Announcements**
