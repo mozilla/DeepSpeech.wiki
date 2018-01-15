@@ -14,11 +14,11 @@
   * Adversarial Attacks ([1801.01944](https://arxiv.org/abs/1801.01944), [1801.00554](https://arxiv.org/abs/1801.00554)...)
     * Open issue on [1801.01944](https://arxiv.org/abs/1801.01944)
   * Work week initial agenda
-    * Job Scheduler
-    * Deep Speech streaming support
-    * Deep Speech additional languages
-    * Pipsqueak (Deep Speech on RPi3)
-    * TTS engine initial architecture
+    * Job Scheduler 
+    * Deep Speech streaming support [Point Person:Tilman]
+    * Deep Speech additional languages [Point Person:Kelly]
+    * Pipsqueak (Deep Speech on RPi3) [Point Person:Alex]
+    * TTS engine initial architecture [Point People:Reuben+Eren]
     * Virtual Assistant Work (Initial possibilities: Intent parser, keyword spotter, conversational agent...)
     * Automatic summarization
 
