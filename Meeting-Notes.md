@@ -8,7 +8,7 @@
   * TODO: Document training from pb [Reuben]
 
 * **Discussion**
-  * Adversarial Attacks (1801.01944, 1801.00554...)
+  * Adversarial Attacks ([1801.01944](https://arxiv.org/abs/1801.01944), [1801.00554](https://arxiv.org/abs/1801.00554)...)
   * Work week initial agenda
     * Job Scheduler
     * Deep Speech streaming support
