@@ -58,3 +58,7 @@ Then you forgot to install Git LFS before cloning the repository. Make sure you 
 ### Add your own question/answer
 
 Please add your own questions and answers
+
+Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
+
+I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
