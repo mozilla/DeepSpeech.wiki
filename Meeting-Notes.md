@@ -38,24 +38,22 @@
       * Automatic Summarization (⅛ Day) [Kelly]
         * Introduction to  Mozilla's Automatic Summarization Work
         * Mozilla's Automatic Summarization Corpora
+      * Dinner
     * **Wednesday**
       * TTS engine initial architecture (½ Day) [Reuben+Eren]
       * Lunch
-      * TTS engine initial architecture (½ Day) [Reuben+Eren]
+      * Automatic Summarization Firefox integration (¼ Day) [Kelly+Martin]
+        * 3rd Party Automatic Summarization integration (Unknown) [Martin]
+        * Mozilla's Automatic Summarization integration (Unknown) [Martin]
+      * TTS + STT Firefox integration [Kelly + All]
     * **Thursday**
-      * STT + TTS Firefox integration (½ Day) [Kelly+Alex+TBD]
-        * WebSpeech API - API/implementation overview (1 Hour) [Kelly]
-        * WebAssembly Integration (Unknown) [TBD]
-        * VoiceXML, SSML, or something completely different (Unknown) [TBD]
+      * Heads Down Working
       * Lunch
-        * Automatic Summarization Firefox integration (¼ Day) [Kelly+Martin]
-          * 3rd Party Automatic Summarization integration (Unknown) [Martin]
-          * Mozilla's Automatic Summarization integration (Unknown) [Martin]
-      * Dinner
+      * Heads Down Working
     * **Friday**
-      * TBD
+      * Heads Down Working
       * Lunch
-      * TBD
+      * Heads Down Working
   * Work week presentation template[[2](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
 
 * **Review of on-going work**
