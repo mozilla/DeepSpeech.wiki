@@ -27,13 +27,13 @@
         * Presentation on Pipsqueak (1 hour)
         * Feedback/Suggestions on Pipsqueak - Tie in with Deep Speech streaming support (1 hour)
     * **Tuesday**
-      * Deep Speech additional languages (½ Day) [Kelly+Michael]
+      * Deep Speech additional languages (¼ Day) [Kelly+Michael]
         * Common Voice additional languages (1 hour) [Michael]
         * Deep Speech additional languages (1 hour) [Kelly]
-      * Virtual Assistant Work (½ Day) [Kelly]
+      * Virtual Assistant Work (⅛ Day) [Kelly]
         * Introduction to Scout - Mozilla's Virtual Assistant
         * Survey of Possible Asks - Intent parser, keyword spotter...
-      * Automatic Summarization (¼ Day) [Kelly]
+      * Automatic Summarization (⅛ Day) [Kelly]
         * Introduction to  Mozilla's Automatic Summarization Work
         * Mozilla's Automatic Summarization Corpora
     * **Wednesday**
