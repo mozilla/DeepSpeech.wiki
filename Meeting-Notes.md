@@ -76,6 +76,7 @@
      * Preparations for Release 0.1.1
      * Preparations for Work Week
      * Common Voice Work Week
+     * AlphaGo Zero Presentation
   * **Alexandre**
      * New OS X workers
 
