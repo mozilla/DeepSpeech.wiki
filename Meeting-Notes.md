@@ -44,10 +44,9 @@
       * TTS engine initial architecture (½ Day) [Reuben+Eren]
     * **Thursday**
       * STT + TTS Firefox integration (½ Day) [Kelly+Alex+TBD]
-        * Integration Possibilities
-          * WebSpeech API (½ Hour) [Kelly]
-          * WebSpeech API Firefox Integration (½ Hour) [Kelly]
-          * WebAssembly Integration (Unknown) [¿Alex?]
+        * WebSpeech API - API/implementation overview (1 Hour) [Kelly]
+        * WebAssembly Integration (Unknown) [TBD]
+        * VoiceXML, SSML, or something completely different (Unknown) [TBD]
       * Lunch
       * Dinner
     * **Friday**
