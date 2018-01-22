@@ -57,6 +57,24 @@
       * Lunch
       * TBD
 
+* **Review of on-going work**
+  * **Eren**
+     * Orientation
+     * TTS Engine
+  * **Tilman**
+    * FOSDEM Presentation
+  * **Reuben**
+    * Issue 1156 (Language model incorrectly drops spaces)
+    * TTS Engine
+  * **Kelly**
+     * Working on getting UPS+PDU (Waiting on Finance's PO) [doing]
+     * Conversational agent research
+     * Preparations for Release 0.1.1
+     * Preparations for Work Week
+     * Common Voice Work Week
+  * **Alexandre**
+     * New OS X workers
+
 ## Agenda (15/01/2018)
 
 * **Release 0.1.1**
