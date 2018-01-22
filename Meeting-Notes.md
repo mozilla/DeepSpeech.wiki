@@ -1,5 +1,24 @@
 # DeepSpeech Weekly
 
+## Agenda (22/01/2018)
+
+* **Release 0.1.1**
+  * Document training from pb [Reuben] (done)
+  * Create release notes [All] (done)
+    * Add leading section of Changes [All] (done)
+    * Add list of contributors since last release [Kelly] (done)
+
+* **Discussion**
+  * Work week initial agenda
+    * Job Scheduler [Tilman]
+    * Deep Speech streaming support [Tilman]
+    * Deep Speech additional languages [Kelly]
+    * Pipsqueak (Deep Speech on RPi3) (General) [Alex]
+    * Pipsqueak (Deep Speech on RPi3) (Architectural variations) (TBD)
+    * TTS engine initial architecture [Reuben+Eren]
+    * Virtual Assistant Work (Initial possibilities: Intent parser, keyword spotter, conversational agent...) [Kelly]
+    * Automatic Summarization [Kelly]
+
 ## Agenda (15/01/2018)
 
 * **Release 0.1.1**
