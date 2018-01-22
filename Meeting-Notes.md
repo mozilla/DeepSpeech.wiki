@@ -35,7 +35,7 @@
         * Introduction to  Mozilla's Automatic Summarization Work
         * Mozilla's Automatic Summarization Corpora
     * **Wednesday**
-    * TTS engine initial architecture (1 Day) [Reuben+Eren]
+      * TTS engine initial architecture (1 Day) [Reuben+Eren]
 
 ## Agenda (15/01/2018)
 
