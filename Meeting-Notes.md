@@ -42,6 +42,8 @@
       * TTS engine initial architecture (½ Day) [Reuben+Eren]
       * Lunch
       * TTS engine initial architecture (½ Day) [Reuben+Eren]
+    * **Thursday**
+    * **Friday**
 
 ## Agenda (15/01/2018)
 
