@@ -12,12 +12,18 @@
   * Work week initial agenda
     * Job Scheduler [Tilman]
     * Deep Speech streaming support [Tilman]
-    * Deep Speech additional languages [Kelly]
+    * Deep Speech additional languages [Kelly+Michael]
+      * Common Voice additional languages [Michael]
+      * Deep Speech additional languages [Kelly]
     * Pipsqueak (Deep Speech on RPi3) (General) [Alex]
     * Pipsqueak (Deep Speech on RPi3) (Architectural variations) (TBD)
     * TTS engine initial architecture [Reuben+Eren]
-    * Virtual Assistant Work (Initial possibilities: Intent parser, keyword spotter, conversational agent...) [Kelly]
+    * Virtual Assistant Work [Kelly]
+      * Introduction to Scout (Mozilla's Virtual Assistant)
+      * Survey of Possible Asks (Intent parser, keyword spotter...)
     * Automatic Summarization [Kelly]
+      * Introduction to  Mozilla's Automatic Summarization Work
+    * Conversational Agent [Kelly]
 
 ## Agenda (15/01/2018)
 
