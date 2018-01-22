@@ -53,7 +53,9 @@
           * Mozilla's Automatic Summarization integration (Unknown) [Martin]
       * Dinner
     * **Friday**
+      * TBD
       * Lunch
+      * TBD
 
 ## Agenda (15/01/2018)
 
