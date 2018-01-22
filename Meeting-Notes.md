@@ -79,6 +79,7 @@
      * AlphaGo Zero Presentation
   * **Alexandre**
      * New OS X workers
+     * Specing out new OS hardware
 
 ## Agenda (15/01/2018)
 
