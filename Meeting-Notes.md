@@ -56,6 +56,7 @@
       * TBD
       * Lunch
       * TBD
+  * Work week presentation template[[1](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
 
 * **Review of on-going work**
   * **Eren**
