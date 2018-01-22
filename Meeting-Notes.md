@@ -11,7 +11,7 @@
   * Release management [Reuben + Alex]
 
 * **Discussion**
-  * Work week initial agenda
+  * Work week initial agenda[[1](https://docs.google.com/presentation/d/1yzMvWYiTL8oJMaY3PgSYFhCnK2RQg9eoheFg7typMlE/edit?usp=sharing)]
     * **Monday**
       * Pipsqueak - Deep Speech on RPi3 (¼ Day) [Alex]
         * Presentation on Pipsqueak (1 hour)
@@ -56,7 +56,7 @@
       * TBD
       * Lunch
       * TBD
-  * Work week presentation template[[1](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
+  * Work week presentation template[[2](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
 
 * **Review of on-going work**
   * **Eren**
