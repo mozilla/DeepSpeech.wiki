@@ -66,6 +66,8 @@
   * **Reuben**
     * Issue 1156 (Language model incorrectly drops spaces)
     * TTS Engine
+    * Creation of VAD to handle music
+    * Creation of data sets to train VAD
   * **Kelly**
      * Working on getting UPS+PDU (Waiting on Finance's PO) [doing]
      * Conversational agent research
