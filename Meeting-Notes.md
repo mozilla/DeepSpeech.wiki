@@ -7,7 +7,7 @@
   * Create release notes [All] (done)
     * Add leading section of Changes [All] (done)
     * Add list of contributors since last release [Kelly] (done)
-  * Release testing (Reuben) [All]
+  * Release testing [Reuben]
   * Release management [Reuben + Alex]
 
 * **Discussion**
