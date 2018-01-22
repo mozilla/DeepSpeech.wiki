@@ -48,8 +48,12 @@
         * WebAssembly Integration (Unknown) [TBD]
         * VoiceXML, SSML, or something completely different (Unknown) [TBD]
       * Lunch
+        * Automatic Summarization Firefox integration (¼ Day) [Kelly+Martin]
+          * 3rd Party Automatic Summarization integration (Unknown) [Martin]
+          * Mozilla's Automatic Summarization integration (Unknown) [Martin]
       * Dinner
     * **Friday**
+      * Lunch
 
 ## Agenda (15/01/2018)
 
