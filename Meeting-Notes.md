@@ -13,23 +13,25 @@
 * **Discussion**
   * Work week initial agenda
     * **Monday**
-      * Job Scheduler (¼ day) [Tilman]
-        * Presentation on Job Scheduler (1 hour)
-        * Feedback/Suggestions on Job Scheduler (1 hour)
       * Pipsqueak - Deep Speech on RPi3 (¼ Day) [Alex]
         * Presentation on Pipsqueak (1 hour)
         * Feedback/Suggestions on Pipsqueak (1 hour)
-      * Lunch
-      * Deep Speech streaming support (¼ Day) [Tilman]
+      * Deep Speech streaming support (⅜ Day) [Tilman]
         * Presentation on Deep Speech streaming support (1 hour)
-        * Feedback/Suggestions on Deep Speech streaming support (2 hour)
+        * Feedback/Suggestions on Deep Speech streaming support (1 hour)
+      * Lunch
+        * Feedback/Suggestions on Deep Speech streaming support (1 hour)
       * Pipsqueak - Architectural variations (¼ Day) [TBD]
         * Presentation on Pipsqueak (1 hour)
         * Feedback/Suggestions on Pipsqueak - Tie in with Deep Speech streaming support (1 hour)
     * **Tuesday**
+      * Job Scheduler (¼ day) [Tilman]
+        * Presentation on Job Scheduler (1 hour)
+        * Feedback/Suggestions on Job Scheduler (1 hour)
       * Deep Speech additional languages (¼ Day) [Kelly+Michael]
         * Common Voice additional languages (1 hour) [Michael]
         * Deep Speech additional languages (1 hour) [Kelly]
+      * Lunch
       * Virtual Assistant Work (⅛ Day) [Kelly]
         * Introduction to Scout - Mozilla's Virtual Assistant
         * Survey of Possible Asks - Intent parser, keyword spotter...
@@ -37,7 +39,9 @@
         * Introduction to  Mozilla's Automatic Summarization Work
         * Mozilla's Automatic Summarization Corpora
     * **Wednesday**
-      * TTS engine initial architecture (1 Day) [Reuben+Eren]
+      * TTS engine initial architecture (½ Day) [Reuben+Eren]
+      * Lunch
+      * TTS engine initial architecture (½ Day) [Reuben+Eren]
 
 ## Agenda (15/01/2018)
 
