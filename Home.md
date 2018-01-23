@@ -62,3 +62,9 @@ Please add your own questions and answers
 Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
 
 I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
+
+What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps? Can the "recognition engine" run in the browser without realtime server involvement? In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
+
+
+
+
