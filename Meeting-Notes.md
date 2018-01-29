@@ -15,6 +15,8 @@
 * **Review of on-going work**
   * **Eren**
      * TTS Engine
+       * Initial code repo not completely working, debugging
+       * Then working on Vocoder
   * **Tilman**
     * FOSDEM Presentation
   * **Reuben**
