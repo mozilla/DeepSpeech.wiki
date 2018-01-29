@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (29/01/2018)
+
+* **Release 0.1.1**
+  * Release testing [Reuben] (done)
+  * Release management [Reuben + Alex] (done?)
+  * Release now!
+
+* **Discussion**
+  * Work week initial agenda[[1](https://docs.google.com/presentation/d/1yzMvWYiTL8oJMaY3PgSYFhCnK2RQg9eoheFg7typMlE/edit?usp=sharing)]
+  * Work week presentation template[[2](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
+
+* **Review of on-going work**
+  * **Eren**
+     * Orientation
+     * TTS Engine
+  * **Tilman**
+    * FOSDEM Presentation
+  * **Reuben**
+    * Issue 1156 (Language model incorrectly drops spaces)
+    * TTS Engine
+      * Creating TTS data
+      * Creation of MAD+VAD to handle music
+      * Creation of data sets to train MAD+VAD
+  * **Kelly**
+     * Working on getting UPS+PDU (Waiting on Finance's PO)
+     * Conversational agent research
+     * Preparations for Release 0.1.1
+     * Preparations for Work Week
+     * Common Voice Work Week
+     * AlphaGo Zero Presentation
+  * **Alexandre**
+     * New OS X workers
+     * Spec'ing out new OS hardware
+     * Monolithic TF
+
 ## Agenda (22/01/2018)
 
 * **Release 0.1.1**
