@@ -5,6 +5,7 @@
 * **Release 0.1.1**
   * Release testing [Reuben] (done)
   * Release management [Reuben + Alex] (done?)
+  * Document hyperparameters for release notes and training from pb [Reuben]
   * Release now!
 
 * **Discussion**
