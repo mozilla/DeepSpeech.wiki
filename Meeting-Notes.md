@@ -13,7 +13,6 @@
 
 * **Review of on-going work**
   * **Eren**
-     * Orientation
      * TTS Engine
   * **Tilman**
     * FOSDEM Presentation
@@ -29,7 +28,6 @@
      * Preparations for Release 0.1.1
      * Preparations for Work Week
      * Common Voice Work Week
-     * AlphaGo Zero Presentation
   * **Alexandre**
      * New OS X workers
      * Spec'ing out new OS hardware
