@@ -16,7 +16,7 @@
   * **Eren**
      * TTS Engine
        * Initial code repo not completely working, debugging
-       * Then working on Vocoder
+       * Following work on Vocoder
   * **Tilman**
     * FOSDEM Presentation
   * **Reuben**
