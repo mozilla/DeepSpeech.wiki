@@ -18,7 +18,7 @@
        * Initial code repo not completely working, debugging
        * Following work on Vocoder
   * **Tilman**
-    * FOSDEM Presentation
+    * FOSDEM Presentation!
   * **Reuben**
     * Issue 1156 (Language model incorrectly drops spaces)
     * TTS Engine
