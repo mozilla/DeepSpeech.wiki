@@ -31,6 +31,7 @@
      * Conversational agent research
      * Preparations for Work Week
      * Interviews (AI4All, Newsy, Contagious Magazine, Let's Get Mental)
+     * Prioritizing Deep Speech partnerships
   * **Alexandre**
      * Work Week Presentations!
      * New OS X workers
