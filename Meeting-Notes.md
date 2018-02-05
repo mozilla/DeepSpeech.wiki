@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (05/02/2018)
+
+* **Release 0.1.1!**
+  * Congrats!
+
+* **Discussion**
+  * FOSDEM! 
+  * Work week initial agenda[[1](https://docs.google.com/presentation/d/1yzMvWYiTL8oJMaY3PgSYFhCnK2RQg9eoheFg7typMlE/edit?usp=sharing)]
+  * Work week presentation template[[2](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
+
+* **Review of on-going work**
+  * **Eren**
+    * Work Week Presentations!
+     * TTS Engine
+       * Initial code repo not completely working, debugging
+       * Following work on Vocoder
+  * **Tilman**
+    * Work Week Presentations!
+  * **Reuben**
+    * Work Week Presentations!
+    * Issue 1156 (Language model incorrectly drops spaces)
+    * TTS Engine
+      * Creating TTS data
+      * Creation of MAD+VAD to handle music
+      * Creation of data sets to train MAD+VAD
+  * **Kelly**
+     * Work Week Presentations!
+     * Working on getting UPS+PDU (Sent off PO!)
+     * Conversational agent research
+     * Preparations for Work Week
+     * Interviews (AI4All, Newsy, Contagious Magazine, Let's Get Mental)
+  * **Alexandre**
+     * Work Week Presentations!
+     * New OS X workers
+     * Spec'ing out new OS hardware
+     * Monolithic TF
+
 ## Agenda (29/01/2018)
 
 * **Release 0.1.1**
