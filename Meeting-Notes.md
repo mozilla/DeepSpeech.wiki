@@ -36,7 +36,7 @@
      * Work Week Presentations!
      * New OS X workers
      * Spec'ing out new OS hardware
-     * Monolithic TF
+     * Monolithic TF [done]
 
 ## Agenda (29/01/2018)
 
