@@ -9,6 +9,7 @@
   * FOSDEM! 
   * Work week initial agenda[[1](https://docs.google.com/presentation/d/1yzMvWYiTL8oJMaY3PgSYFhCnK2RQg9eoheFg7typMlE/edit?usp=sharing)]
   * Work week presentation template[[2](https://docs.google.com/presentation/d/1qMtE1ZFXcZuhGf3UfswjoWI59L6doX3JAXuAziLK2uQ/edit?usp=sharing)].
+  * Release process for future reference[[3](https://docs.google.com/document/d/19ICsIHS9ka41k_cMvyw_nJB1AdbTfyV89C12_OauN38/edit?usp=sharing)]
 
 * **Review of on-going work**
   * **Eren**
