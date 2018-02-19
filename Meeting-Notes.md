@@ -5,7 +5,7 @@
 * **Discussion?**
 
 * **Review of on-going work**
-  * **Eren (Out sick)**
+  * **Eren** (Out sick)
   * **Tilman**
     * Job scheduler
   * **Reuben**
