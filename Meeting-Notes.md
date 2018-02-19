@@ -1,5 +1,25 @@
 # DeepSpeech Weekly
 
+## Agenda (19/02/2018)
+
+* **Discussion?**
+
+* **Review of on-going work**
+  * **Eren (Out sick)**
+  * **Tilman**
+    * Job scheduler
+  * **Reuben**
+    * Deep Speech streaming
+  * **Kelly**
+     * Cluster creation: Contracting Electrician
+     * Mozilla's letter of support for CDT in NLP
+     * Benchmarking: Issues 1240, 1241, 1242, 1243, 1246, 1254
+     * Language model corpus creation: Issues 1244 and 955
+     * Learning PyTorch
+     * Starting Sprachspiel implementation
+  * **Alexandre**
+     * TF OpenCL support
+
 ## Agenda (05/02/2018)
 
 * **Release 0.1.1!**
