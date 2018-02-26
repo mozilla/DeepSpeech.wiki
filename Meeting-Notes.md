@@ -3,7 +3,7 @@
 ## Agenda (26/02/2018)
 
 * **Discussion**
-  * Quick meeting today (Monthly Internal Meeting starts in 30min)
+  * _Quick meeting today_ (Monthly Internal Meeting starts in 30min)
 
 * **Review of on-going work**
   * **Eren**
