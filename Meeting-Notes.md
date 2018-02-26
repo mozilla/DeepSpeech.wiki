@@ -21,6 +21,7 @@
      * Learning PyTorch
      * Starting Sprachspiel implementation
   * **Alexandre**
+     * French Common Voice
      * TF OpenCL support
 
 ## Agenda (19/02/2018)
