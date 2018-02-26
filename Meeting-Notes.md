@@ -7,8 +7,8 @@
 
 * **Review of on-going work**
   * **Eren**
-   * TTS variations/improvements
-   * STT CNN exchange for BRNN
+    * TTS variations/improvements
+    * STT CNN exchange for BRNN
   * **Tilman**
     * Job scheduler
     * Exploring other schedulers (Servers are coming real soon™)
