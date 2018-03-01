@@ -1,5 +1,29 @@
 # DeepSpeech Weekly
 
+## Agenda (05/03/2018)
+
+* **Discussion**
+  * Release of RC's
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS variations/improvements
+    * STT CNN exchange for BRNN
+  * **Tilman**
+    * Job scheduler
+    * Exploring other schedulers (Servers are coming real soon™)
+  * **Reuben**
+    * Deep Speech streaming
+  * **Kelly**
+     * Cluster creation: Contracting Electrician
+     * Benchmarking: Issues 1241, 1242, 1243, 1246
+     * Language model corpus creation: Issues 1244 and 955
+     * Learning PyTorch
+     * Starting Sprachspiel implementation
+  * **Alexandre**
+     * French Common Voice
+     * TF OpenCL support
+
 ## Agenda (26/02/2018)
 
 * **Discussion**
