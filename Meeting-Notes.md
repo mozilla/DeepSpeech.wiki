@@ -4,6 +4,7 @@
 
 * **Discussion**
   * Release of RC's
+  * Release notes (Include links to release README)
 
 * **Review of on-going work**
   * **Eren**
