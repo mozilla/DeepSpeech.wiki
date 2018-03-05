@@ -4,7 +4,7 @@
 
 * **Discussion**
   * Release of RC's
-    * Confirm that's RC' don't install automatically
+    * Confirm that's RC' don't install automatically [Reuben]
   * Release notes (Include links to release README)
     * Link to proper README in PyPi, npm....
 
