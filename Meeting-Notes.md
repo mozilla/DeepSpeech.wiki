@@ -4,6 +4,7 @@
 
 * **Discussion**
   * Release of RC's
+    * Confirm that's RC' don't install automatically
   * Release notes (Include links to release README)
 
 * **Review of on-going work**
