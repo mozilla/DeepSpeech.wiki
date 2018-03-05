@@ -4,7 +4,7 @@
 
 * **Discussion**
   * Release of RC's
-    * Confirm that's RC' don't install automatically [Reuben]
+    * Confirm that's RC' don't install automatically. ([Confirmed!](https://pip.pypa.io/en/stable/reference/pip_install/#pre-release-versions))
   * Release notes (Include links to release README)
     * Link to proper README in PyPi, npm....
 
