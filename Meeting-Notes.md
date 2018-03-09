@@ -1,5 +1,32 @@
 # DeepSpeech Weekly
 
+## Agenda (12/03/2018)
+
+* **Discussion**
+  * Use of GitHub Projects
+  * Release notes (Include links to release README)
+    * Link to proper README in PyPi, npm....
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS variations/improvements
+    * STT CNN exchange for BRNN
+  * **Tilman**
+    * Job scheduler
+    * Exploring other schedulers (Servers are coming real soon™)
+  * **Reuben**
+    * Deep Speech streaming
+    * Training/Inference calculate MFCC's the same
+  * **Kelly**
+     * Cluster creation: Contracting Electrician
+     * Benchmarking: Issues 1241, 1242, 1243, 1246
+     * Language model corpus creation: Issues 1244 and 955
+     * Learning PyTorch
+     * Starting Sprachspiel implementation (Value Head, Attention, Decoder)
+  * **Alexandre**
+     * French Common Voice
+     * TF OpenCL support
+
 ## Agenda (05/03/2018)
 
 * **Discussion**
