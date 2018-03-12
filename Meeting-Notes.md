@@ -15,8 +15,8 @@
     * Job scheduler
     * Exploring other schedulers (Servers are coming real soon™)
   * **Reuben**
+    * WER from inference graph
     * Deep Speech streaming
-    * Training/Inference calculate MFCC's the same
   * **Kelly**
      * Cluster creation: Contracting Electrician
      * Benchmarking: Issues 1241, 1242, 1243, 1246
