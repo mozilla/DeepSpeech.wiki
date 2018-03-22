@@ -53,18 +53,19 @@ Aborted (core dumped)
 
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
-### Is it possible to use AMD GPUs with DeepSpeech?
-
 ### Add your own question/answer
 
-Please add your own questions and answers
+Please add your own questions and answers above, or ask questions below.
 
-Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
+1. Is it possible to use AMD GPUs with DeepSpeech?
 
-I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
+1. Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
 
-What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps? Can the "recognition engine" run in the browser without realtime server involvement? In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
+1. I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
 
+1. What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps? Can the "recognition engine" run in the browser without realtime server involvement? In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
+
+1. What is the accuracy of this speech recogniser compared to others using the pretrained models?
 
 
 
