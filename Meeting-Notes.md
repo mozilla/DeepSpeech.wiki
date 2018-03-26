@@ -14,6 +14,7 @@
   * **Reuben**
     * WER from inference graph
     * Deep Speech streaming
+    * Streaming blog post
   * **Kelly**
      * Cluster creation: Contracting Electrician
      * Benchmarking: Issues 1241, 1242, 1243, 1246
