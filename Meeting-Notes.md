@@ -8,7 +8,7 @@
     * Link to proper README in PyPi, npm....
 
 * **Review of on-going work**
-  * **Eren **
+  * **Eren**
     * TTS variations/improvements
     * STT CNN exchange for BRNN
   * **Reuben**
