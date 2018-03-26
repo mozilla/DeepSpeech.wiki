@@ -3,7 +3,6 @@
 ## Agenda (26/03/2018)
 
 * **Discussion**
-  * Use of GitHub Projects
   * Release notes (Include links to release README)
     * Link to proper README in PyPi, npm....
 
