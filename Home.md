@@ -67,5 +67,5 @@ Please add your own questions and answers above, or ask questions below.
 
 1. What is the accuracy of this speech recogniser compared to others using the pretrained models?
 
-
+1. Why does the pretrained model always return an empty string? Am I doing it wrong?
 
