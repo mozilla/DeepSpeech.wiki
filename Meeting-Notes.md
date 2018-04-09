@@ -12,10 +12,11 @@
       * Vocoder variation
     * STT CNN exchange for BRNN
   * **Reuben**
-    * WER from inference graph
-    * Deep Speech streaming
+    * pr-BR TTS
+    * Deep Speech streaming C API
     * Streaming blog post
   * **Kelly**
+     * Partners
      * Cluster creation: Contracting Electrician
      * Benchmarking: Issues 1241, 1242, 1243, 1246 (All does except vanilla RNN)
      * Language model corpus creation: Issues 1244 and 955 (Dealing with server crashes)
