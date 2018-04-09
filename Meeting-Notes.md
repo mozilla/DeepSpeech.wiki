@@ -9,7 +9,7 @@
 * **Review of on-going work**
   * **Eren**
     * TTS variations/improvements
-      * Vocoders variation
+      * Vocoder variation
     * STT CNN exchange for BRNN
   * **Reuben**
     * WER from inference graph
