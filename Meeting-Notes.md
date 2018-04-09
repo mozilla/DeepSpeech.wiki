@@ -2,7 +2,7 @@
 
 ## Agenda (09/04/2018)
 
-* **Discussion**
+* **Update**
   * Servers in Berlin, but working on delivery + movers as we no longer have a freight elevator
   * Electricians back from vacation may come in this week
 
