@@ -1,5 +1,31 @@
 # DeepSpeech Weekly
 
+## Agenda (09/04/2018)
+
+* **Discussion**
+  * Servers in Berlin, but working on delivery + movers as we no longer have a freight elevator
+  * Electricians back from vacation may come in this week
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS variations/improvements
+    * STT CNN exchange for BRNN
+  * **Reuben**
+    * WER from inference graph
+    * Deep Speech streaming
+    * Streaming blog post
+  * **Kelly**
+     * Cluster creation: Contracting Electrician
+     * Benchmarking: Issues 1241, 1242, 1243, 1246 (All does except vanilla RNN)
+     * Language model corpus creation: Issues 1244 and 955 (Dealing with server crashes)
+     * Starting Sprachspiel implementation (Value Head, Attention, Decoder)
+     * Learning PyTorch
+  * **Tilman**
+     * Job scheduler
+       * Monitoring
+       * Status report
+  * **Alexandre (PTO)**
+
 ## Agenda (26/03/2018)
 
 * **Discussion**
