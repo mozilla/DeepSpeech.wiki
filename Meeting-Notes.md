@@ -1,5 +1,30 @@
 # DeepSpeech Weekly
 
+## Agenda (16/04/2018)
+
+* **Update**
+  * Server delivery was scheduled for today, but Kelly is out
+  * Check Journal Club presentation
+
+* **Review of on-going work**
+  * **Reuben**
+    * Looking into TTS end-of-sequence prediction
+    * Deep Speech streaming C API
+    * Reviewing PRs
+  * **Tilman**
+    * Job scheduler
+      * Error handling UI polish
+      * Reporting timing of state changes for jobs
+      * Implementing user groups + group permissions for accessing restricted resources
+  * **Alexandre**
+    * Merged RPi3 testing on TaskCluster
+    * Two RPi3's running at home linked to TaskCluster
+    * Missing 2.7 support in Raspbian for NumPy and SciPy packages, so dropped 2.7 builds for RPi3
+    * Debugging mysterious Node v8/v9 crashes in RPi3 with Valgrind/ASAN (workaround by going back to GCC 4.9)
+  * **Eren (had to go before the meeting)**
+  * **Kelly (out for the week)**
+
+
 ## Agenda (09/04/2018)
 
 * **Update**
@@ -12,7 +37,7 @@
       * Vocoder variation
     * STT CNN exchange for BRNN
   * **Reuben**
-    * pr-BR TTS
+    * pt-BR TTS
     * Deep Speech streaming C API
     * Streaming blog post
   * **Kelly**
