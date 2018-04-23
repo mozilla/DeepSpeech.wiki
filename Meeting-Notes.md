@@ -1,5 +1,26 @@
 # DeepSpeech Weekly
 
+## Agenda (23/04/2018)
+
+* **Update**
+  * Servers in the office, electrician done
+
+* **Review of on-going work**
+  * **Reuben**
+    * Working on TTS deployment - how hard it'd be to stand up an internal test server
+    * Deep Speech streaming C API
+  * **Tilman**
+    * Job scheduler
+      * Implemented resource reservation/permission scheme based on groups
+      * Users and devices have groups assigned and need to match for user to access device
+      * Per-group folders are mounted on run directory when user has appropriate permissions
+      * Implementing resource allocation for ports for inter-node communication
+  * **Eren**
+    * Released a new checkpoint (170k steps)
+    * Working on WORLD vocoder impl to replace Griffin-Lim
+  * **Alexandre (could not attend)**
+  * **Kelly (out for the week)**
+
 ## Agenda (16/04/2018)
 
 * **Update**
