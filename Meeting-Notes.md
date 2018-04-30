@@ -3,8 +3,8 @@
 ## Agenda (30/04/2018)
 
 
-* **Update**
-  * NA
+* **TODO**
+  * Talk about eager distribution of alpha/beta for testing
 
 * **Review of on-going work**
   * **Reuben(PTO)**
@@ -14,9 +14,14 @@
   * **Eren**
     * Released a new checkpoint (170k steps)
     * Working on WORLD vocoder impl to replace Griffin-Lim
+    * Transfer learning experiments from RNN to CNN
+    * TBTT to deal with long sample
 
   * **Alexandre**
     * RPi + LePotato taskcluster cluster
+    * Getting physical location for cluster
+    * French text data for CV
+    * Starting work on GPU versions for ARM boards
     * Worked on a clean version + distribution mechanism
 
   * **Kelly**
