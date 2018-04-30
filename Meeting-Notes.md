@@ -1,5 +1,24 @@
 # DeepSpeech Weekly
 
+## Agenda (30/04/2018)
+
+* **Review of on-going work**
+  * **Reuben(PTO)**
+
+  * **Tilman(PTO)**
+
+  * **Eren**
+    * Released a new checkpoint (170k steps)
+    * Working on WORLD vocoder impl to replace Griffin-Lim
+
+  * **Alexandre**
+    * RPi + LePotato taskcluster cluster
+    * Worked on a clean version + distribution mechanism
+
+  * **Kelly**
+    * Emails
+    * Starting to summarize results of benchmarks
+
 ## Agenda (23/04/2018)
 
 * **Update**
