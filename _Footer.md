@@ -1,0 +1,1 @@
+Are we using Deep Speech 2 or Deep Speech 1 paper implementation?
