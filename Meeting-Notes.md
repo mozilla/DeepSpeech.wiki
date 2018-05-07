@@ -1,5 +1,35 @@
 # DeepSpeech Weekly
 
+## Agenda (07/05/2018)
+
+* **Review of on-going work**
+  * **Reuben**
+    * Drudging through issue 1156 debugging
+    * Cleaning up pending streaming API work to prepare for streaming model training
+    * Maintaining TTS training on Brazilian corpora
+
+  * **Tilman**
+    * Optimizations and testing SnakePit with DeepSpeech
+    * Demo training with PyTorch to make sure things work
+    * Capturing error codes of failed jobs
+    * Making SSH sessions to last longer and avoid repeated setups for short polls
+
+  * **Eren**
+    * Updated to PyTorch 0.4.0 and retrained, but quality is worse
+    * Could be PyTorch bug or problem in upgrade, investigating
+    * Tested much faster GPU Griffin-Lim implementation, slightly lower quality
+    * Stop token prediction is done and works well
+    * Looking into NVIDIA's Tacotron 2 implementation for optimization tips and to use as a Tacotron 2 reference
+
+  * **Alexandre**
+    * Working on French parliament corpus to make it suitable for training
+    * Working on packaging code to improve documentation of packages on PyPI/npm
+    * Playing with newer versions of OpenCL
+    * Debugging TensorFlow/KenLM linking error due to double-conversion library clash
+
+  * **Kelly (Managers Off-Site)**
+
+
 ## Agenda (30/04/2018)
 
 
