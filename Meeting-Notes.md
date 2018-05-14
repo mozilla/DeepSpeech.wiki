@@ -10,28 +10,23 @@
 
 * **Review of on-going work**
   * **Reuben**
-    * Drudging through issue 1156 debugging
-    * Cleaning up pending streaming API work to prepare for streaming model training
-    * Maintaining TTS training on Brazilian corpora
+    * Maintaining TTS training on Brazilian corpora with TBTT (Samples to long)
+    * Drudging through issue 1156 debugging (Rebased on streaming code)
 
   * **Tilman**
-    * Optimizations and testing SnakePit with DeepSpeech
-    * Demo training with PyTorch to make sure things work
-    * Capturing error codes of failed jobs
-    * Making SSH sessions to last longer and avoid repeated setups for short polls
+    * Added job ground support
+    * Added auto share flag for groups (By default shared with particular group)
+    * Moving data backend to SQLLite to ease archiving jobs
 
   * **Eren**
-    * Updated to PyTorch 0.4.0 and retrained, but quality is worse
-    * Could be PyTorch bug or problem in upgrade, investigating
-    * Tested much faster GPU Griffin-Lim implementation, slightly lower quality
-    * Stop token prediction is done and works well
-    * Looking into NVIDIA's Tacotron 2 implementation for optimization tips and to use as a Tacotron 2 reference
+    * Stop token prediction done
+    * But quality drops, attention miss-aligned
+    * Integrated Pytorch Griffin-Lim much faster than real time
 
   * **Alexandre**
-    * Working on French parliament corpus to make it suitable for training
-    * Working on packaging code to improve documentation of packages on PyPI/npm
-    * Playing with newer versions of OpenCL
-    * Debugging TensorFlow/KenLM linking error due to double-conversion library clash
+    * Imported 1.2M strings from French Parliament!
+    * Starting working on Gutenburg import  (1k books)
+    * Tried OpenCL for Deep Speech on TF 1.8 (Works!)
 
   * **Kelly**
     * Managers Off-Site
