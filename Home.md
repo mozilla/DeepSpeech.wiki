@@ -12,7 +12,8 @@
     - [I get an error about `Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
     - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference](#i-get-an-error-about-error-alphabet-size-does-not-match-loaded-model-alphabet-has-size-)
     - [Is it possible to use AMD or Intel GPUs with DeepSpeech?](#is-it-possible-to-use-amd-or-intel-gpus-with-deepspeech)
-    - [Are we using Deep Speech 2 or Deep Speech 1 paper implementation?]()
+    - [Are we using Deep Speech 2 or Deep Speech 1 paper implementation?](#are-we-using-deep-speech-2-or-deep-speech-1-paper-implementation)
+    - [What is the accuracy of this speech recogniser compared to others using the pretrained models?](#what-is-the-accuracy-of-this-speech-recogniser-compared-to-others-using-the-pretrained-models)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -82,16 +83,26 @@ The current codebase's implementation is a variation of the paper described as D
 
 As documented on (https://hacks.mozilla.org/2017/11/a-journey-to-10-word-error-rate/), we achieve 6.5% of Word Error Rate on LibriSpeech’s `test-clean` set.
 
+### Why can't I speak directly to DeepSpeech instead of first making an audio recording?
+
+We are providing inference tools as a way to easily test the system, but building upon that is open to anyone. Having to deal with more interactive UX is out of the scope of the current target of those tools.
+
+### I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
+
+This requires integration with your system, and the same answer as above applies. Anyone is welcome in contributing that kind of tooling, however.
+
+### What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps?
+
+Being able to produce real-time inference speed requires GPU access, so as of now, we don't have a proper solution for the Web. Android apps and iOS also require proper babysitting, but targetting those efficiently mostly depends on TensorFlow Lite, which is being tracked in https://github.com/mozilla/DeepSpeech/issues/1224.
+
+### In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
+
+As of now, we don't have anything really tailored to be efficient on those platforms, but you should be able to rely on the C++ `deepspeech` library being part of the `native_client/` subdirectory. We got reports of people being able to link that with NDK's apps on Android.
+
+### Why does the pretrained model always return an empty string? Am I doing it wrong?
+
+Maybe, or maybe not. It's hard to give a definitive answer without more context provided. It might be more efficient to ask that on our Discourse https://discourse.mozilla.org/c/deep-speech with more explanations on what you are doing: system you are running on, inference you are doing, how you sourced the audio and its format, version of deepspeech used, etc.
+
 ### Add your own question/answer
 
 Please add your own questions and answers above, or ask questions below.
-
-1. Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
-
-1. I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.
-
-1. What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps? Can the "recognition engine" run in the browser without realtime server involvement? In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
-
-1. 
-
-1. Why does the pretrained model always return an empty string? Am I doing it wrong?
