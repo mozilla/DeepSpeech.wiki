@@ -66,11 +66,15 @@ This is because you are trying to run inference on a model that was trained with
 
 Starting with binaries after `v0.1.1`, we changed the ordering of the command line arguments to make it more consistent. It is likely you followed the steps described in `README.md` from `master` or another tag than `v0.1.1`, and what is happening is that you are passing the audio file instead of the alphabet file. Please verify you version and the usage information with the `--help` argument. This should give you the proper ordering.
 
+### Is it possible to use AMD or Intel GPUs with DeepSpeech?
+
+This is not yet possible. This depends on TensorFlow's OpenCL support through SYCL and CodePlay's CompteCpp library, which is kind of not as perfect. We are hacking on that, and we know it kind of works at least on Intel GPUs using the in-development `Neo` driver. Unfortunately, the currently stable driver `Beignet` does not work, and it will not because Intel is putting efforts on the new one.
+
+Please chime in on Discourse or on IRC if you are interested in hacking / helping on that topic.
+
 ### Add your own question/answer
 
 Please add your own questions and answers above, or ask questions below.
-
-1. Is it possible to use AMD GPUs with DeepSpeech?
 
 1. Why can't I speak directly to DeepSpeech instead of first making an audio recording?  This seems an unnecessary step and greatly reduces the value/ease of use.
 
@@ -81,4 +85,3 @@ Please add your own questions and answers above, or ask questions below.
 1. What is the accuracy of this speech recogniser compared to others using the pretrained models?
 
 1. Why does the pretrained model always return an empty string? Am I doing it wrong?
-
