@@ -14,6 +14,11 @@
     - [Is it possible to use AMD or Intel GPUs with DeepSpeech?](#is-it-possible-to-use-amd-or-intel-gpus-with-deepspeech)
     - [Are we using Deep Speech 2 or Deep Speech 1 paper implementation?](#are-we-using-deep-speech-2-or-deep-speech-1-paper-implementation)
     - [What is the accuracy of this speech recogniser compared to others using the pretrained models?](#what-is-the-accuracy-of-this-speech-recogniser-compared-to-others-using-the-pretrained-models)
+    - [Why can't I speak directly to DeepSpeech instead of first making an audio recording?](#why-cant-i-speak-directly-to-deepspeech-instead-of-first-making-an-audio-recording)
+    - [I would like to use this to send voice commands to my Linux Desktop to run commands, open programs and transcribe emails for example.](#i-would-like-to-use-this-to-send-voice-commands-to-my-linux-desktop-to-run-commands-open-programs-and-transcribe-emails-for-example)
+    - [What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps?](#what-is-the-process-of-making-custom-trained-deepspeech-engines-available-to-the-end-user-on-web-android-apps-and-ios-apps)
+    - [In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?](#in-what-form-java-lib-c-lib-javascript-objectivec--is-the-recognition-engine-integrated-into-the-mobile-apps)
+    - [Why does the pretrained model always return an empty string? Am I doing it wrong?](#why-does-the-pretrained-model-always-return-an-empty-string-am-i-doing-it-wrong)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
