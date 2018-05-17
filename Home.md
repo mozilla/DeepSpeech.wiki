@@ -12,6 +12,7 @@
     - [I get an error about `Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
     - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference](#i-get-an-error-about-error-alphabet-size-does-not-match-loaded-model-alphabet-has-size-)
     - [Is it possible to use AMD or Intel GPUs with DeepSpeech?](#is-it-possible-to-use-amd-or-intel-gpus-with-deepspeech)
+    - [Are we using Deep Speech 2 or Deep Speech 1 paper implementation?]()
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -73,6 +74,14 @@ This is not yet possible. This depends on TensorFlow's OpenCL support through SY
 
 Please chime in on Discourse or on IRC if you are interested in hacking / helping on that topic.
 
+### Are we using Deep Speech 2 or Deep Speech 1 paper implementation?
+
+The current codebase's implementation is a variation of the paper described as Deep Speech 1. There are differences in term of the recurrent layers, where we use LSTM, and also hyperparameters.
+
+### What is the accuracy of this speech recogniser compared to others using the pretrained models?
+
+As documented on (https://hacks.mozilla.org/2017/11/a-journey-to-10-word-error-rate/), we achieve 6.5% of Word Error Rate on LibriSpeech’s `test-clean` set.
+
 ### Add your own question/answer
 
 Please add your own questions and answers above, or ask questions below.
@@ -83,6 +92,6 @@ Please add your own questions and answers above, or ask questions below.
 
 1. What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps? Can the "recognition engine" run in the browser without realtime server involvement? In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
 
-1. What is the accuracy of this speech recogniser compared to others using the pretrained models?
+1. 
 
 1. Why does the pretrained model always return an empty string? Am I doing it wrong?
