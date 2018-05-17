@@ -9,7 +9,7 @@
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
-    - [I get an error about Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’ when running inference]
+    - [I get an error about Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’ when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
