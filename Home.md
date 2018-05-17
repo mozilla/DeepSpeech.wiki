@@ -51,6 +51,13 @@ first non-empty line was "version https://git-lfs.github.com/spec/v1" not \data\
 Aborted (core dumped)
 ```
 
+### I get an error about `E tensorflow/core/framework/op_segment.cc:53] Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference
+
+This is because you are trying to run inference on a model that was trained with a version of TensorFlow that added `identical_element_shapes`. This happened for TensorFlow r1.5, and latest v0.1.1 binary published are built using TensorFlow r1.4. You can either re-train with an older version of TensorFlow, or use newer (but potentially unstable) binaries:
+* https://pypi.org/project/deepspeech/#history
+* https://www.npmjs.com/package/deepspeech and the "version" tab
+* https://tools.taskcluster.net/index/artifacts/project.deepspeech.deepspeech.native_client.master
+
 Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
 
 ### Add your own question/answer
