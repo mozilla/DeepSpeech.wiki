@@ -10,7 +10,7 @@
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
     - [I get an error about `lm::FormatLoadException` during training](#i-get-an-error-about-lmformatloadexception-during-training)
     - [I get an error about `Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
-    - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference]()
+    - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference](#i-get-an-error-about-error-alphabet-size-does-not-match-loaded-model-alphabet-has-size-)
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -63,6 +63,8 @@ This is because you are trying to run inference on a model that was trained with
 * https://tools.taskcluster.net/index/artifacts/project.deepspeech.deepspeech.native_client.master
 
 ### I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`
+
+Starting with binaries after `v0.1.1`, we changed the ordering of the command line arguments to make it more consistent. It is likely you followed the steps described in `README.md` from `master` or another tag than `v0.1.1`, and what is happening is that you are passing the audio file instead of the alphabet file. Please verify you version and the usage information with the `--help` argument. This should give you the proper ordering.
 
 ### Add your own question/answer
 
