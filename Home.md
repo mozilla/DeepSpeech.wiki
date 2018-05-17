@@ -8,8 +8,9 @@
     - [How can I train using my own data?](#how-can-i-train-using-my-own-data)
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
-    - [I get an error about lm::FormatLoadException during training](#i-get-an-error-about-lmformatloadexception-during-training)
-    - [I get an error about Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’ when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
+    - [I get an error about `lm::FormatLoadException` during training](#i-get-an-error-about-lmformatloadexception-during-training)
+    - [I get an error about `Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
+    - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference]()
     - [Add your own question/answer](#add-your-own-questionanswer)
 
 # Introduction
@@ -52,6 +53,8 @@ first non-empty line was "version https://git-lfs.github.com/spec/v1" not \data\
 Aborted (core dumped)
 ```
 
+Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
+
 ### I get an error about `E tensorflow/core/framework/op_segment.cc:53] Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference
 
 This is because you are trying to run inference on a model that was trained with a version of TensorFlow that added `identical_element_shapes`. This happened for TensorFlow r1.5, and latest v0.1.1 binary published are built using TensorFlow r1.4. You can either re-train with an older version of TensorFlow, or use newer (but potentially unstable) binaries:
@@ -59,7 +62,7 @@ This is because you are trying to run inference on a model that was trained with
 * https://www.npmjs.com/package/deepspeech and the "version" tab
 * https://tools.taskcluster.net/index/artifacts/project.deepspeech.deepspeech.native_client.master
 
-Then you forgot to install Git LFS before cloning the repository. Make sure you follow the instructions on https://git-lfs.github.com/, including running `git lfs install` once before you clone the repo.
+### I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`
 
 ### Add your own question/answer
 
