@@ -1,5 +1,35 @@
 # DeepSpeech Weekly
 
+## Agenda (28/05/2018)
+
+* **Update**
+  * Servers in the office + power cords + 10Gb cables, trying for full install Wednesday
+  * RE*WORK
+
+* **Review of on-going work**
+  * **Reuben**
+    * Maintaining TTS training on Brazilian corpora with TBTT (Samples to long)
+    * Drudging through issue 1156 debugging (Rebased on streaming code)
+
+  * **Tilman**
+    * Added job ground support
+    * Added auto share flag for groups (By default shared with particular group)
+    * Moving data backend to SQLLite to ease archiving jobs
+
+  * **Eren**
+    * Stop token prediction done
+    * But quality drops, attention miss-aligned
+    * Integrated Pytorch Griffin-Lim much faster than real time
+
+  * **Alexandre**
+    * Imported 1.2M strings from French Parliament!
+    * Starting working on Gutenburg import  (1k books)
+    * Tried OpenCL for Deep Speech on TF 1.8 (Works!)
+
+  * **Kelly**
+    * RE*WORK
+    * Benchmarking on old server done, compiling results for 0.2.0
+
 ## Agenda (07/05/2018)
 
 * **Update**
