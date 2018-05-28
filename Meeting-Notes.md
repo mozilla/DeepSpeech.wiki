@@ -14,19 +14,13 @@
     * Drudging through issue 1156 debugging (Rebased on streaming code)
 
   * **Tilman**
-    * Added job ground support
-    * Added auto share flag for groups (By default shared with particular group)
-    * Moving data backend to SQLLite to ease archiving jobs
+    * Working on integrating pip cache to prevent multiple downloads
+    * Integrating firejail in to job scheduler to prevent interference
 
   * **Eren**
-    * Stop token prediction done
-    * But quality drops, attention miss-aligned
-    * Integrated Pytorch Griffin-Lim much faster than real time
-
-  * **Alexandre**
-    * Imported 1.2M strings from French Parliament!
-    * Starting working on Gutenburg import  (1k books)
-    * Tried OpenCL for Deep Speech on TF 1.8 (Works!)
+    * Released new checkpoint
+    * Training new checkpoint with location sensitive attention + stop token prediction
+    * Writing FFTNET + testing it
 
   * **Kelly**
     * RE*WORK
