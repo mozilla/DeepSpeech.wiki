@@ -8,6 +8,8 @@
 
 * **Review of on-going work**
   * **Reuben**
+    * Training 0.3.0 model (Experimenting on various hyperparameters)
+    * Dropout now *not* used for validation
     * Maintaining TTS training on Brazilian corpora with TBTT (Samples to long)
     * Drudging through issue 1156 debugging (Rebased on streaming code)
 
