@@ -6,8 +6,8 @@
   * All-Hands
     * Team Dinner Wednesday
     * Demos
-      * STT - 
-      * TTS - 
+      * STT - Update previous demo + showcase streaming + faster (Memory in Alex's graphs)
+      * TTS - Original plan to demo on notebook "MVD" (mbx now wants server) so working on AWS server wrapper
       * Job Scheduler
         * Setting up new cluster on Wednesday
         * Shooting for Snakepit install on Wednesday (Fallback local install)
