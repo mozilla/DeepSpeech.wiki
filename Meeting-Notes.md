@@ -13,7 +13,7 @@
       * Lighting Talks
         * STT - Completed
         * TTS - 
-      * STT - Into done, streaming to go
+      * STT - Intro done, streaming to go
 
 * **Review of on-going work**
   * **Reuben**
