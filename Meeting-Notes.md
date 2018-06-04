@@ -8,12 +8,14 @@
     * Demos
       * STT - 
       * TTS - 
-      * Job Scheduler - 
+      * Job Scheduler
+        * Setting up new cluster on Wednesday
+        * Shooting for Snakepit install on Wednesday (Fallback local install)
     * Presentations
       * Lighting Talks
-        * STT - Completed
+        * STT - Completed[[1](https://docs.google.com/presentation/d/1e2S6JYRs9DBiFtqVv3ZcnV1Ke-UvlUXCpJQs6ZIV0XY/edit?usp=sharing)]
         * TTS - 
-      * STT - Intro done, streaming to go
+      * STT - Intro done[[2](https://docs.google.com/presentation/d/19WextGEA4kxLAX-nFIlaDse86OXvumMzA02sUOu61JQ/edit?usp=sharing)], streaming to go
 
 * **Review of on-going work**
   * **Reuben**
