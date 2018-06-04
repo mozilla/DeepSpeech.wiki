@@ -14,7 +14,7 @@
     * Presentations
       * Lighting Talks
         * STT - Completed[[1](https://docs.google.com/presentation/d/1e2S6JYRs9DBiFtqVv3ZcnV1Ke-UvlUXCpJQs6ZIV0XY/edit?usp=sharing)]
-        * TTS - 
+        * TTS - Shooting for finishing on WED
       * STT - Intro done[[2](https://docs.google.com/presentation/d/19WextGEA4kxLAX-nFIlaDse86OXvumMzA02sUOu61JQ/edit?usp=sharing)], streaming to go
 
 * **Review of on-going work**
