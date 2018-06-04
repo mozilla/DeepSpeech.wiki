@@ -19,19 +19,18 @@
 
 * **Review of on-going work**
   * **Reuben**
-    * Training 0.3.0 model (Experimenting on various hyperparameters)
-    * Dropout now *not* used for validation
-    * Maintaining TTS training on Brazilian corpora with TBTT (Samples to long)
-    * Drudging through issue 1156 debugging (Rebased on streaming code)
+    * Training 0.3.0 model (Experimenting on various hyperparameters, exchanging LSTM w/Block Fused LSTM...)
+    * Looking at curriculum learning variations
 
   * **Tilman**
-    * Working on integrating pip cache to prevent multiple downloads
-    * Integrating firejail in to job scheduler to prevent interference
+    * Hardening Snakepit (Replacing node addition process)
+    * Securing Snakepit configuration steps
 
   * **Eren**
-    * Released new checkpoint
-    * Training new checkpoint with location sensitive attention + stop token prediction
-    * Writing FFTNET + testing it
+    * NVIDIA install
+    * Writing FFTNET + testing it (Working on memoization)
+    * Training new checkpoint with location sensitive attention + ablation w/tocotron
+    * Setting up server
 
   * **Kelly**
     * Created [PR](https://github.com/mozilla/DeepSpeech/pull/1399) for switch of language model for 0.2.0
