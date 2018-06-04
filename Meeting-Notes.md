@@ -4,17 +4,16 @@
 
 * **Update**
   * All-Hands
-    * Diner
-      * Wednesday
+    * Diner Wednesday
     * Demos
-      * STT
-      * TTS
-      * Job Scheduler
+      * STT - 
+      * TTS - 
+      * Job Scheduler - 
     * Presentations
       * Lighting Talks
-        * STT
-        * TTS
-      * STT
+        * STT - Completed
+        * TTS - 
+      * STT - Into done, streaming to go
 
 * **Review of on-going work**
   * **Reuben**
