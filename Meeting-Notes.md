@@ -1,5 +1,41 @@
 # DeepSpeech Weekly
 
+## Agenda (04/06/2018)
+
+* **Update**
+  * All-Hands
+    * Diner
+      * Wednesday
+    * Demos
+      * STT
+      * TTS
+      * Job Scheduler
+    * Presentations
+      * Lighting Talks
+        * STT
+        * TTS
+      * STT
+
+* **Review of on-going work**
+  * **Reuben**
+    * Training 0.3.0 model (Experimenting on various hyperparameters)
+    * Dropout now *not* used for validation
+    * Maintaining TTS training on Brazilian corpora with TBTT (Samples to long)
+    * Drudging through issue 1156 debugging (Rebased on streaming code)
+
+  * **Tilman**
+    * Working on integrating pip cache to prevent multiple downloads
+    * Integrating firejail in to job scheduler to prevent interference
+
+  * **Eren**
+    * Released new checkpoint
+    * Training new checkpoint with location sensitive attention + stop token prediction
+    * Writing FFTNET + testing it
+
+  * **Kelly**
+    * RE*WORK
+    * Benchmarking on old server done, compiling results for 0.2.0
+
 ## Agenda (28/05/2018)
 
 * **Update**
