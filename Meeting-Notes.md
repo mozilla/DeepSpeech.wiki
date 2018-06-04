@@ -32,8 +32,9 @@
     * Writing FFTNET + testing it
 
   * **Kelly**
-    * RE*WORK
-    * Benchmarking on old server done, compiling results for 0.2.0
+    * Created PR for switch of language model for 0.2.0
+    * Created STT Lightning Talk for All-Hands
+    * Created 1st Half of longer STT Talk for All-Hands
 
 ## Agenda (28/05/2018)
 
