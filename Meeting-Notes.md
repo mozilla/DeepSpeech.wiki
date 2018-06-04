@@ -4,7 +4,7 @@
 
 * **Update**
   * All-Hands
-    * Diner Wednesday
+    * Team Diner Wednesday
     * Demos
       * STT - 
       * TTS - 
