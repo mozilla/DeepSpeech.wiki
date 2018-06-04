@@ -10,7 +10,7 @@
       * TTS - Original plan to demo on notebook "MVD" (mbx now wants server) so working on AWS server wrapper
       * Job Scheduler
         * Setting up new cluster on Wednesday
-        * Shooting for Snakepit install on Wednesday (Fallback local install)
+        * Shooting for Snakepit install on Wednesday (Fallback AWS install)
     * Presentations
       * Lighting Talks
         * STT - Completed[[1](https://docs.google.com/presentation/d/1e2S6JYRs9DBiFtqVv3ZcnV1Ke-UvlUXCpJQs6ZIV0XY/edit?usp=sharing)]
