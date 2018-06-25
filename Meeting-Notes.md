@@ -23,6 +23,8 @@
 
   * **Kelly**
     * Setting up server
+    * Working with Legal = HR for NSF grant
+    * Being useless
 
   * **Rishi**
     * AS initial arch
