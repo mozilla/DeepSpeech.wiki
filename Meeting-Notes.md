@@ -7,8 +7,9 @@
 
 * **Review of on-going work**
   * **Reuben**
-    * Training 0.3.0 model (Experimenting on various hyperparameters, exchanging LSTM w/Block Fused LSTM...)
-    * Looking at curriculum learning variations
+    * Back from PTO!
+    * AOT compiliation for streaming
+    * Training streaming model (Waiting on Cluster)
 
   * **Tilman**
     * Hardening Snakepit (Replacing node addition process)
