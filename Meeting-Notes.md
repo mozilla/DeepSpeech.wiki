@@ -12,9 +12,10 @@
     * Training streaming model (Waiting on Cluster)
 
   * **Tilman**
-    * Hardening Snakepit (Replacing node addition process)
-    * Securing Snakepit configuration steps
+    * Optimizing Snakepit
+    * Demo Snakepit install
     * Installing servers
+    * Starting Freesound downloads
 
   * **Eren**
     * Writing FFTNET + testing it (Working on memoization)
