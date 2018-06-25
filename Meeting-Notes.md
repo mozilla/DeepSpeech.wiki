@@ -25,7 +25,8 @@
     * Setting up server
 
   * **Rishi**
-    * AS
+    * AS initial arch
+    * Initial training of AS archs
 
 ## Agenda (04/06/2018)
 
