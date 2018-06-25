@@ -22,6 +22,9 @@
   * **Kelly**
     * Setting up server
 
+  * **Rishi**
+    * AS
+
 ## Agenda (04/06/2018)
 
 * **Update**
