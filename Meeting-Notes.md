@@ -1,5 +1,27 @@
 # DeepSpeech Weekly
 
+## Agenda (25/06/2018)
+
+* **Update**
+  * All-Hands!
+
+* **Review of on-going work**
+  * **Reuben**
+    * Training 0.3.0 model (Experimenting on various hyperparameters, exchanging LSTM w/Block Fused LSTM...)
+    * Looking at curriculum learning variations
+
+  * **Tilman**
+    * Hardening Snakepit (Replacing node addition process)
+    * Securing Snakepit configuration steps
+    * Installing servers
+
+  * **Eren**
+    * Writing FFTNET + testing it (Working on memoization)
+    * Training new checkpoint with location sensitive attention + ablation w/tocotron
+
+  * **Kelly**
+    * Setting up server
+
 ## Agenda (04/06/2018)
 
 * **Update**
