@@ -19,7 +19,7 @@
 
   * **Eren**
     * Writing FFTNET + testing it (Working on memoization)
-    * Training new checkpoint with location sensitive attention + ablation w/tocotron
+    * Waiting on cluster!
 
   * **Kelly**
     * Setting up server
