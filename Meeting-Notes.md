@@ -15,6 +15,14 @@
       * 0.009s per sample ~ 180 seconds per audio second on GPU
     * Waiting on cluster!
 
+  * **Tilman**
+    * Fixed several bugs
+      * Early stopping and ../tmp file deleting (!)
+      * Wrong job startup work directory for jobs on Ubuntu 18.04
+    * Put node mlc2 onto cluster and put Eren into group 'test' - so his jobs will always run on mlc2
+    * Working on serious issue about insufficient job protection
+    * Helping cluster users
+
 ## Agenda (25/06/2018)
 
 * **Update**
