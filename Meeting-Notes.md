@@ -1,5 +1,20 @@
 # DeepSpeech Weekly
 
+## Agenda (02/07/2018)
+
+* **Review of on-going work**
+  * **Reuben**
+    * AOT compiliation for streaming
+    * Figuring out snakepit
+    * Training streaming model (Waiting on Cluster)
+    * Experimenting with realigning and splitting pt-BR corpus
+
+  * **Eren**
+    * Wrote FFTNET, benchmarked inference speed https://github.com/mozilla/fftnet
+      * 0.003s per sample ~ 60 seconds per audio second on CPU
+      * 0.009s per sample ~ 180 seconds per audio second on GPU
+    * Waiting on cluster!
+
 ## Agenda (25/06/2018)
 
 * **Update**
