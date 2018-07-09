@@ -31,7 +31,6 @@
   * **Rishi***
     * Journal Club!
     * Summarization
-      * 
 
 ## Agenda (02/07/2018)
 
