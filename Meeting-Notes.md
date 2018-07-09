@@ -23,12 +23,15 @@
     * Working on temporary fix for cluster until final solution happens
 
   * **Kelly**
+    * Email!
     * LM re-creation (Tomorrow)
     * DS + CV lectures in Taipei
     * Meeting with Taiwian government on CV
 
   * **Rishi***
-    * Journal Club!   
+    * Journal Club!
+    * Summarization
+      * 
 
 ## Agenda (02/07/2018)
 
