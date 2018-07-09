@@ -31,6 +31,7 @@
   * **Rishi***
     * Journal Club!
     * Summarization
+      * OpenNMT now supports multi-GPUs!
 
 ## Agenda (02/07/2018)
 
