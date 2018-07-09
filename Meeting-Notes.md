@@ -4,6 +4,7 @@
 
 * **Announcement**
   * Kelly in Taipei next week
+  * Alex on parental leave Aug 1 - Sep 4
 
 * **Review of on-going work**
   * **Reuben**
