@@ -32,6 +32,7 @@
     * Journal Club!
     * Summarization
       * OpenNMT now supports multi-GPUs!
+      * Starting implementing improvements to OpenNMP in latex doc
 
 ## Agenda (02/07/2018)
 
