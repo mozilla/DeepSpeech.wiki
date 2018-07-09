@@ -1,5 +1,28 @@
 # DeepSpeech Weekly
 
+## Agenda (09/07/2018)
+
+* **Review of on-going work**
+  * **Reuben**
+    * AOT compiliation for streaming
+    * Figuring out snakepit
+    * Training streaming model (Waiting on Cluster)
+    * Experimenting with realigning and splitting pt-BR corpus
+
+  * **Eren**
+    * Wrote FFTNET, benchmarked inference speed https://github.com/mozilla/fftnet
+      * 0.003s per sample ~ 60 seconds per audio second on CPU
+      * 0.009s per sample ~ 180 seconds per audio second on GPU
+    * Waiting on cluster!
+
+  * **Tilman**
+    * Fixed several bugs
+      * Early stopping and ../tmp file deleting (!)
+      * Wrong job startup work directory for jobs on Ubuntu 18.04
+    * Put node mlc2 onto cluster and put Eren into group 'test' - so his jobs will always run on mlc2
+    * Working on serious issue about insufficient job protection
+    * Helping cluster users
+
 ## Agenda (02/07/2018)
 
 * **Review of on-going work**
