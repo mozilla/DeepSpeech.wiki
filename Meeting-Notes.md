@@ -8,29 +8,27 @@
 
 * **Review of on-going work**
   * **Reuben**
-    * AOT compiliation for streaming
-    * Figuring out snakepit
-    * Training streaming model (Waiting on Cluster)
-    * Experimenting with realigning and splitting pt-BR corpus
+    * Evaluated LM like that from 0.1.1
+    * Evaluating decoder with suggestions from community
 
   * **Eren**
-    * Wrote FFTNET, benchmarked inference speed https://github.com/mozilla/fftnet
-      * 0.003s per sample ~ 60 seconds per audio second on CPU
-      * 0.009s per sample ~ 180 seconds per audio second on GPU
-    * Waiting on cluster!
+    * FFTNET experiemnts
+    * Working on pre-processing
+    * Starting working with new data sets
+    * Starting trying NVIDIA WaveNet on cluster
 
   * **Tilman**
-    * Fixed several bugs
-      * Early stopping and ../tmp file deleting (!)
-      * Wrong job startup work directory for jobs on Ubuntu 18.04
-    * Put node mlc2 onto cluster and put Eren into group 'test' - so his jobs will always run on mlc2
-    * Working on serious issue about insufficient job protection
-    * Helping cluster users
+    * Firejail does not work on NFS!
+    * Working on fix, possibly LXC
+    * Working on temporary fix for cluster until final solution happens
 
   * **Kelly**
     * LM re-creation (Tomorrow)
     * DS + CV lectures in Taipei
     * Meeting with Taiwian government on CV
+
+  * **Rishi***
+    * Journal Club!   
 
 ## Agenda (02/07/2018)
 
