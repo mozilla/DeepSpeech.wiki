@@ -3,7 +3,7 @@
 ## Agenda (09/07/2018)
 
 * **Announcement**
-  * Kelly in Taipei
+  * Kelly in Taipei next week
 
 * **Review of on-going work**
   * **Reuben**
