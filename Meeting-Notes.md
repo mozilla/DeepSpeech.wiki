@@ -26,6 +26,11 @@
     * Working on serious issue about insufficient job protection
     * Helping cluster users
 
+  * **Kelly**
+    * LM re-creation (Tomorrow)
+    * DS + CV lectures in Taipei
+    * Meeting with Taiwian government on CV
+
 ## Agenda (02/07/2018)
 
 * **Review of on-going work**
