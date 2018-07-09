@@ -2,6 +2,9 @@
 
 ## Agenda (09/07/2018)
 
+* **Announcement**
+  * Kelly in Taipei
+
 * **Review of on-going work**
   * **Reuben**
     * AOT compiliation for streaming
