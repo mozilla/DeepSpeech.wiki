@@ -3,6 +3,39 @@
 ## Agenda (09/07/2018)
 
 * **Announcement**
+  * Kelly in Taipei this week
+  * Alex on parental leave Aug 1 - Sep 4
+  * Switching ordering of 0.3.0 and 0.2.0 releases, streaming comes first!
+
+* **Review of on-going work**
+  * **Reuben**
+    * Evaluated LM like that from 0.1.1
+    * Evaluating decoder with suggestions from community
+
+  * **Eren**
+    * FFTNET experiemnts
+    * Working on pre-processing
+    * Starting working with new data sets
+    * Starting trying NVIDIA WaveNet on cluster
+
+  * **Tilman**
+    * Working on fix, possibly LXC
+    * Working on temporary fix for cluster until final solution happens
+
+  * **Kelly**
+    * Meeting with Taiwian government on CV+DS
+    * Meeting with Taiwian press on CV+DS
+    * Meeting with Taiwian community on CV+DS
+    * Meeting with Taiwian linguists on CV text corpus collection
+
+  * **Rishi***
+    * Summarization
+      * OpenNMT now supports multi-GPUs!
+      * Starting implementing improvements to OpenNMP in latex doc
+
+## Agenda (09/07/2018)
+
+* **Announcement**
   * Kelly in Taipei next week
   * Alex on parental leave Aug 1 - Sep 4
 
