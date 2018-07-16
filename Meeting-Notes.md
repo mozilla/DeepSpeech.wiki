@@ -1,6 +1,6 @@
 # DeepSpeech Weekly
 
-## Agenda (09/07/2018)
+## Agenda (16/07/2018)
 
 * **Announcement**
   * Kelly in Taipei this week
