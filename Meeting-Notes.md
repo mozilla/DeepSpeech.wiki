@@ -9,8 +9,7 @@
 
 * **Review of on-going work**
   * **Reuben**
-    * Evaluated LM like that from 0.1.1
-    * Evaluating decoder with suggestions from community
+    * Collating 03.0 changes for merge
 
   * **Eren**
     * FFTNET experiemnts
@@ -19,8 +18,7 @@
     * Starting trying NVIDIA WaveNet on cluster
 
   * **Tilman**
-    * Working on fix, possibly LXC
-    * Working on temporary fix for cluster until final solution happens
+    * Working on fixing Eern's efficieny problem
 
   * **Kelly**
     * Meeting with Taiwian government on CV+DS
