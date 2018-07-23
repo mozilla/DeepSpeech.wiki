@@ -25,8 +25,9 @@
 
   * **Rishi***
     * Summarization
-      * OpenNMT now supports multi-GPUs!
-      * Starting implementing improvements to OpenNMP in latex doc
+      * Code complete for new ideas
+      * Issues w/beam search + ROUGE solved
+      * Data needs to be copied to server (preprocessing  bad + data slightly corrupt)
 
 ## Agenda (16/07/2018)
 
