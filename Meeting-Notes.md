@@ -1,5 +1,31 @@
 # DeepSpeech Weekly
 
+## Agenda (23/07/2018)
+
+* **Announcement**
+  * Taipei
+
+* **Review of on-going work**
+  * **Reuben**
+    * Collating 03.0 changes for merge
+
+  * **Eren**
+    * FFTNET experiemnts
+    * Working on pre-processing
+    * Starting working with new data sets
+    * Starting trying NVIDIA WaveNet on cluster
+
+  * **Tilman**
+    * Working on fixing Eern's efficieny problem
+
+  * **Kelly**
+    * NSF + Visa + IP
+
+  * **Rishi***
+    * Summarization
+      * OpenNMT now supports multi-GPUs!
+      * Starting implementing improvements to OpenNMP in latex doc
+
 ## Agenda (16/07/2018)
 
 * **Announcement**
