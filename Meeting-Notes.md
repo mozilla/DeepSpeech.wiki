@@ -8,18 +8,19 @@
 * **Review of on-going work**
   * **Reuben**
     * Collating 03.0 changes for merge
+    * 0.3.0 Optimizations (Pre-processing)
+    * Reading ClairNet(TTS)
 
-  * **Eren**
-    * FFTNET experiemnts
-    * Working on pre-processing
-    * Starting working with new data sets
-    * Starting trying NVIDIA WaveNet on cluster
+  * **Eren (Sick)**
 
   * **Tilman**
-    * Working on fixing Eern's efficieny problem
+    * Working on fixing Eern's efficiency problem
+    * Server install
+    * Debugging w/Eren
 
   * **Kelly**
-    * NSF + Visa + IP
+    * NSF + Visa + IP + Other HR Hell
+    * Voice Talent Contract
 
   * **Rishi***
     * Summarization
