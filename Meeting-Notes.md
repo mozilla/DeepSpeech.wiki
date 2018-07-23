@@ -17,6 +17,7 @@
     * Working on fixing Eern's efficiency problem
     * Server install
     * Debugging w/Eren
+    * FUSE Filesystem to get around firejail NSF problems
 
   * **Kelly**
     * NSF + Visa + IP + Other HR Hell
