@@ -14,6 +14,10 @@
     * Reading ClairNet(TTS)
 
   * **Eren**
+    * FFTNET experiemnts
+    * Working on pre-processing
+    * Starting working with new data sets
+    * Starting trying NVIDIA WaveNet on cluster
 
   * **Tilman**
     * Working on fixing Eern's efficiency problem
