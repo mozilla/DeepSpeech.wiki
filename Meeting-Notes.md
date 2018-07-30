@@ -22,7 +22,6 @@
 
   * **Tilman**
     * Working on fixing Eren's efficiency problem
-    * Server install
     * Debugging w/Eren
     * FUSE Filesystem to get around firejail NSF problems
 
