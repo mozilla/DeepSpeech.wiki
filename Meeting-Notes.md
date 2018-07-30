@@ -1,5 +1,36 @@
 # DeepSpeech Weekly
 
+
+
+## Agenda (23/07/2018)
+
+* **Announcement**
+  * ?
+
+* **Review of on-going work**
+  * **Reuben (PTO)**
+    * Collating 03.0 changes for merge
+    * 0.3.0 Optimizations (Pre-processing)
+    * Reading ClairNet(TTS)
+
+  * **Eren**
+
+  * **Tilman**
+    * Working on fixing Eern's efficiency problem
+    * Server install
+    * Debugging w/Eren
+    * FUSE Filesystem to get around firejail NSF problems
+
+  * **Kelly**
+    * NSF + Visa + IP + Other HR Hell
+    * Voice Talent Contract
+
+  * **Rishi***
+    * Summarization
+      * Code complete for new ideas
+      * Issues w/beam search + ROUGE solved
+      * Data needs to be copied to server (preprocessing  bad + data slightly corrupt)
+
 ## Agenda (23/07/2018)
 
 * **Announcement**
