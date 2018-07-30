@@ -14,10 +14,11 @@
     * Reading ClairNet(TTS)
 
   * **Eren**
-    * FFTNET experiemnts
-    * Working on pre-processing
-    * Starting working with new data sets
-    * Starting trying NVIDIA WaveNet on cluster
+    * Trained TTS on LG Speech data set and released model
+    * Starting to use LVS vocoder library
+    * Started training FFTNet again
+    * Starting to train on Mycroft data (Multiple Speech Samples)
+    * Running in to load speed problems for LG Speech
 
   * **Tilman**
     * Working on fixing Eern's efficiency problem
