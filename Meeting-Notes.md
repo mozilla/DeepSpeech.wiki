@@ -5,7 +5,7 @@
 ## Agenda (23/07/2018)
 
 * **Announcement**
-  * ?
+  * Tilman talking at Journal Club
 
 * **Review of on-going work**
   * **Reuben (PTO)**
