@@ -33,7 +33,9 @@
     * Summarization
       * Code complete for new ideas
       * Issues w/beam search + ROUGE solved
-      * Data needs to be copied to server (preprocessing  bad + data slightly corrupt)
+      * Training on Newroom with various hyperparameters
+      * Getting really good results on Newroom (Adjusting learning rate, number of layers, embedding dimension)
+      * Starting on Transformer (Something a bit buggy)
 
 ## Agenda (23/07/2018)
 
