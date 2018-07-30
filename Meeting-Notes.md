@@ -21,7 +21,7 @@
     * Running in to load speed problems for LG Speech
 
   * **Tilman**
-    * Working on fixing Eren's efficiency problem
+    * Working on fixing Eren's efficiency problem (Seems to be firejail problem)
     * Debugging w/Eren
     * FUSE Filesystem to get around firejail NSF problems
 
