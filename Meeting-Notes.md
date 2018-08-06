@@ -16,13 +16,17 @@
     * Running in to load speed problems for LG Speech
 
   * **Tilman (PTO) **
-    * Working on fixing Eren's efficiency problem (Seems to be firejail problem)
-    * Debugging w/Eren
-    * FUSE Filesystem to get around firejail NSF problems
 
   * **Kelly**
     * NSF + Visa + IP + Other HR Hell
     * Voice Talent Contract
+    * Uploading Rishi's data
+    * Pre-processing Rishi's data
+    * Obtaining Mandarin data sets
+    * Setting up demo TTS server for internal use
+    * Setting up demo STT server for internal use
+    * Gathering STT requirements for Mozcast
+    * Gathering STT requirements for MR
 
   * **Rishi***
     * Summarization
