@@ -22,7 +22,7 @@
     * Voice Talent Contract
     * Uploading Rishi's data
     * Pre-processing Rishi's data
-    * Obtaining Mandarin data sets
+    * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
     * Setting up demo TTS server for internal use
     * Setting up demo STT server for internal use
     * Gathering STT requirements for Mozcast
