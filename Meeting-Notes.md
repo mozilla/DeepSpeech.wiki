@@ -3,6 +3,11 @@
 ## Agenda (06/08/2018)
 
 * **Review of on-going work**
+
+  * **Alex (PTO)**
+
+  * **Tilman (PTO)**
+
   * **Reuben**
     * Collating 03.0 changes for merge
     * 0.3.0 Optimizations (Pre-processing)
@@ -14,8 +19,6 @@
     * Started training FFTNet again
     * Starting to train on Mycroft data (Multiple Speech Samples)
     * Running in to load speed problems for LG Speech
-
-  * **Tilman (PTO)**
 
   * **Kelly**
     * NSF + Visa + IP + Other HR Hell
