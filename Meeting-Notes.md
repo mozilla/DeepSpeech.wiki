@@ -14,11 +14,11 @@
     * Reading ClairNet(TTS)
 
   * **Eren**
-    * Trained TTS on LG Speech data set and released model
-    * Starting to use LVS vocoder library
-    * Started training FFTNet again
-    * Starting to train on Mycroft data (Multiple Speech Samples)
-    * Running in to load speed problems for LG Speech
+    * Profiled TTS code with cProfile
+    * Solved TTS server quality
+    * Working on new checkpoint release for TTS
+    * Audio enhancement to improve GriffinLim quality (EnhanceNet) 1703.09452
+    * Working on blog post for TTS
 
   * **Kelly**
     * NSF + Visa + IP + Other HR Hell
@@ -34,7 +34,6 @@
   * **Rishi**
     * Summarization
       * Code complete for new ideas
-      * Issues w/beam search + ROUGE solved
       * Training on Newroom with various hyperparameters
       * Getting really good results on Newroom (Adjusting learning rate, number of layers, embedding dimension)
       * Starting on Transformer (Something a bit buggy)
