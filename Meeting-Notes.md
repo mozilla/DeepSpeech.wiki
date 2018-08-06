@@ -3,7 +3,7 @@
 ## Agenda (06/08/2018)
 
 * **Review of on-going work**
-  * **Reuben **
+  * **Reuben**
     * Collating 03.0 changes for merge
     * 0.3.0 Optimizations (Pre-processing)
     * Reading ClairNet(TTS)
@@ -15,7 +15,7 @@
     * Starting to train on Mycroft data (Multiple Speech Samples)
     * Running in to load speed problems for LG Speech
 
-  * **Tilman (PTO) **
+  * **Tilman (PTO)**
 
   * **Kelly**
     * NSF + Visa + IP + Other HR Hell
@@ -28,7 +28,7 @@
     * Gathering STT requirements for Mozcast
     * Gathering STT requirements for MR
 
-  * **Rishi***
+  * **Rishi**
     * Summarization
       * Code complete for new ideas
       * Issues w/beam search + ROUGE solved
