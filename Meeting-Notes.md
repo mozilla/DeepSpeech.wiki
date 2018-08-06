@@ -1,6 +1,36 @@
 # DeepSpeech Weekly
 
+## Agenda (06/08/2018)
 
+* **Review of on-going work**
+  * **Reuben **
+    * Collating 03.0 changes for merge
+    * 0.3.0 Optimizations (Pre-processing)
+    * Reading ClairNet(TTS)
+
+  * **Eren**
+    * Trained TTS on LG Speech data set and released model
+    * Starting to use LVS vocoder library
+    * Started training FFTNet again
+    * Starting to train on Mycroft data (Multiple Speech Samples)
+    * Running in to load speed problems for LG Speech
+
+  * **Tilman (PTO) **
+    * Working on fixing Eren's efficiency problem (Seems to be firejail problem)
+    * Debugging w/Eren
+    * FUSE Filesystem to get around firejail NSF problems
+
+  * **Kelly**
+    * NSF + Visa + IP + Other HR Hell
+    * Voice Talent Contract
+
+  * **Rishi***
+    * Summarization
+      * Code complete for new ideas
+      * Issues w/beam search + ROUGE solved
+      * Training on Newroom with various hyperparameters
+      * Getting really good results on Newroom (Adjusting learning rate, number of layers, embedding dimension)
+      * Starting on Transformer (Something a bit buggy)
 
 ## Agenda (23/07/2018)
 
