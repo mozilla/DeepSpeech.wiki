@@ -2,6 +2,46 @@
 
 ## Agenda (06/08/2018)
 
+* **Announcement**
+  * Awarded Horizon 2020 Grant for NMT work
+
+* **Review of on-going work**
+
+  * **Alex (PTO)**
+
+  * **Tilman (PTO)**
+
+  * **Reuben**
+    * Collating 03.0 changes for merge
+    * 0.3.0 Optimizations (Pre-processing)
+    * Reading ClairNet(TTS)
+
+  * **Eren**
+    * Profiled TTS code with cProfile
+    * Solved TTS server quality
+    * Working on new checkpoint release for TTS
+    * Audio enhancement to improve GriffinLim quality (EnhanceNet) 1703.09452
+    * Working on blog post for TTS
+
+  * **Kelly**
+    * Administrative tasks for Horizon 2020 Grant
+    * NSF + Visa + IP + Other HR Hell
+    * Voice Talent Contract
+    * Uploading Rishi's data
+    * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
+    * Setting up demo TTS server for internal use
+    * Setting up demo STT server for internal use
+    * Gathering STT requirements for MR
+
+  * **Rishi**
+    * Summarization
+      * Training on Newroom with various hyperparameters
+      * Getting really good results on Newroom (Adjusting learning rate, number of layers, embedding dimension)
+      * Exploring beam search width
+      * Starting on Transformer (Something a bit buggy)
+
+## Agenda (06/08/2018)
+
 * **Review of on-going work**
 
   * **Alex (PTO)**
