@@ -25,6 +25,8 @@
 
   * **Kelly**
     * Administrative tasks for Horizon 2020 Grant
+    * Forced alignment of NPR data using Montreal Forced Aligner 
+    * Forced alignment of NPR data using Gentle
     * NSF + Visa + IP + Other HR Hell
     * Voice Talent Contract
     * Uploading Rishi's data
