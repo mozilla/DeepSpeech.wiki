@@ -16,7 +16,7 @@
     * 0.2.0 Small bug fixes from alpha testers
     * Looking into taskcluster artifacts that are not there
     * Streaming architecture blog post
-    * 
+    * Pixel 2 port of Deep Speech starting Qualcomm vs Tensorflow
 
   * **Eren**
     * Profiled TTS code with cProfile
