@@ -12,9 +12,11 @@
   * **Tilman (PTO)**
 
   * **Reuben**
-    * Collating 03.0 changes for merge
-    * 0.3.0 Optimizations (Pre-processing)
-    * Reading ClairNet(TTS)
+    * 0.2.0 Optimizations (Pre-processing)
+    * 0.2.0 Small bug fixes from alpha testers
+    * Looking into taskcluster artifacts that are not there
+    * Streaming architecture blog post
+    * 
 
   * **Eren**
     * Profiled TTS code with cProfile
