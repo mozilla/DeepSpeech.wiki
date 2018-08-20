@@ -2,46 +2,31 @@
 
 ## Agenda (06/08/2018)
 
-* **Announcement**
-  * Awarded Horizon 2020 Grant for NMT work
-
 * **Review of on-going work**
 
   * **Alex (PTO)**
 
-  * **Tilman (PTO)**
+  * **Eren (PTO)**
+
+  * **Tilman**
+    * Back from PTO and answering email
+    * Snakepit issue 16 (Client or server seems to truncate logs)
 
   * **Reuben**
     * 0.2.0 Optimizations (Pre-processing)
     * 0.2.0 Small bug fixes from alpha testers
-    * Looking into taskcluster artifacts that are not there
     * Streaming architecture blog post
     * Pixel 2 port of Deep Speech starting Qualcomm vs Tensorflow
 
-  * **Eren**
-    * Profiled TTS code with cProfile
-    * Solved TTS server quality
-    * Working on new checkpoint release for TTS
-    * Audio enhancement to improve GriffinLim quality (EnhanceNet) 1703.09452
-    * Working on blog post for TTS
-
   * **Kelly**
     * Administrative tasks for Horizon 2020 Grant
-    * Forced alignment of NPR data using Montreal Forced Aligner 
+    * Getting LXC containers to work on the cluster
     * Forced alignment of NPR data using Gentle
     * NSF + Visa + IP + Other HR Hell
     * Voice Talent Contract
     * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
-    * Setting up demo TTS server for internal use
-    * Setting up demo STT server for internal use
     * Gathering STT requirements for MR
-
-  * **Rishi**
-    * Summarization
-      * Training on Newroom with various hyperparameters
-      * Getting really good results on Newroom (Adjusting learning rate, number of layers, embedding dimension)
-      * Exploring beam search width
-      * Starting on Transformer (Something a bit buggy)
+    * Maybe Journal Club: [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697)
 
 ## Agenda (06/08/2018)
 
