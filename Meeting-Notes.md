@@ -9,8 +9,8 @@
   * **Eren (PTO)**
 
   * **Tilman**
-    * Back from PTO and answering email
-    * Snakepit issue 16 (Client or server seems to truncate logs)
+    * Snakepit issues (Jobs stuck in Stop and jobs not starting)
+    * Working on freesound.org samples
 
   * **Reuben**
     * 0.2.0 Optimizations (Pre-processing)
@@ -26,7 +26,7 @@
     * Voice Talent Contract
     * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
     * Gathering STT requirements for MR
-    * Maybe Journal Club: [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697)
+    * Journal Club: [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697)
 
 ## Agenda (06/08/2018)
 
