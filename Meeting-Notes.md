@@ -10,7 +10,7 @@
 
   * **Tilman**
     * Added 4 GPU machine to staging env
-    * Working on freesound.org samples
+    * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
 
   * **Reuben**
     * 0.2.0 Optimizations (Pre-processing)
