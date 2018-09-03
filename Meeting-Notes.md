@@ -16,7 +16,8 @@
     * 0.2.0 Optimizations (Pre-processing)
     * 0.2.0 Small bug fixes from alpha testers
     * Streaming architecture blog post
-    * Pixel 2 port of Deep Speech starting Qualcomm vs Tensorflow
+    * Snapdragon 835 port of Deep Speech starting Qualcomm vs Tensorflow
+    * Common Voice Data training
 
   * **Kelly**
     * Setting up STT server for MozCast
