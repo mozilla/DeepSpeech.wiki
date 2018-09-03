@@ -23,7 +23,6 @@
     * Getting LXC containers to work on the cluster
     * Forced alignment of NPR data using Gentle
     * NSF + Visa + IP + Other HR Hell
-    * Voice Talent Contract
     * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
     * Gathering STT requirements for MR
     * Journal Club: [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697)
