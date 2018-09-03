@@ -9,7 +9,7 @@
   * **Eren (PTO)**
 
   * **Tilman**
-    * Snakepit issues (Jobs stuck in Stop and jobs not starting)
+    * Added 4 GPU machine to staging env
     * Working on freesound.org samples
 
   * **Reuben**
