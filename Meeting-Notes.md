@@ -19,6 +19,7 @@
     * Pixel 2 port of Deep Speech starting Qualcomm vs Tensorflow
 
   * **Kelly**
+    * Setting up STT server for MozCast
     * Administrative tasks for Horizon 2020 Grant
     * Getting LXC containers to work on the cluster
     * Forced alignment of NPR data using Gentle
