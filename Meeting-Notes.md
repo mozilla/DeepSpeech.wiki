@@ -30,7 +30,6 @@
     * Forced alignment of NPR data using Gentle
     * NSF + Visa + IP + Other HR Hell
     * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
-    * Gathering STT requirements for MR
 
 ## Agenda (06/08/2018)
 
