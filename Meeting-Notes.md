@@ -16,7 +16,7 @@
     * Common Voice Data
       * Data cleaning (HTML instead of text....)
       * Gotten through one epoch
-      * Starting training w/FSL+CV
+      * Starting training w/F,SW,L+CV
     * 0.2.0 Optimizations (Pre-processing)
     * 0.2.0 Small bug fixes from alpha testers
     * Streaming architecture blog post
