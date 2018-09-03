@@ -13,11 +13,14 @@
     * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
 
   * **Reuben**
+    * Common Voice Data
+      * Data cleaning (HTML instead of text....)
+      * Gotten through one epoch
+      * Starting training w/FSL+CV
     * 0.2.0 Optimizations (Pre-processing)
     * 0.2.0 Small bug fixes from alpha testers
     * Streaming architecture blog post
     * Snapdragon 835 port of Deep Speech starting Qualcomm vs Tensorflow
-    * Common Voice Data training
 
   * **Kelly**
     * Setting up STT server for MozCast
