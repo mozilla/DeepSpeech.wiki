@@ -16,9 +16,9 @@
     * TFLite port of Deep Speech on to Pixel 2
 
   * **Tilman**
+    * httpfs + snakepit integration
     * Added 4 GPU machine to staging env
     * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
-    * httpfs + snakepit integration
 
   * **Reuben**
     * Clear Captions Time Estimate
