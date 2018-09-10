@@ -8,7 +8,7 @@
     * Common Voice Kiosk mode
     * TFLite port of Deep Speech on to Pixel 2
 
-  * **Eren**
+  * **Eren (OoO)**
     * Computer Vision Conference
 
   * **Tilman**
