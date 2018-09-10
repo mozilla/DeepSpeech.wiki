@@ -17,7 +17,6 @@
 
   * **Tilman**
     * httpfs + snakepit integration
-    * Added 4 GPU machine to staging env
     * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
 
   * **Reuben**
