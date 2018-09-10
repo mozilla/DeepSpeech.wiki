@@ -6,6 +6,8 @@
 
   * **Alex**
     * Common Voice Kiosk mode
+    * Upgrading VMware Fusion
+    * Discourse/github support
     * TFLite port of Deep Speech on to Pixel 2
 
   * **Eren (OoO)**
