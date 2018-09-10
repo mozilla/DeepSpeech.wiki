@@ -4,6 +4,39 @@
 
 * **Review of on-going work**
 
+  * **Alex**
+    * Common Voice Kiosk mode
+    * TFLite port of Deep Speech on to Pixel 2
+
+  * **Eren**
+    * Computer Vision Conference
+
+  * **Tilman**
+    * Added 4 GPU machine to staging env
+    * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
+    * httpfs + snakepit integration
+
+  * **Reuben**
+    * Clear Captions Time Estimate
+    * Common Voice Data test training
+    * 0.2.0 Optimizations (Pre-processing)
+    * 0.2.0 Small bug fixes from alpha testers
+    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK
+
+  * **Kelly**
+    * All-Hands mic, amp, mixer... setup
+    * Administrative tasks for Horizon 2020 Grant
+    * Getting LXC containers to work on the cluster
+    * Forced alignment of NPR data using Gentle
+    * NSF + Visa + IP + Other HR Hell
+    * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
+    * Purchasing Mandarin data sets
+    * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
+
+## Agenda (06/08/2018)
+
+* **Review of on-going work**
+
   * **Alex (PTO)**
 
   * **Eren (PTO)**
