@@ -4,14 +4,15 @@
 
 * **Review of on-going work**
 
+  * **Eren (OoO)**
+    * Setup TTS server
+    * Computer Vision Conference
+
   * **Alex**
     * Common Voice Kiosk mode
     * Upgrading VMware Fusion
     * Discourse/github support
     * TFLite port of Deep Speech on to Pixel 2
-
-  * **Eren (OoO)**
-    * Computer Vision Conference
 
   * **Tilman**
     * Added 4 GPU machine to staging env
