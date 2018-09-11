@@ -68,7 +68,7 @@ Then you forgot to install Git LFS before cloning the repository. Make sure you 
 This is because you are trying to run inference on a model that was trained with a version of TensorFlow that added `identical_element_shapes`. This happened for TensorFlow r1.5, and latest v0.1.1 binary published are built using TensorFlow r1.4. You can either re-train with an older version of TensorFlow, or use newer (but potentially unstable) binaries:
 * https://pypi.org/project/deepspeech/#history
 * https://www.npmjs.com/package/deepspeech and the "version" tab
-* https://tools.taskcluster.net/index/artifacts/project.deepspeech.deepspeech.native_client.master
+* https://tools.taskcluster.net/index/artifacts/project.deepspeech.deepspeech.native_client.v0.2.0-alpha.8
 
 ### I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`
 
