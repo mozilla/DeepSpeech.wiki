@@ -9,6 +9,10 @@
     - [ ] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo and blog post
     - [ ] Getting PyGithub to upload
+    - [ ] Finalize blog post (Link to original)
+    - [ ] Finalize release notes
+    - [ ] Merge Feature caching PR
+    - [ ] Merge Language Models PR
 
 * **Review of on-going work**
 
