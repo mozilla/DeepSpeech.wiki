@@ -11,7 +11,7 @@
     - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Getting PyGithub to upload
     - [ ] Finalize blog post (Link to original)
-    - [ ] Finalize release notes (Linking to new API, mentioning feature caching increases memory needed...)
+    - [ ] Finalize release notes (Linking to new API, mention feature caching increases RAM req...)
     - [ ] Merge Feature caching PR
     - [x] Merge Language Models PR
     - [ ] Testing stuff by hand (Checkpoint, model....)
