@@ -2,6 +2,9 @@
 
 ## Agenda (17/09/2018)
 
+* **Announcement**
+  * Streaming blog post going out tomorrow
+
 * **Review of on-going work**
 
   * **Eren**
