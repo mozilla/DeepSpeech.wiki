@@ -5,7 +5,7 @@
 * **Announcement**
   * Streaming blog post going out tomorrow
   * v0.2.0 Release
-    - [ ] Testing of rounded model
+    - [x] Testing of rounded model
     - [ ] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo and blog post
     - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
