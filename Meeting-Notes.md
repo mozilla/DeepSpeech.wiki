@@ -8,7 +8,7 @@
     - [ ] Testing of rounded model
     - [ ] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo and blog post
-    - [ ] Find performance for separate LS clean, LS other, and CV
+    - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Getting PyGithub to upload
     - [ ] Finalize blog post (Link to original)
     - [ ] Finalize release notes (Linking to new API...)
