@@ -9,6 +9,7 @@
     - [ ] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo and blog post
     - [ ] Solution of dropping first and last letter on ARM
+    - [ ] Getting PyGithub to upload
 
 * **Review of on-going work**
 
