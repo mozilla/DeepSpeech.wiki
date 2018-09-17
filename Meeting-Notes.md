@@ -4,7 +4,7 @@
 
 * **Review of on-going work**
 
-  * **Eren (OoO)**
+  * **Eren**
     * Binary convergence loss
     * Larger Attention filters
     * Softmax predictions
