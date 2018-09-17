@@ -14,7 +14,7 @@
     - [ ] Finalize release notes (Linking to new API...)
     - [ ] Merge Feature caching PR
     - [x] Merge Language Models PR
-    - [ ] Testing stuff by hand
+    - [ ] Testing stuff by hand (Checkpoint, model....)
 
 * **Review of on-going work**
 
