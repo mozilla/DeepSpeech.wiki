@@ -34,7 +34,7 @@
 
   * **Tilman**
     * httpfs + snakepit integration
-    * Adding "pit ls" and "pit cp" to ls and cp files from the server
+    * Adding "pit ls" and "pit cp" to ls and cp files from the server \o/!
     * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
 
   * **Reuben**
