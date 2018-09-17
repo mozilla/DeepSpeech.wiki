@@ -27,6 +27,8 @@
 
   * **Alex**
     * Discourse/github support
+    * TF Master merge
+    * Tool to push to GitHub
     * Auto upload of assets to GitHub for release
     * TFLite port of Deep Speech on to Pixel 2
 
