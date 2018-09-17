@@ -27,7 +27,7 @@
 
   * **Alex**
     * Discourse/github support
-    * AUto upload of assets to GitHub for release
+    * Auto upload of assets to GitHub for release
     * TFLite port of Deep Speech on to Pixel 2
 
   * **Tilman**
