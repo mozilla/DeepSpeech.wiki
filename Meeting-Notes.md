@@ -1,5 +1,47 @@
 # DeepSpeech Weekly
 
+## Agenda (17/09/2018)
+
+* **Review of on-going work**
+
+  * **Eren (OoO)**
+    * Binary convergence loss
+    * Larger Attention filters
+    * Softmax predictions
+    * Loc-alignment with only average history
+    * Bahdenau attention
+
+  * **Alex**
+    * Discourse/github support
+    * AUto upload of assets to GitHub for release
+    * TFLite port of Deep Speech on to Pixel 2
+
+  * **Tilman**
+    * httpfs + snakepit integration
+    * Adding "pit ls" and "pit cp" to ls and cp files from the server
+    * Working on freesound.org samples (down/up sampling, collecting metadata tags in csv....)
+
+  * **Reuben**
+    * Streaming blog post
+    * Creating 0.2.0 release model
+    * Rounding 0.2.0 release model
+    * Benchmarking 0.2.0 release model
+    * Benchmarking 0.2.0 rounded release model
+    * Merging quantized trie language model
+    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK
+
+  * **Kelly**
+    * All-Hands mic, amp, mixer... setup
+    * Administrative tasks for Horizon 2020 Grant
+    * NSF + Visa + IP + Other HR Hell
+    * Helping with 0.2.0 release tasks
+    * Obtaining Mandarin data sets (THCHS-30, MAT-2000Com, MAT-2500ExtV-Com, TCC-300Com...)
+    * Purchasing Mandarin data sets (LDC and other options)
+    * Creating Mandarin data sets (MTurk and other options)
+    * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
+    * Setting up AMI's on Amazon for blog post for Common Voice landing in Amazon's Pubic Data sets
+
+
 ## Agenda (06/08/2018)
 
 * **Review of on-going work**
