@@ -7,7 +7,8 @@
   * v0.2.0 Release
     - [x] Testing of rounded model
     - [x] Optimization of lm_weight and valid_word_count_weight
-    - [ ] Update lm_weight and valid_word_count_weight in repo and blog post
+    - [x] Update lm_weight and valid_word_count_weight in repo
+    - [ ] Update lm_weight and valid_word_count_weight in blog post
     - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Getting PyGithub to upload
     - [ ] Finalize blog post (Link to original)
