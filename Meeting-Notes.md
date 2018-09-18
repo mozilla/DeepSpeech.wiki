@@ -5,6 +5,7 @@
 * **Announcement**
   * Streaming blog post going out tomorrow
   * v0.2.0 Release
+    - [ ] Updating README.md's
     - [x] Testing of rounded model
     - [x] Optimization of lm_weight and valid_word_count_weight
     - [x] Update lm_weight and valid_word_count_weight in repo
