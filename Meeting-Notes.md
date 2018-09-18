@@ -11,12 +11,12 @@
     - [x] Update lm_weight and valid_word_count_weight in repo
     - [x] Update lm_weight and valid_word_count_weight in blog post
     - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
-    - [ ] Getting PyGithub to upload
-    - [ ] Finalize blog post (Link to original 10% blog post)
+    - [x] Getting PyGithub to upload
+    - [x] Finalize blog post (Link to original 10% blog post)
     - [x] Finalize release notes (Linking to new API, Mention feature caching increases RAM needed...)
     - [x] Merge Feature caching PR
     - [x] Merge Language Models PR
-    - [ ] Testing stuff by hand (Checkpoint, model....)
+    - [x] Testing stuff by hand (Checkpoint, model....)
 
 * **Review of on-going work**
 
