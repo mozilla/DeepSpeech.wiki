@@ -8,7 +8,7 @@
 
 * **Review of on-going work**
 
-  * **Eren**
+  * **Eren (PTO)**
     * WaveNet vocoder
     * Binary convergence loss
     * Larger Attention filters
