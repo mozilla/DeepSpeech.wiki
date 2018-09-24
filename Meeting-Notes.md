@@ -16,7 +16,7 @@
     * Loc-alignment with only average history
     * Bahdenau attention
 
-  * **Alex**
+  * **Alex (Conference)**
     * Moving to Tensorflow 1.11rc's
     * Hosting a conference in the Paris office
 
