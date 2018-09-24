@@ -3,6 +3,43 @@
 ## Agenda (17/09/2018)
 
 * **Announcement**
+  * v0.2.0 Released!
+  * Streaming blog post going out!
+
+* **Review of on-going work**
+
+  * **Eren**
+    * WaveNet vocoder
+    * Binary convergence loss
+    * Larger Attention filters
+    * Softmax predictions
+    * Loc-alignment with only average history
+    * Bahdenau attention
+
+  * **Alex**
+    * Moving to Tensorflow 1.11rc's
+    * Hosting a conference in the Paris office
+
+  * **Tilman**
+    * httpfs + snakepit integration
+
+  * **Reuben**
+    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK (TFlite experiments)
+
+  * **Kelly**
+    * All-Hands mic, amp, mixer... setup
+    * Building many Probing and Trie language models for v0.3.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.3.0 with
+      * LibriSpeech Other
+      * LibriSpeech Clean
+      * Common Voice
+    * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
+    * Setting up AMI's on Amazon for blog post for Common Voice landing in Amazon's Pubic Data sets
+    * Purchasing Mandarin data sets (LDC and other options)
+    * Creating Mandarin data sets (MTurk and other options)
+
+
+* **Announcement**
   * Streaming blog post going out tomorrow
   * v0.2.0 Release
     - [x] Updating README.md's
