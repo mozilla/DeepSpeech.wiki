@@ -23,7 +23,7 @@
     * Attention scaling experiments 5!
 
   * **Alex**
-    * Moving to Tensorflow 1.11rc's
+    * Moving to Tensorflow 1.11
     * Fixed non-deterministic output with the streaming model
     * Fixed intermittent test failure on prod models for NodeJS and Python
     * Enforced same sox options as libsox for C++ client
