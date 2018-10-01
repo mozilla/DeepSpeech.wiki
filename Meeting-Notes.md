@@ -10,6 +10,7 @@
     - [ ] Update lm_weight and valid_word_count_weight in repo
     - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Testing stuff by hand (Checkpoint, model....)
+  * Cluster instabilities
 
 * **Review of on-going work**
 
