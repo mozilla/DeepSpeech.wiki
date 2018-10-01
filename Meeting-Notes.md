@@ -1,5 +1,51 @@
 # DeepSpeech Weekly
 
+## Agenda (01/10/2018)
+
+* **Announcement**
+  * v0.2.1 Release!
+    - [ ] Create release notes
+    - [ ] Updating README.md's
+    - [ ] Optimization of lm_weight and valid_word_count_weight
+    - [ ] Update lm_weight and valid_word_count_weight in repo
+    - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
+    - [ ] Testing stuff by hand (Checkpoint, model....)
+
+* **Review of on-going work**
+
+  * **Eren (PTO)**
+    * WaveNet vocoder
+    * Binary convergence loss
+    * Larger Attention filters
+    * Softmax predictions
+    * Loc-alignment with only average history
+    * Bahdenau attention
+
+  * **Alex (Conference)**
+    * Moving to Tensorflow 1.11rc's
+
+  * **Tilman**
+    * httpfs + snakepit integration
+    * Cluster crashes
+
+  * **Reuben**
+    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK (TFlite experiments)
+
+  * **Kelly**
+    * Recruiting H2020 project + financial manager
+    * Editing H2020 grant to clarify Mozilla deliverables
+    * Creating QBR slides for STT, TTS, NMT, Summarization, Common Voice...
+    * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks
+    * All-Hands mic, amp, mixer... setup
+    * Building many Probing and Trie language models for v0.3.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.3.0 with
+      * LibriSpeech Other
+      * LibriSpeech Clean
+      * Common Voice
+    * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
+    * Setting up AMI's on Amazon for blog post for Common Voice landing in Amazon's Pubic Data sets
+
 ## Agenda (24/09/2018)
 
 * **Announcement**
