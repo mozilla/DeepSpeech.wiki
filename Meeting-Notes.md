@@ -1,6 +1,6 @@
 # DeepSpeech Weekly
 
-## Agenda (17/09/2018)
+## Agenda (24/09/2018)
 
 * **Announcement**
   * v0.2.0 Released!
@@ -38,6 +38,7 @@
     * Purchasing Mandarin data sets (LDC and other options)
     * Creating Mandarin data sets (MTurk and other options)
 
+## Agenda (17/09/2018)
 
 * **Announcement**
   * Streaming blog post going out tomorrow
