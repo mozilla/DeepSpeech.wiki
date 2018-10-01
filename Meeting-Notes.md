@@ -2,7 +2,7 @@
 
 ## Agenda (01/10/2018)
 
-* **Announcement**
+* **Announcements**
   * v0.2.1 Release
     - [ ] Create release notes
     - [ ] Updating README.md's
