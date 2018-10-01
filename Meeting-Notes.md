@@ -31,6 +31,7 @@
 
   * **Tilman**
     * httpfs + snakepit integration
+    * snakepit changes[[1](https://docs.google.com/presentation/d/1BFJAt8ZBtlHpC5sI-RPtveLuwLWsit0U9jcsozHhyoM/edit?usp=sharing)]
     * Voice augmentation tooling
     * Cluster crashes
 
