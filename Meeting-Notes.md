@@ -14,7 +14,7 @@
 
 * **Review of on-going work**
 
-  * **Eren (PTO)**
+  * **Eren**
     * WaveNet vocoder
     * Binary convergence loss
     * Larger Attention filters
@@ -22,7 +22,7 @@
     * Loc-alignment with only average history
     * Bahdenau attention
 
-  * **Alex (Conference)**
+  * **Alex**
     * Moving to Tensorflow 1.11rc's
     * Fixed non-deterministic output with the streaming model
     * Fixed intermittent test failure on prod models for NodeJS and Python
@@ -35,6 +35,8 @@
 
   * **Reuben**
     * Snapdragon 835 port of Deep Speech using Qualcomm's SDK (TFlite experiments)
+    * Optimization of lm_weight and valid_word_count_weight
+    * Update lm_weight and valid_word_count_weight in repo
 
   * **Kelly**
     * Recruiting H2020 project + financial manager
