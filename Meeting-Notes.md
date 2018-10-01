@@ -23,6 +23,7 @@
 
   * **Alex (Conference)**
     * Moving to Tensorflow 1.11rc's
+    * Fixed non-deterministic output with the streaming model
 
   * **Tilman**
     * httpfs + snakepit integration
