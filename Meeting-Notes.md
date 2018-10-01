@@ -3,7 +3,7 @@
 ## Agenda (01/10/2018)
 
 * **Announcement**
-  * v0.2.1 Release!
+  * v0.2.1 Release
     - [ ] Create release notes
     - [ ] Updating README.md's
     - [ ] Optimization of lm_weight and valid_word_count_weight
