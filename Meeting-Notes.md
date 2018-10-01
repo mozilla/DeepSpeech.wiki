@@ -24,6 +24,9 @@
   * **Alex (Conference)**
     * Moving to Tensorflow 1.11rc's
     * Fixed non-deterministic output with the streaming model
+    * Fixed intermittent test failure on prod models for NodeJS and Python
+    * Enforced same sox options as libsox for C++ client
+    * Optimizing trie loading
 
   * **Tilman**
     * httpfs + snakepit integration
