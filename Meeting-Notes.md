@@ -15,12 +15,12 @@
 * **Review of on-going work**
 
   * **Eren**
-    * WaveNet vocoder
-    * Binary convergence loss
-    * Larger Attention filters
-    * Softmax predictions
-    * Loc-alignment with only average history
-    * Bahdenau attention
+    * WaveRNN vocoder
+    * Joined positive result tech together
+    * Trained model
+    * Released model
+    * In the background FFTNet
+    * Attention scaling experiments 5!
 
   * **Alex**
     * Moving to Tensorflow 1.11rc's
