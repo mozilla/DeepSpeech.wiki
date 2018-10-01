@@ -31,6 +31,7 @@
 
   * **Tilman**
     * httpfs + snakepit integration
+    * voice augmentation tooling
     * Cluster crashes
 
   * **Reuben**
