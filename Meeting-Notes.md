@@ -31,6 +31,7 @@
   * **Tilman**
     * httpfs + snakepit integration
     * Voice augmentation tooling
+      * Generates HDF5 files
       * Put in relative path handling
       * Added pre-computed duration tag to CSV
       * Optimizing so that things complete in a reasonable time
