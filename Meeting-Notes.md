@@ -52,7 +52,6 @@
       * LibriSpeech Clean
       * Common Voice
     * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
-    * Setting up AMI's on Amazon for blog post for Common Voice landing in Amazon's Pubic Data sets
 
 ## Agenda (01/10/2018)
 
