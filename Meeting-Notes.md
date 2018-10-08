@@ -6,7 +6,7 @@
   * v0.3.0 Release
     - [ ] Create release notes
     - [ ] Updating README.md's
-    - [ ] Optimization of lm_weight and valid_word_count_weight
+    - [x] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo
     - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Testing stuff by hand (Checkpoint, model....)
@@ -31,6 +31,9 @@
   * **Tilman**
     * httpfs + snakepit integration
     * Voice augmentation tooling
+      * Put in relative path handling
+      * Added pre-computed duration tag to CSV
+      * Fixing thread pool bug in python (Subprocess od thread in pool hangs)
 
   * **Reuben**
     * Snapdragon 835 port of Deep Speech
