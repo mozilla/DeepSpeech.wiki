@@ -1,5 +1,59 @@
 # DeepSpeech Weekly
 
+## Agenda (08/10/2018)
+
+* **Announcements**
+  * v0.2.1 Release
+    - [ ] Create release notes
+    - [ ] Updating README.md's
+    - [ ] Optimization of lm_weight and valid_word_count_weight
+    - [ ] Update lm_weight and valid_word_count_weight in repo
+    - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
+    - [ ] Testing stuff by hand (Checkpoint, model....)
+
+* **Review of on-going work**
+
+  * **Eren**
+    * WaveRNN vocoder
+    * Joined positive result tech together
+    * Trained model
+    * Released model
+    * In the background FFTNet
+    * Attention scaling experiments 5!
+
+  * **Alex**
+    * Moving to Tensorflow 1.11
+    * Fixed non-deterministic output with the streaming model
+    * Fixed intermittent test failure on prod models for NodeJS and Python
+    * Enforced same sox options as libsox for C++ client
+    * Optimizing trie loading
+
+  * **Tilman**
+    * httpfs + snakepit integration
+    * snakepit changes[[1](https://docs.google.com/presentation/d/1BFJAt8ZBtlHpC5sI-RPtveLuwLWsit0U9jcsozHhyoM/edit?usp=sharing)]
+    * Voice augmentation tooling
+    * Cluster crashes
+
+  * **Reuben**
+    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK (TFlite experiments)
+    * Optimization of lm_weight and valid_word_count_weight
+    * Update lm_weight and valid_word_count_weight in repo
+
+  * **Kelly**
+    * Recruiting H2020 project + financial manager
+    * Editing H2020 grant to clarify Mozilla deliverables
+    * Creating QBR slides for STT, TTS, NMT, Summarization, Common Voice...
+    * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
+    * All-Hands mic, amp, mixer... setup
+    * Building many Probing and Trie language models for v0.3.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.3.0 with
+      * LibriSpeech Other
+      * LibriSpeech Clean
+      * Common Voice
+    * Writing blog post for Common Voice landing in Amazon's Pubic Data sets
+    * Setting up AMI's on Amazon for blog post for Common Voice landing in Amazon's Pubic Data sets
+
 ## Agenda (01/10/2018)
 
 * **Announcements**
