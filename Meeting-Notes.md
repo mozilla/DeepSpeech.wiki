@@ -25,6 +25,7 @@
 
   * **Alex**
     * French STT starting with English model
+    * Trying to switch to gcc7.2 for armv7/aarch64
     * Investigating TF profiler
 
   * **Tilman**
