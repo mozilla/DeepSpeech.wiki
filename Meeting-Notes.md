@@ -33,7 +33,7 @@
     * Voice augmentation tooling
       * Put in relative path handling
       * Added pre-computed duration tag to CSV
-      * Fixing thread pool bug in python (Subprocess od thread in pool hangs)
+      * Fixing thread pool bug in python (Subprocess of thread in pool hangs)
 
   * **Reuben**
     * Snapdragon 835 port of Deep Speech
