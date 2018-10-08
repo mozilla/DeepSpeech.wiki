@@ -3,7 +3,6 @@
 ## Agenda (08/10/2018)
 
 * **Announcements**
-  * Server update?
   * v0.3.0 Release
     - [ ] Create release notes
     - [ ] Updating README.md's
@@ -11,6 +10,7 @@
     - [ ] Update lm_weight and valid_word_count_weight in repo
     - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Testing stuff by hand (Checkpoint, model....)
+  * Server update?
 
 * **Review of on-going work**
 
