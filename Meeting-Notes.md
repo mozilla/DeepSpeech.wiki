@@ -24,7 +24,7 @@
       * Got a license for Nancy TTS corpus (High quality recording with little echo and background noise)
 
   * **Alex**
-    * French STT starting with English model
+    * French STT starting with English model (Transfer learning)
     * Trying to switch to gcc7.2 for armv7/aarch64
     * Investigating TF profiler
 
