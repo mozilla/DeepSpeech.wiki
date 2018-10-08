@@ -33,6 +33,7 @@
     * Voice augmentation tooling
       * Put in relative path handling
       * Added pre-computed duration tag to CSV
+      * Added artifact creation from down/up sampling, formats...
       * Fixing thread pool bug in python (Subprocess of thread in pool hangs)
 
   * **Reuben**
