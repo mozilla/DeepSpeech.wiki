@@ -3,6 +3,7 @@
 ## Agenda (08/10/2018)
 
 * **Announcements**
+  * Server update?
   * v0.3.0 Release
     - [ ] Create release notes
     - [ ] Updating README.md's
