@@ -23,20 +23,15 @@
       * Got a license for Nancy TTS corpus (High quality recording with little echo and background noise)
 
   * **Alex**
-    * Moving to Tensorflow 1.11
-    * Fixed non-deterministic output with the streaming model
-    * Fixed intermittent test failure on prod models for NodeJS and Python
-    * Enforced same sox options as libsox for C++ client
-    * Optimizing trie loading
+    * French STT starting with English model
+    * Investigating TF profiler
 
   * **Tilman**
     * httpfs + snakepit integration
-    * snakepit changes[[1](https://docs.google.com/presentation/d/1BFJAt8ZBtlHpC5sI-RPtveLuwLWsit0U9jcsozHhyoM/edit?usp=sharing)]
     * Voice augmentation tooling
-    * Cluster crashes
 
   * **Reuben**
-    * Snapdragon 835 port of Deep Speech using Qualcomm's SDK (TFlite experiments)
+    * Snapdragon 835 port of Deep Speech
     * Optimization of lm_weight and valid_word_count_weight
     * Update lm_weight and valid_word_count_weight in repo
 
