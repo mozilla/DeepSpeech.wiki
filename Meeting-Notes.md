@@ -40,6 +40,9 @@
 
   * **Reuben**
     * Snapdragon 835 port of Deep Speech
+      * Running in to man Op bugs
+      * Starting simple CNN STT runs to test RNN alternatives
+      * Starting exploring alternatives for broken Ops
     * Optimization of lm_weight and valid_word_count_weight
     * Update lm_weight and valid_word_count_weight in repo
 
