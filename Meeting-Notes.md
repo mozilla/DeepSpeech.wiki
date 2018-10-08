@@ -14,12 +14,13 @@
 * **Review of on-going work**
 
   * **Eren**
-    * WaveRNN vocoder
-    * Joined positive result tech together
-    * Trained model
-    * Released model
-    * In the background FFTNet
-    * Attention scaling experiments 5!
+    * Long training run of WaveRNN (Training to convergence)
+    * Training NVIDIA WaveNet
+      * Fast at inference slow training
+      * Can benefit from the cluster
+      * Training beyond stop token overfitting as this happens early
+      * Found trick, place space before punctuation to improve pronunciation
+      * Got a license for Nancy TTS corpus (High quality recording with little echo and background noise)
 
   * **Alex**
     * Moving to Tensorflow 1.11
