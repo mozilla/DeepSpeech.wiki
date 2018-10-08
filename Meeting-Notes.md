@@ -35,6 +35,8 @@
     * Optimization of lm_weight and valid_word_count_weight
     * Update lm_weight and valid_word_count_weight in repo
 
+![](https://irccloud.mozilla.com/file/xOWWPkwR/Screen%20Shot%202018-10-03%20at%2011.15.37.png)
+
   * **Kelly**
     * Recruiting H2020 project + financial manager
     * Editing H2020 grant to clarify Mozilla deliverables
