@@ -109,8 +109,8 @@
     * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
     * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
     * All-Hands mic, amp, mixer... setup
-    * Building many Probing and Trie language models for v0.3.0 to benchmark
-    * Benchmarking Probing and Trie language models for v0.3.0 with
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0 with
       * LibriSpeech Other
       * LibriSpeech Clean
       * Common Voice
