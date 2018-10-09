@@ -4,7 +4,7 @@
 
 * **Announcements**
   * v0.3.0 Release
-    - [ ] Create release notes
+    - [x] Create release notes
     - [ ] Updating README.md's
     - [x] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo
