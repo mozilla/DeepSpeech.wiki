@@ -8,7 +8,7 @@
     - [ ] Updating README.md's
     - [x] Optimization of lm_weight and valid_word_count_weight
     - [ ] Update lm_weight and valid_word_count_weight in repo
-    - [ ] Find performance for separate LS clean, LS other, and CV (Nice to Have)
+    - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
     - [ ] Testing stuff by hand (Checkpoint, model....)
   * Server update, wait on test of LS clean + LS other
 
