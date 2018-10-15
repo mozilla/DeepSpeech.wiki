@@ -29,6 +29,7 @@
     * Starting training off augmented data sets HDF5 files
 
   * **Reuben**
+    * Setting up TCN runs
     * Snapdragon 835 port of Deep Speech
       * Running in to man Op bugs
       * Starting simple CNN STT runs to test RNN alternatives
