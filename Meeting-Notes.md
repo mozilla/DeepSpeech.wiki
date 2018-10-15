@@ -33,7 +33,7 @@
       * Running in to man Op bugs
       * Starting simple CNN STT runs to test RNN alternatives
       * Starting exploring alternatives for broken Ops
-    * Optimization of lm_weight and valid_word_count_weight
+    * Optimized of lm_weight and valid_word_count_weight
 
   * **Kelly**
     * Recruiting H2020 project + financial manager
