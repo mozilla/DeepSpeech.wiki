@@ -9,7 +9,7 @@
     - [x] Optimization of lm_weight and valid_word_count_weight
     - [x] Update lm_weight and valid_word_count_weight in repo
     - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
-    - [ ] Testing stuff by hand (Checkpoint, model....)
+    - [ ] Testing stuff by hand (Checkpoint, model, Issue 1645 [0.1.X, w/o LM...]....)
 
 * **Review of on-going work**
 
