@@ -17,6 +17,7 @@
     * Wrote caching data loader
     * Wrote data loader compatible with common TTS data sets
     * Integrated generic data loader with branches
+    * Starting on Tacotron2 implementation as Tacotron seems the bottleneck
 
   * **Alex**
     * French STT starting with English model (Transfer learning)
