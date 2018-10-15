@@ -1,5 +1,53 @@
 # DeepSpeech Weekly
 
+## Agenda (15/10/2018)
+
+* **Announcements**
+  * v0.3.0 Release
+    - [x] Create release notes
+    - [ ] Updating README.md's
+    - [x] Optimization of lm_weight and valid_word_count_weight
+    - [x] Update lm_weight and valid_word_count_weight in repo
+    - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
+    - [ ] Testing stuff by hand (Checkpoint, model....)
+
+* **Review of on-going work**
+
+  * **Eren**
+    * Wrote caching data loader
+    * Wrote data loader compatible with common TTS data sets
+    * Integrated generic data loader with branches
+
+  * **Alex**
+    * French STT starting with English model (Transfer learning)
+    * Investigating TF profiler
+    * Preparing to simplify build steps on OS X
+
+  * **Tilman**
+    * Generating augmented data sets HDF5 files
+    * Starting training off augmented data sets HDF5 files
+
+  * **Reuben**
+    * Snapdragon 835 port of Deep Speech
+      * Running in to man Op bugs
+      * Starting simple CNN STT runs to test RNN alternatives
+      * Starting exploring alternatives for broken Ops
+    * Optimization of lm_weight and valid_word_count_weight
+
+  * **Kelly**
+    * Recruiting H2020 project + financial manager
+    * Editing H2020 grant to clarify Mozilla deliverables
+    * Creating Common Voice slides for "Jugend hackt" on Wednesday
+    * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0 with
+      * LibriSpeech Other
+      * LibriSpeech Clean
+      * Common Voice
+    * Update lm_weight and valid_word_count_weight in repo
+
+
 ## Agenda (08/10/2018)
 
 * **Announcements**
