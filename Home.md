@@ -8,6 +8,7 @@
     - [How can I train using my own data?](#how-can-i-train-using-my-own-data)
     - [How can I import trained weights to do inference?](#how-can-i-import-trained-weights-to-do-inference)
     - [How can I train on Amazon AWS/Google CloudML/my favorite platform?](#how-can-i-train-on-amazon-awsgoogle-cloudmlmy-favorite-platform)
+    - [I get an error about `native_client/libctc_decoder_with_kenlm.so: undefined symbol` during training](#i-get-an-error-about-native_clientlibctc_decoder_with_kenlmso-undefined-symbol-during-training)
     - [I get an error about `lm::FormatLoadException` during training](#i-get-an-error-about-lmformatloadexception-during-training)
     - [I get an error about `Create kernel failed: Invalid argument: NodeDef mentions attr ‘identical_element_shapes’` when running inference](#i-get-an-error-about-e-tensorflowcoreframeworkop_segmentcc53-create-kernel-failed-invalid-argument-nodedef-mentions-attr-identical_element_shapes-when-running-inference)
     - [I get an error about `Error: Alphabet size does not match loaded model: alphabet has size ...`  when running inference](#i-get-an-error-about-error-alphabet-size-does-not-match-loaded-model-alphabet-has-size-)
