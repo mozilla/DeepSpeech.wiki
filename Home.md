@@ -47,6 +47,10 @@ We save checkpoints ([documentation](https://www.tensorflow.org/programmers_guid
 
 Currently we train on our own hardware with NVIDIA Titan X's, so we don't have answers for those questions. Contributions are welcome!
 
+### I get an error about `native_client/libctc_decoder_with_kenlm.so: undefined symbol` during training
+
+You are using a `libctc_decoder_with_kenlm.so` that is not compatible with your installed version of TensorFlow. Please check that you are downloaded using `util/taskcluster.py` from the same branch as the tensorflow version documented in `requirements.txt`
+
 ### I get an error about lm::FormatLoadException during training
 
 If you get an error that looks like this:
