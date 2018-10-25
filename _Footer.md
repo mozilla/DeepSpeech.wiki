@@ -5,6 +5,6 @@ My organization is trying to explore on premises speech recognition on existing 
 
 Question is, Will it be feasible to customize Deepspeech-
 * To get voice transcript in format of  " Appointment was scheduled at 12:00 pm"?
-* Train or Add domain specific words? i.e. caseload worker. DO (District office) etc.
+* Train or Add domain specific words? i.e. caseload worker. DO etc.
 
 Thank you in advance for your help.
