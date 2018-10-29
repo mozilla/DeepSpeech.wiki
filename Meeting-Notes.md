@@ -8,6 +8,10 @@
 
 * **Review of on-going work**
 
+  * **Josh**
+    * Orientation
+    * Journal Club Presentation
+
   * **Eren**
     * Starting on Tacotron2 implementation as Tacotron seems the bottleneck
 
