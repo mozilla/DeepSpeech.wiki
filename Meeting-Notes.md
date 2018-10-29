@@ -36,15 +36,10 @@
 
   * **Kelly**
     * Recruiting H2020 project + financial manager
-    * Editing H2020 grant to clarify Mozilla deliverables
-    * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
+    * Reviewing H2020 Grant Agreement for Mozilla specific issues
     * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
     * Building many Probing and Trie language models for v0.4.0 to benchmark
-    * Benchmarking Probing and Trie language models for v0.4.0 with
-      * LibriSpeech Other
-      * LibriSpeech Clean
-      * Common Voice
-    * Update lm_weight and valid_word_count_weight in repo
+    * Benchmarking Probing and Trie language models for v0.4.0
 
 * **Announcements**
   * v0.3.0 Release
