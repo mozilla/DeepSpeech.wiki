@@ -3,13 +3,53 @@
 ## Agenda (15/10/2018)
 
 * **Announcements**
+  * v0.3.0 Release!
+  * Josh Meyer joins us today as an intern!
+
+* **Review of on-going work**
+
+  * **Eren**
+    * Starting on Tacotron2 implementation as Tacotron seems the bottleneck
+
+  * **Alex**
+    * French STT starting with English model (Transfer learning)
+    * Investigating TF profiler
+    * Preparing to simplify build steps on OS X
+
+  * **Tilman**
+    * Generating augmented data sets HDF5 files
+    * Starting training off augmented data sets HDF5 files
+    * Backing out file system
+
+  * **Reuben**
+    * New CTC algorithm implementation
+    * Setting up TCN runs
+    * Snapdragon 835 port of Deep Speech
+      * Running in to man Op bugs
+      * Starting simple CNN STT runs to test RNN alternatives
+      * Starting exploring alternatives for broken Ops
+    * Optimized of lm_weight and valid_word_count_weight
+
+  * **Kelly**
+    * Recruiting H2020 project + financial manager
+    * Editing H2020 grant to clarify Mozilla deliverables
+    * Reviewing H2020 Annotated Model Grant Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0 with
+      * LibriSpeech Other
+      * LibriSpeech Clean
+      * Common Voice
+    * Update lm_weight and valid_word_count_weight in repo
+
+* **Announcements**
   * v0.3.0 Release
     - [x] Create release notes
     - [x] Updating README.md's
     - [x] Optimization of lm_weight and valid_word_count_weight
     - [x] Update lm_weight and valid_word_count_weight in repo
     - [x] Find performance for separate LS clean, LS other, and CV (Nice to Have)
-    - [ ] Testing stuff by hand (Checkpoint, model, Issue 1645 [0.1.X, w/o LM...]....)
+    - [x] Testing stuff by hand (Checkpoint, model, Issue 1645 [0.1.X, w/o LM...]....)
 
 * **Review of on-going work**
 
