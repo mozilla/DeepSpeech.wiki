@@ -4,6 +4,7 @@
 
 * **Announcements**
   * v0.3.0 Release!
+  * MLPerf wants to use Deep Speech (Wants quantized weights)
   * Josh Meyer joins us today as an intern!
 
 * **Review of on-going work**
@@ -13,26 +14,29 @@
     * Journal Club Presentation
 
   * **Eren**
-    * Starting on Tacotron2 implementation as Tacotron seems the bottleneck
+    * Tacotron + WaveRNN
+    * Starting on Tacotron2 implementation (Alignment seems to fail)
+    * Switching parts of Tacotron to Tacotron2 to find problems
 
   * **Alex**
-    * French STT starting with English model (Transfer learning)
-    * Investigating TF profiler
-    * Preparing to simplify build steps on OS X
+    * Investigating TFLite
+    * Upgrade of OSX Build Infra
+    * Updated TF to newest version
+    * Investigating TFLite benchmarking (Pixel2 right now at half-realtime)
+    * Investigating TFLite on Android using NNAPI (Some ops not supported)
 
   * **Tilman**
-    * Generating augmented data sets HDF5 files
     * Starting training off augmented data sets HDF5 files
     * Backing out file system
+    * Exploring LXD
 
   * **Reuben**
-    * New CTC algorithm implementation
-    * Setting up TCN runs
+    * New CTC algorithm implementation in native client
+    * Python binding of CTC algorithm
     * Snapdragon 835 port of Deep Speech
       * Running in to man Op bugs
       * Starting simple CNN STT runs to test RNN alternatives
       * Starting exploring alternatives for broken Ops
-    * Optimized of lm_weight and valid_word_count_weight
 
   * **Kelly**
     * Recruiting H2020 project + financial manager
