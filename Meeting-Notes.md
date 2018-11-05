@@ -2,9 +2,6 @@
 
 ## Agenda (5/11/2018)
 
-* **Announcements**
-  * ?
-
 * **Review of on-going work**
 
   * **Josh**
