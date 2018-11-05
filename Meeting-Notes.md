@@ -31,16 +31,16 @@
 
   * **Tilman**
     * Starting training off augmented data sets HDF5 files
-    * Exploring LXD
+    * Exploring LXD integration
 
   * **Kelly**
     * Creating/Reviewing 3 year/2019 Language Based Assistants Plan
+    * Reviewing "Expose ctcdecode to Python and use it in evaluate.py" PR
     * Recruiting H2020 project + financial manager
     * Reviewing H2020 Grant Agreement for Mozilla specific issues
     * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
     * Building many Probing and Trie language models for v0.4.0 to benchmark
     * Benchmarking Probing and Trie language models for v0.4.0
-    * Reviewing "Expose ctcdecode to Python and use it in evaluate.py" PR
 
 
 ## Agenda (15/10/2018)
