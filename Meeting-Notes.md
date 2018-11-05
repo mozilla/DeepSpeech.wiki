@@ -4,13 +4,15 @@
 
 * **Review of on-going work**
 
-  * **Josh**
-    * DS Training on Kyrgyz
-    * Data massaging for Kyrgyz + other languages
-
   * **Eren**
     * End-to-end Tacotron + WaveRNN training
+    * Exploring info bottleneck of Tacotron
     * Switching parts of Tacotron to Tacotron2 to find problems
+
+  * **Josh**
+    * Learning pit
+    * DS Training on Kyrgyz
+    * Data massaging for Kyrgyz + other languages
 
   * **Alex**
     * Investigating TFLite
