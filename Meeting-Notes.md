@@ -14,6 +14,13 @@
     * DS Training on Kyrgyz
     * Data massaging for Kyrgyz + other languages
 
+  * **Reuben**
+    * Expose ctcdecode to Python and use it in evaluate.py
+    * Snapdragon 835 port of Deep Speech
+      * Running in to many Op bugs
+      * Starting simple CNN STT runs to test RNN alternatives
+      * Starting exploring alternatives for broken Ops
+
   * **Alex**
     * Investigating TFLite
     * Upgrade of OSX Build Infra
@@ -25,13 +32,6 @@
   * **Tilman**
     * Starting training off augmented data sets HDF5 files
     * Exploring LXD
-
-  * **Reuben**
-    * Expose ctcdecode to Python and use it in evaluate.py
-    * Snapdragon 835 port of Deep Speech
-      * Running in to many Op bugs
-      * Starting simple CNN STT runs to test RNN alternatives
-      * Starting exploring alternatives for broken Ops
 
   * **Kelly**
     * Creating/Reviewing 3 year/2019 Language Based Assistants Plan
