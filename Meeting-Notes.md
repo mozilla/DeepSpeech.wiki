@@ -1,5 +1,49 @@
 # DeepSpeech Weekly
 
+## Agenda (5/11/2018)
+
+* **Announcements**
+  * ?
+
+* **Review of on-going work**
+
+  * **Josh**
+    * DS Training on Kyrgyz
+    * Data massaging for Kyrgyz + other languages
+
+  * **Eren**
+    * End-to-end Tacotron + WaveRNN training
+    * Switching parts of Tacotron to Tacotron2 to find problems
+
+  * **Alex**
+    * Investigating TFLite
+    * Upgrade of OSX Build Infra
+    * Updated TF to newest version
+    * Investigating TFLite benchmarking (Pixel2 right now at half-realtime)
+    * Investigating TFLite on Android using NNAPI (Some ops not supported)
+    * Reviewing "Expose ctcdecode to Python and use it in evaluate.py" PR
+
+  * **Tilman**
+    * Starting training off augmented data sets HDF5 files
+    * Exploring LXD
+
+  * **Reuben**
+    * Expose ctcdecode to Python and use it in evaluate.py
+    * Snapdragon 835 port of Deep Speech
+      * Running in to many Op bugs
+      * Starting simple CNN STT runs to test RNN alternatives
+      * Starting exploring alternatives for broken Ops
+
+  * **Kelly**
+    * Creating/Reviewing 3 year/2019 Language Based Assistants Plan
+    * Recruiting H2020 project + financial manager
+    * Reviewing H2020 Grant Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0
+    * Reviewing "Expose ctcdecode to Python and use it in evaluate.py" PR
+
+
 ## Agenda (15/10/2018)
 
 * **Announcements**
