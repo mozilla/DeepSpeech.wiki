@@ -15,8 +15,8 @@
 
   * **Josh**
     * Learning pit
-    * DS Training on Kyrgyz
-    * Data massaging for Kyrgyz + other languages
+    * DS Training on Chuvash
+    * Data massaging for Chuvash + other languages
 
   * **Reuben**
     * Expose ctcdecode to Python
