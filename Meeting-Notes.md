@@ -4,6 +4,7 @@
 
 * **Announcements**
   * Pipsqueak's home?
+  *  Josh heading to Indiana University working on NAACL-HLT Paper
 
 * **Review of on-going work**
 
