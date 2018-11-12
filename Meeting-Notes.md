@@ -25,6 +25,7 @@
     * Investigating TFLite
     * Snapdragon 835 port of Deep Speech
     * Investigating TFLite on Android using NNAPI
+    * Integrating Deep Speech in to Firefox Reality
     * Investigating TFLite benchmarking (Pixel2 right now at half-realtime)
 
   * **Tilman**
