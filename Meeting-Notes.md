@@ -4,6 +4,7 @@
 
 * **Announcements**
   * Demos
+  * Fisher re-export
   * Pipsqueak's home?
 
 * **Review of on-going work**
