@@ -4,6 +4,12 @@
 
 * **Announcements**
   * Demos
+    * TTS [Eren]
+    * Esper? [Reuben]
+    * Snakepit [Tilman]
+    * STT Streaming [Reuben]
+    * STT Tatar, Kyrgyz...? [Josh]
+    * STT in Firefox Reality [Alex]
   * Fisher re-export
   * Pipsqueak's home?
 
