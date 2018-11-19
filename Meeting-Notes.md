@@ -10,6 +10,7 @@
     * STT Streaming [Reuben]
     * STT Tatar, Kyrgyz...? [Josh]
     * STT in Firefox Reality [Alex]
+  * Failures of TTS cluster based training
   * Fisher re-export
   * Pipsqueak's home?
 
