@@ -12,7 +12,7 @@
   * Demo Hardware
     * Bluetooth Speaker for Tilman? [Kelly]
     * Bluetooth Headphones for Eren [Kelly]
-    * Bluetooth Headphones for Reuben [Kelly]
+    * Bluetooth Headphones + Microphone for Reuben [Kelly]
     * USB-C Headset with Mic for Alex [Kelly]
   * Presentations 
     * TTS [Eren]
