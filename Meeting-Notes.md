@@ -5,6 +5,64 @@
 * **Announcements**
   * Demos
     * TTS [Eren]
+    * Snakepit [Tilman]
+    * STT Streaming [Reuben]
+    * AutomaticSummarization [Kelly]
+    * STT in Firefox Reality [Alex]
+  * Demo Hardware
+    * Bluetooth Speaker for Tilman? [Kelly]
+    * Bluetooth Headphones for Eren [Kelly]
+    * Bluetooth Headphones for Reuben [Kelly]
+    * USB-C Headset with Mic for Alex [Kelly]
+  * Presentations 
+    * TTS [Eren]
+    * STT [Reuben]
+    * Snakepit [Tilman]
+    * AutomaticSummarization [Kelly]
+    * STT in Firefox Reality? [Alex]
+  * Nancy Export [Done]
+  * Fisher Re-Export [Done]
+  * Switchboard Export [Doing]
+
+* **Review of on-going work**
+
+  * **Eren**
+    * End-to-end Tacotron + WaveRNN training
+    * Exploring info bottleneck of Tacotron
+    * Switching parts of Tacotron to Tacotron2 to find problems
+
+  * **Josh**
+    * Learning pit
+    * DS Training on Chuvash
+    * Data massaging for Chuvash + other languages
+
+  * **Reuben**
+    * Expose ctcdecode to Python
+    * Snapdragon 835 port of Deep Speech
+
+  * **Alex**
+    * Investigating TFLite
+    * Snapdragon 835 port of Deep Speech
+    * Investigating TFLite on Android using NNAPI
+    * Integrating Deep Speech in to Firefox Reality
+    * Investigating TFLite benchmarking (Pixel2 right now at half-realtime)
+
+  * **Tilman**
+    * Starting training off augmented data sets HDF5 files
+    * Exploring LXD integration
+
+  * **Kelly**
+    * Recruiting H2020 project + financial manager
+    * Reviewing H2020 Coalition Agreement for Mozilla specific issues
+    * De-Risking and risky H2020 tasks (Project Management, Financial Management....)
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0
+
+## Agenda (19/11/2018)
+
+* **Announcements**
+  * Demos
+    * TTS [Eren]
     * Esper? [Reuben]
     * Snakepit [Tilman]
     * STT Streaming [Reuben]
