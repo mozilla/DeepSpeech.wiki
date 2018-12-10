@@ -12,13 +12,17 @@
 * **Review of on-going work**
 
   * **Eren**
-    * Parallel training
+    * TTS distributed training
+    * Updating to Pytorch 1.0.0
 
   * **Josh**
     * NAACL paper
+    * Multi-Task learning
     * Common Voice data set release
 
   * **Reuben**
+    * Windows PR
+    * Embedding of meta-data
     * Training for next Deep Speech release
     * Issue 1744 (Increase mfcc step size)
 
@@ -27,7 +31,7 @@
     * Next Deep Speech release
 
   * **Tilman**
-    * LXD integration
+    * Snakepit LXD integration
     * Common Voice data set release
 
   * **Kelly**
