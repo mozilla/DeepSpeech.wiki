@@ -20,7 +20,7 @@
     * Training for next Deep Speech release
     * Issue 1744 (Increase mfcc step size)
 
-  * **Alex**
+  * **Alex (Sick)**
     * Integrating Deep Speech in to Firefox Reality
     * Next Deep Speech release
 
