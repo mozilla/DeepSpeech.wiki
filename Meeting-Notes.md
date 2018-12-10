@@ -6,6 +6,8 @@
   * Demos!
   * Presentations!
   * Next Deep Speech release
+    * Train new model
+    * Release notes
 
 * **Review of on-going work**
 
