@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (10/12/2018)
+
+* **Announcements**
+  * Demos!
+  * Presentations!
+  * Next Deep Speech release
+
+* **Review of on-going work**
+
+  * **Eren**
+    * Parallel training
+
+  * **Josh**
+    * NAACL paper
+    * Common Voice data set release
+
+  * **Reuben**
+    * Training for next Deep Speech release
+    * Issue 1744 (Increase mfcc step size)
+
+  * **Alex**
+    * Integrating Deep Speech in to Firefox Reality
+    * Next Deep Speech release
+
+  * **Tilman**
+    * LXD integration
+    * Common Voice data set release
+
+  * **Kelly**
+    * Common Voice data set release
+    * Recruiting H2020 project + financial manager
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0
+
+
 ## Agenda (19/11/2018)
 
 * **Announcements**
