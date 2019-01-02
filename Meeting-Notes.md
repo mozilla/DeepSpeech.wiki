@@ -1,5 +1,43 @@
 # DeepSpeech Weekly
 
+## Agenda (07/01/2019)
+
+* **Announcements**
+  * ICML papers
+  * Hindi Data Set
+  * Common Voice data set release
+  * Next Deep Speech release
+    * Trained the new model (Best model yet!)
+    * Release notes updates?
+
+* **Review of on-going work**
+
+  * **Eren**
+    * TTS distributed training
+
+  * **Josh**
+    * ICML papers
+    * Multi-Task learning
+    * Common Voice data set release
+
+  * **Reuben (PTO)**
+    * Next Deep Speech release
+
+  * **Alex **
+    * Next Deep Speech release
+
+  * **Tilman**
+    * Snakepit LXD integration
+    * Common Voice data set release
+
+  * **Kelly**
+    * ICML papers
+    * Common Voice data set release
+    * Recruiting H2020 project + financial manager
+    * Building many Probing and Trie language models for v0.4.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.4.0
+
+
 ## Agenda (10/12/2018)
 
 * **Announcements**
