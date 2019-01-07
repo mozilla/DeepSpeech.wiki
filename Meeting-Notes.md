@@ -29,7 +29,10 @@
     * "Bytes are all you need"
 
   * **Alex**
+    * Reading Email! :-)
     * Next Deep Speech release
+    * Maven integration for Android
+    * Testing for Android on Task Cluster
 
   * **Tilman**
     * Snakepit LXD integration
