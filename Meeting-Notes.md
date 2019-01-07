@@ -23,10 +23,10 @@
     * Multi-Task learning
     * Common Voice data set release
 
-  * **Reuben **
+  * **Reuben**
     * Next Deep Speech release
 
-  * **Alex **
+  * **Alex**
     * Next Deep Speech release
 
   * **Tilman**
