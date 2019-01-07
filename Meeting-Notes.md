@@ -23,7 +23,7 @@
     * Multi-Task learning
     * Common Voice data set release
 
-  * **Reuben (PTO)**
+  * **Reuben **
     * Next Deep Speech release
 
   * **Alex **
@@ -31,14 +31,15 @@
 
   * **Tilman**
     * Snakepit LXD integration
+    * Snakepit MySQL integration
     * Common Voice data set release
 
   * **Kelly**
     * ICML papers
     * Common Voice data set release
     * Recruiting H2020 project + financial manager
-    * Building many Probing and Trie language models for v0.4.0 to benchmark
-    * Benchmarking Probing and Trie language models for v0.4.0
+    * Building many Probing and Trie language models for v0.5.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.5.0
 
 
 ## Agenda (10/12/2018)
