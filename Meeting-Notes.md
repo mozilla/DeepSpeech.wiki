@@ -41,6 +41,7 @@
 
   * **Kelly**
     * ICML papers
+    * Next Deep Speech release
     * Common Voice data set release
     * Recruiting H2020 project + financial manager
     * Building many Probing and Trie language models for v0.5.0 to benchmark
