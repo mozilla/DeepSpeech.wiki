@@ -26,6 +26,7 @@
   * **Reuben**
     * Next Deep Speech release
     * TTS Pytorch JIT in C++
+    * "Bytes are all you need"
 
   * **Alex**
     * Next Deep Speech release
