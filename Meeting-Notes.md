@@ -25,6 +25,7 @@
 
   * **Reuben**
     * Next Deep Speech release
+    * TTS Pytorch JIT in C++
 
   * **Alex**
     * Next Deep Speech release
