@@ -41,6 +41,7 @@
 
   * **Kelly**
     * ICML papers
+    * H2020 Stuff
     * Next Deep Speech release
     * Common Voice data set release
     * Recruiting H2020 project + financial manager
