@@ -7,13 +7,16 @@
   * Hindi Data Set
   * Common Voice data set release
   * Next Deep Speech release
-    * Trained the new model (Best model yet!)
-    * Release notes updates?
+    * Trained the new model (Best model yet! 8.26% WER on Librispeech clean test)
+    * Release notes updated
 
 * **Review of on-going work**
 
   * **Eren**
-    * TTS distributed training
+    * Phoneme based training
+    * Wrote a Google Collab notebook for training TTS
+    * Replaced dropout with RReLU
+    * Trained another network with TWEB dataset
 
   * **Josh**
     * ICML papers
