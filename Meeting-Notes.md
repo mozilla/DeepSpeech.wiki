@@ -3,7 +3,7 @@
 ## Agenda (07/01/2019)
 
 * **Announcements**
-  * ICML papers
+  * ICML paper
   * Hindi Data Set
   * Common Voice alpha data set release
   * Deep Speech release 0.4.0 and 0.4.1!
@@ -35,7 +35,7 @@
     * Snakepit MySQL integration
 
   * **Kelly**
-    * ICML papers
+    * ICML paper
     * Common Voice alpha data set release
     * Next Deep Speech release 0.4.0 and 0.4.1
     * H2020 Stuff (Hiring Financial manager, 2 Headcounts, payroll service + getting EU funds + logo design)
