@@ -16,7 +16,7 @@
     * Trained another network with TWEB dataset
     * Created demo read article for Firefox Listen MOS study
 
-  * **Josh**
+  * **Josh (Traveling)**
     * ICML paper
     * Multi-Task learning
     * Common Voice data set release
@@ -25,7 +25,7 @@
     * TTS Pytorch JIT in C++
     * "Bytes are all you need"
 
-  * **Alex**
+  * **Alex (PTO)**
     * Maven integration for Android
     * Testing for Android on Task Cluster
     * Deep Speech release 0.4.0 and 0.4.1
