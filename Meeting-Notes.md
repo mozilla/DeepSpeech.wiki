@@ -39,7 +39,7 @@
     * ICML paper
     * Common Voice alpha data set release
     * Next Deep Speech release 0.4.0 and 0.4.1
-    * H2020 Stuff (Hiring Financial manager, 2 Headcounts, payroll service + getting EU funds + logo design)
+    * H2020 Stuff (Hiring Financial manager, 2 Headcounts, payroll service + getting EU funds + logo design + Domain Name + WebSite)
     * Building many Probing and Trie language models for v0.5.0 to benchmark
     * Benchmarking Probing and Trie language models for v0.5.0
 
