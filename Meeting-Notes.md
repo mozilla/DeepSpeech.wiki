@@ -5,6 +5,49 @@
 * **Announcements**
   * ICML papers
   * Hindi Data Set
+  * Common Voice alpha data set release
+  * Deep Speech release 0.4.0 and 0.4.1!
+
+* **Review of on-going work**
+
+  * **Eren**
+    * Phoneme based training
+    * Selected Voice123 voices to contract
+    * Trained another network with TWEB dataset
+    * Created demo read article for Firefox Listen MOS study
+
+  * **Josh**
+    * ICML paper
+    * Multi-Task learning
+    * Common Voice data set release
+
+  * **Reuben (PTO)**
+    * TTS Pytorch JIT in C++
+    * "Bytes are all you need"
+
+  * **Alex**
+    * Maven integration for Android
+    * Testing for Android on Task Cluster
+    * Deep Speech release 0.4.0 and 0.4.1
+
+  * **Tilman**
+    * Snakepit LXD integration
+    * Snakepit MySQL integration
+
+  * **Kelly**
+    * ICML papers
+    * Common Voice alpha data set release
+    * Next Deep Speech release 0.4.0 and 0.4.1
+    * H2020 Stuff (Hiring Financial manager, 2 Headcounts, payroll service + getting EU funds + logo design)
+    * Building many Probing and Trie language models for v0.5.0 to benchmark
+    * Benchmarking Probing and Trie language models for v0.5.0
+
+
+## Agenda (07/01/2019)
+
+* **Announcements**
+  * ICML papers
+  * Hindi Data Set
   * Common Voice data set release
   * Next Deep Speech release
     * Trained the new model (Best model yet! 8.26% WER on Librispeech clean test)
