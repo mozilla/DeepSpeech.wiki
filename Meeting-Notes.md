@@ -12,6 +12,7 @@
 
   * **Eren**
     * Phoneme based training
+    * Starting on AI Labs data set
     * Selected Voice123 voices to contract
     * Trained another network with TWEB dataset
     * Created demo read article for Firefox Listen MOS study
