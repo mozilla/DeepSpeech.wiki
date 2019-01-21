@@ -1,5 +1,55 @@
 # DeepSpeech Weekly
 
+## Agenda (21/01/2019)
+
+* **Announcements**
+  * Kelly at Browser Translation Kick-Off meeting
+
+* **Review of on-going work**
+  * **Eren**
+    * Started work on M-AI Labs dataset
+      * Getting en-UK working
+      * Audiobooks with different speakers, en-UK is single speaker
+      * Different voice style for different books, so not very good for TTS
+    * Training on German dataset
+      * Same problems as en-UK
+    * Preparing for a small general release of TTS
+      * Blog post about TTS changes
+
+  * **Josh**
+    * ICML paper
+      * German finished but performs very badly
+      * Maybe due to language model defficiencies
+      * Interpretability of different layers
+      * Ran alphabet shuffling experiments but can't yet make sense of it
+      * Finishing paper text today
+
+  * **Reuben**
+    * Transfer learning experiments on transfering DeepSpeech to speech/non-speech classification
+    * Journal club presentation on "Bytes are all you need"
+    * TTS Pytorch JIT in C++ (on hold)
+
+  * **Alex**
+    * Working on Java/Android support
+      * PR is ready for review
+      * Has Android 7.0 and 8.1 APKs
+      * Prepares things for publishing on Maven
+      * Getting help from Android Components team
+      * PR also adds Android tests (running in x86 emulator)
+      * Looking into making tests faster on AWS
+    * Postponed cleaning up SWIG generated types
+    * Built and ran mozillaspeech library with DeepSpeech in Firefox Reality
+
+  * **Tilman**
+    * Final stages of refactoring Snakepit
+      * Code is pretty much complete, now debugging
+      * Debugging sequelize queries
+    * Looking for material for Journal Club presentation
+
+  * **Kelly (Traveling - Browser Translation Kickoff Meeting)**
+    * Could not attend
+
+
 ## Agenda (07/01/2019)
 
 * **Announcements**
