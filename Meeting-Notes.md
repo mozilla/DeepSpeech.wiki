@@ -22,9 +22,7 @@
     * MAML + Bytes are all you need....
 
   * **Reuben**
-    * Transfer learning experiments on transfering DeepSpeech to speech/non-speech classification
-    * Journal club presentation on "Bytes are all you need"
-    * TTS Pytorch JIT in C++ (on hold)
+    * Bytes for Deep Speech
 
   * **Alex (PTO)**
     * Working on Java/Android support
