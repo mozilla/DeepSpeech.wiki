@@ -39,6 +39,10 @@
     * Final stages of refactoring Snakepit
       * Code is pretty much complete, now debugging
       * Debugging sequelize queries
+      * Added in queries to filter jobs
+      * Added ability to add job info to display
+      * Added continuation
+      * Importing old job data into DB
     * Looking for material for Journal Club presentation
 
   * **Kelly**
