@@ -5,6 +5,7 @@
 * **Announcements**
   * EU funds in the bank for NMT project
   * Welsh Language Technology Conference
+  * MAML + Bytes are All you Need Paper?
 
 * **Review of on-going work**
   * **Eren (PTO)**
