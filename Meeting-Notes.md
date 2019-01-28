@@ -5,7 +5,7 @@
 * **Announcements**
   * EU funds in the bank for NMT project
   * Welsh Language Technology Conference
-  * MAML + Bytes Paper at InterSpeech 2019 (Deadline: Mar 29)?
+  * MAML + Bytes Paper at InterSpeech (Deadline: Mar 29) or ACL (Deadline: Mar 4)?
 
 * **Review of on-going work**
   * **Eren (PTO)**
