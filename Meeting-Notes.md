@@ -1,5 +1,57 @@
 # DeepSpeech Weekly
 
+## Agenda (28/01/2019)
+
+* **Announcements**
+  * EU funds in the bank for NMT project
+  * Welsh Language Technology Conference
+
+* **Review of on-going work**
+  * **Eren (PTO)**
+    * Started work on M-AI Labs dataset
+      * Getting en-UK working
+      * Audiobooks with different speakers, en-UK is single speaker
+      * Different voice style for different books, so not very good for TTS
+    * Training on German dataset
+      * Same problems as en-UK
+    * Preparing for a small general release of TTS
+      * Blog post about TTS changes
+
+  * **Josh**
+    * MAML + Bytes are all you need....
+
+  * **Reuben**
+    * Transfer learning experiments on transfering DeepSpeech to speech/non-speech classification
+    * Journal club presentation on "Bytes are all you need"
+    * TTS Pytorch JIT in C++ (on hold)
+
+  * **Alex (PTO)**
+    * Working on Java/Android support
+      * PR is ready for review
+      * Has Android 7.0 and 8.1 APKs
+      * Prepares things for publishing on Maven
+      * Getting help from Android Components team
+      * PR also adds Android tests (running in x86 emulator)
+      * Looking into making tests faster on AWS
+    * Postponed cleaning up SWIG generated types
+    * Built and ran mozillaspeech library with DeepSpeech in Firefox Reality
+
+  * **Tilman**
+    * Final stages of refactoring Snakepit
+      * Code is pretty much complete, now debugging
+      * Debugging sequelize queries
+    * Looking for material for Journal Club presentation
+
+  * **Kelly**
+    * PR's for CorporaCreator
+      * Fixing de quotes
+      * langs flag
+      * isset correction
+      * Reviewing XOR user splitting method of train,dev,test
+    * Attended + Presented at Welsh Language Technology Conference
+    * Attended MoFo meeting on GIZ partnership
+    * Sync Meeting with Andreas Boven's team looking at new form factors for Firefox
+
 ## Agenda (21/01/2019)
 
 * **Announcements**
