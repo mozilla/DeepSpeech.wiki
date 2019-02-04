@@ -21,6 +21,7 @@
 
   * **Reuben**
     * Bytes for Deep Speech
+    * Pytorch deployment
 
   * **Alex (PTO)**
     * Working on Java/Android support
