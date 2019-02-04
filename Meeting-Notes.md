@@ -18,6 +18,7 @@
 
   * **Josh**
     * MAML + Bytes are all you need....
+    * Settling back in
 
   * **Reuben**
     * Bytes for Deep Speech
