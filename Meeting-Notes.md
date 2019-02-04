@@ -40,6 +40,7 @@
     * PR's for CorporaCreator
     * Preping for Common Voice + Deep Speech Hackathon in Kigali
     * Common Voice work week this week in Berlin
+    * TTS Voice talent starts this week
 
 
 ## Agenda (28/01/2019)
