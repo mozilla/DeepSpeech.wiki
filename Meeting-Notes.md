@@ -17,7 +17,7 @@
     * Preparing for a small general release of TTS
       * Blog post about TTS changes
     * Switching vocoder when cluster is updated
-    * Creating corpus for T voice talent
+    * Creating corpus for TTS voice talent
 
   * **Josh**
     * MAML + Bytes are all you need....
