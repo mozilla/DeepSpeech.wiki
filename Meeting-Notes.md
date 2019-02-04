@@ -4,6 +4,7 @@
 
 * **Announcements**
   * Common Voice + Deep Speech Hackathon in Kigali next week
+  * Common Voice Berlin next week
 
 * **Review of on-going work**
   * **Eren**
