@@ -9,13 +9,14 @@
 * **Review of on-going work**
   * **Eren**
     * Started work on M-AI Labs dataset
-      * Getting en-UK working
-      * Audiobooks with different speakers, en-UK is single speaker
+      * Getting en-UK working (Data set too noisy)
+      * Audiobooks with different speakers, en-UK is single speaker (Data set too noisy)
       * Different voice style for different books, so not very good for TTS
     * Training on German dataset
       * Same problems as en-UK
     * Preparing for a small general release of TTS
       * Blog post about TTS changes
+    * Switching vocoder when cluster is updated
 
   * **Josh**
     * MAML + Bytes are all you need....
