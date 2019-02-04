@@ -1,5 +1,47 @@
 # DeepSpeech Weekly
 
+## Agenda (04/02/2019)
+
+* **Announcements**
+  * Common Voice + Deep Speech Hackathon in Kigali next week
+
+* **Review of on-going work**
+  * **Eren**
+    * Started work on M-AI Labs dataset
+      * Getting en-UK working
+      * Audiobooks with different speakers, en-UK is single speaker
+      * Different voice style for different books, so not very good for TTS
+    * Training on German dataset
+      * Same problems as en-UK
+    * Preparing for a small general release of TTS
+      * Blog post about TTS changes
+
+  * **Josh**
+    * MAML + Bytes are all you need....
+
+  * **Reuben**
+    * Bytes for Deep Speech
+
+  * **Alex (PTO)**
+    * Working on Java/Android support
+      * PR is ready for review
+      * Has Android 7.0 and 8.1 APKs
+      * Prepares things for publishing on Maven
+      * Getting help from Android Components team
+      * PR also adds Android tests (running in x86 emulator)
+      * Looking into making tests faster on AWS
+    * Postponed cleaning up SWIG generated types
+    * Built and ran mozillaspeech library with DeepSpeech in Firefox Reality
+
+  * **Tilman**
+    * Updating server to newest snakepit
+
+  * **Kelly**
+    * PR's for CorporaCreator
+    * Preping for Common Voice + Deep Speech Hackathon in Kigali
+    * Common Voice work week this week in Berlin
+
+
 ## Agenda (28/01/2019)
 
 * **Announcements**
