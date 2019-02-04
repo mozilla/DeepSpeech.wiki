@@ -25,7 +25,9 @@
 
   * **Reuben**
     * Bytes for Deep Speech
-    * Pytorch deployment
+    * Pytorch deployment (Looking at jit and the like)
+    * Automation of Windows builds
+    * Arch exploration (Bottle neck at 3rd layer)
 
   * **Alex (PTO)**
     * Working on Java/Android support
