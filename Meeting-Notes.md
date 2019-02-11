@@ -15,7 +15,7 @@
       * Trying phonemes instead of graphemes
       * It lead to overfitting
     * Started writing a wiki page for TTS repo with information on training/dataset quality
-    * Second meeting with voice talent on thursday
+    * Second meeting with voice talent on thursday, to try out a new batch with less weird words
 
   * **Josh**
     * Background reading on Chinese ASR
@@ -23,8 +23,8 @@
 
   * **Reuben**
     * Getting CuDNN RNN working on DeepSpeech + TF 1.13 (2x faster training)
-    * Benchmark clients with changes to model
-    * Need to verify speedup on cluster machines
+      * Benchmarking clients with changes to model
+      * Need to verify speedup on cluster machines
 
   * **Alex** (Did not attend)
 
