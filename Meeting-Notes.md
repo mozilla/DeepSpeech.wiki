@@ -10,36 +10,26 @@
 * **Review of on-going work**
   * **Eren**
     * Creating corpus for TTS voice talent
-      * Different corpora from open TTS datasets + Common Voice
-      * Trying to find optimal set of sentences to give to talent
-    * Trained TTS on LJSpeech
-      * Trying phonemes instead of graphemes
-      * It lead to overfitting
-    * Started writing a wiki page for TTS repo with information on training/dataset quality
-    * Second meeting with voice talent on thursday, to try out a new batch with less weird words
+    * Released TTS on LJSpeech!
+      * Smart init for RNN
+      * Queing of frame length
 
-  * **Josh**
+  * **Josh (PTO) **
     * Background reading on Chinese ASR
     * Waiting for cluster for UTF8 runs
 
   * **Reuben**
-    * Getting CuDNN RNN working on DeepSpeech + TF 1.13 (2x faster training)
-      * Benchmarking clients with changes to model
-      * Need to verify speedup on cluster machines
+    * Getting streaming decoder re-based + working
+      * Implies API changes
+      * Implies beam issues of intermediate vs final decode
+    * Starting DS tests on the cluster
 
   * **Alex** (Did not attend)
 
   * **Tilman**
     * Updated server to newest snakepit
-    * Pretty much done, now figuring out networking capabilities for multi-node jobs
-      * When running multi-worker jobs, when jobs are stopped the whole head node can crash, taking down all jobs
-      * LXD API does not help with preventing it
-      * Trying to find a working alternative for creating virtual networks between the nodes
-      * Other alternative is to drop network isolation between jobs for now
-      * Will try some experiments with Josh and Eren's jobs
-    * Beeping sound in server room, one of the hard drive bays was showing a failure
-      * Took out failing drive and ordered a replacement
-      * Replacement comes in on Wednesday
+    * Need to figure out CUDA TF version questions on cluster
+    * Fixed HD!
 
   * **Kelly**
     * EU Grant Finance + Management signed 3 year contract
