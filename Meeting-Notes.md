@@ -5,7 +5,7 @@
 * **Announcements**
   * Kigali Hackathon
   * HD failure on cluster (Fixed. Thanks to Tilman!)
-  * Cluster status
+  * Update on Cluster status
 
 * **Review of on-going work**
   * **Eren**
