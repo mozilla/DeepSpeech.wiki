@@ -14,7 +14,7 @@
       * Smart init for RNN
       * Queing of frame length
 
-  * **Josh (PTO) **
+  * **Josh** (US Holiday)
     * Background reading on Chinese ASR
     * Waiting for cluster for UTF8 runs
 
