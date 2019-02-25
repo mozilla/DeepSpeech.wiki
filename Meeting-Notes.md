@@ -25,7 +25,7 @@
     * Immigration bureaucracy!
 
   * **Alex**
-    * Experimenting some model download logic in mozillaspeechlibrary/MR browser
+    * Experimenting with some model download logic in mozillaspeechlibrary/MR browser
     * Identifying broken sentences on Common Voice
     * Validated 3600+ french sentences on Sentence Collector tool
 
