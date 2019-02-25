@@ -1,5 +1,52 @@
 # DeepSpeech Weekly
 
+## Agenda (25/02/2019)
+
+* **Announcements**
+  * Kigali Hackathon [Blog Post](https://medium.com/mozilla-open-innovation/sustainable-tech-development-needs-local-solutions-voice-tech-ideation-in-kigali-ec8dd33e0823)
+  * Update on Cluster status
+  * VW Progress
+  * New Nodes (Model size question)
+
+* **Review of on-going work**
+  * **Eren**
+    * Train new master with Nancy
+    * Transfer learning for Mozilla voice
+    * Check batch 6-8 recordings
+    * Organize new batches from voice talent
+    * Enable process based multi-GPU training for TTS on cluster
+    * Train Tacotron2 on LJSpeech
+
+  * **Josh**
+    * Got UTF-8 working on cluster for Slovenian
+    * Working out alphabet.txt and LM issues for zh
+
+  * **Reuben**
+    * Immigration bureaucracy!
+
+  * **Alex**
+    * Experimenting some model download logic in mozillaspeechlibrary/MR browser
+    * Identifying broken sentences on Common Voice
+    * Validated 3600+ french sentences on Sentence Collector tool
+
+  * **Tilman**
+    * Some fixes on the cluster (proxy, apt settings)
+    * Working on job-individual pairing of workers with their daemon
+
+  * **Kelly**
+    * Wrote CorporaCreator PR to remove all sentences with digits
+    * Wrote CorporaCreator PR to sync documentation with removal of all sentences with digits
+    * Wrote letter of support for National Library of Wales project to use DS + CV for transcribing their Welsh holdings
+    * Re-negotiated completion date of Voice Talent's constract 
+    * Supplied re-formatted sentences to  Voice Talent w/out phonetic spelling to speed their workflow
+    * Sent DS TFLite demo to VW 
+    * Wrote up instructions for VW on using the DS TFLite demo
+    * Walked VW through installation of the demo
+    * Agreed to joint Mozilla + GIZ presentation at re:publica
+    * Talked to OI on details of the simplified Chinese Mandarin text corpus
+    * Reading BERT for Journal club
+    * Interviewing payroll providers + obtaining quotes
+
 ## Agenda (11/02/2019)
 
 * **Announcements**
