@@ -4,9 +4,9 @@
 
 * **Announcements**
   * Kigali Hackathon [Blog Post](https://medium.com/mozilla-open-innovation/sustainable-tech-development-needs-local-solutions-voice-tech-ideation-in-kigali-ec8dd33e0823)
-  * Update on Cluster status
   * VW Progress
   * New Nodes (Model size question)
+  * Update on Cluster status
 
 * **Review of on-going work**
   * **Eren**
