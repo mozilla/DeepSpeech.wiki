@@ -1,5 +1,53 @@
 # DeepSpeech Weekly
 
+## Agenda (11/03/2019)
+
+* **Announcements**
+  * [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
+
+* **Review of on-going work**
+  * **Eren**
+    * Replace prenet dropout with bn for test time consistency
+    * BN Leading to much improved [models](https://irccloud.mozilla.com/file/zaDm3RTr/It_took_me_quite_a_long_time_to_develop_a_voice%2C_and_now_that_I_have_it_I'm_not_going_to_be_silent.wav) (Notice the breathing!)
+    * Check next batch of recordings
+    * Organize new batches from voice talent
+    * Trained WaveRNN on Tacotron2 specs
+    * Created pocket article with WaveRNN
+    * Implementing Mu-Law for WaveRNN
+
+  * **Josh**
+    * [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
+
+  * **Reuben**
+    * Immigration bureaucracy!
+    * TF 1.13
+    * Updating Deep Speech to newer TF API's
+
+  * **Alex**
+    * Experimenting with some model download logic in mozillaspeechlibrary/MR browser
+    * WebSpeech API in Firefox
+    * Deep Speech windows taskcluster support
+    * [Integrating Deep Speech](https://github.com/mozilla/androidspeech/pull/9) in to Firefox Reality browser
+
+  * **Tilman**
+    * Fixed and restarted augmentation script
+    * Fixed and deployed fix for apt-daily service problem on workers
+    * Started reading GPT-1 and GPT-2 papers
+    * Coding on pit exec
+
+  * **Kelly**
+    * Met with Goethe & Aaaron.ai (DS + CV partner?)
+    * Met with Mycroft
+    * Writing Hindi importer (Handed off to absin1)
+    * Administrative tasks for EU grant for NMT
+        * Unsticking payment to finance management firm
+        * CASA ticket for new auditor + payroll provider
+        * Obtained new auditor + payroll provider contract
+     * Starting the process of obtaining new worker servers
+        * Two quotes from Server Bau, 8xTitan RTX and 8xRTX 2080TI
+        * Two quotes from BOXX, 8xTitan RTX and 8xRTX 2080TI 
+
+
 ## Agenda (25/02/2019)
 
 * **Announcements**
