@@ -13,7 +13,10 @@
     * Organize new batches from voice talent
     * Trained WaveRNN on Tacotron2 specs
     * Created pocket article with WaveRNN
-    * Implementing Mu-Law for WaveRNN
+    * Extract 10bit audio for WaveRNN training
+    * Train WaveRNN 10bit
+    * Implement state transfer for multiple sentence synthesis
+    * Try Tacotron1 with BN prenet
 
   * **Josh**
     * [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
