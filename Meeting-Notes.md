@@ -7,7 +7,7 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Replace prenet dropout with bn for test time consistency
+    * Replace prenet dropout with BN for test time consistency
     * BN Leading to much improved [models](https://irccloud.mozilla.com/file/zaDm3RTr/It_took_me_quite_a_long_time_to_develop_a_voice%2C_and_now_that_I_have_it_I'm_not_going_to_be_silent.wav) (Notice the breathing!)
     * Check next batch of recordings
     * Organize new batches from voice talent
