@@ -18,8 +18,8 @@
 
   * **Reuben**
     * TF 1.13 (Infra problems maybe solved!)
-    * Updating Deep Speech to newer TF Data API's
-    * Training w/Deep Speech on newer TF Data API's
+    * Updating Deep Speech to newer TF Data API's, TF MFCC's, 1.13
+    * Training w/Deep Speech on newer TF Data API's, TF MFCC's, 1.13
 
   * **Alex**
     * Working on WebSpeech API in Firefox
