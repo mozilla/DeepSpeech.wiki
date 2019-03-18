@@ -3,7 +3,7 @@
 ## Agenda (18/03/2019)
 
 * **Announcements**
-  * Mozilla Weekly (TTS)
+  * Mozilla: Weekly Update via TTS
 
 * **Review of on-going work**
   * **Eren**
