@@ -24,7 +24,7 @@
   * **Alex**
     * Working on WebSpeech API in Firefox
     * Deep Speech windows taskcluster support
-    * [Integrated Deep Speech](https://github.com/mozilla/androidspeech/pull/9) in to Firefox Reality browser
+    * [Integrated Deep Speech](https://github.com/mozilla/androidspeech/pull/9) in to Firefox Reality browser!
 
   * **Tilman**
     * Reading GPT-1 and GPT-2 papers
