@@ -8,9 +8,10 @@
 * **Review of on-going work**
   * **Eren**
     * Refactored BN changes
-    * Training Nancy with T2+WaveRNN
     * Collecting/reviewing voice talent data batch 21-22 (9.8 hours)
-    * Start training Tacotron on Mozilla dataset
+    * Training Nancy with T2+WaveRNN (Dropout hack seems to work a bit)
+    * Working on WaveRNN precision w/Gaussian and Gaussians
+    * Start training Tacotron on Mozilla voice dataset (we've 10 hours of (to clean!) data
 
   * **Josh**
     * Getting back from [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
