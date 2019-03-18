@@ -36,6 +36,7 @@
   * **Kelly**
     * Meet w/IT to discuss WebSpeech API for Firefox DeepSpeech Backend Deployment
     * Reviewing PR 1919
+    * Finally got permission to hire for the EU grant from Chris Beard
     * Negotiating contract with EU grant's audit firm (data protection terms) 
     * Getting DS product requirements from MR
     * Hindi importer for GramVaani
