@@ -3,7 +3,7 @@
 ## Agenda (18/03/2019)
 
 * **Announcements**
-  * Mozilla: Weekly Update via TTS
+  * Kyrgyz Voice Technology Hackathon
 
 * **Review of on-going work**
   * **Eren**
