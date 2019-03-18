@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (18/03/2019)
+
+* **Announcements**
+  * Mozilla Weekly (TTS)
+
+* **Review of on-going work**
+  * **Eren**
+    * Refactored BN changes
+    * Training Nancy with T2+WaveRNN
+    * Collecting/reviewing voice talent data batch 21-22 (9.8 hours)
+    * Start training Tacotron on Mozilla dataset
+
+  * **Josh**
+    * Getting back from [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
+
+  * **Reuben**
+    * TF 1.13
+    * Updating Deep Speech to newer TF API's
+
+  * **Alex**
+    * Working on WebSpeech API in Firefox
+    * Deep Speech windows taskcluster support
+    * [Integrated Deep Speech](https://github.com/mozilla/androidspeech/pull/9) in to Firefox Reality browser
+
+  * **Tilman**
+    * Reading GPT-1 and GPT-2 papers
+    * Journal club presentation on GPT papers
+    * Reviewing PR 1919
+
+  * **Kelly**
+    * Meet w/IT to discuss WebSpeech API for Firefox DeepSpeech Backend Deployment
+    * Reviewing PR 1919
+    * Negotiating contract with EU grant's audit firm (data protection terms) 
+    * Getting DS product requirements from MR
+
 ## Agenda (11/03/2019)
 
 * **Announcements**
