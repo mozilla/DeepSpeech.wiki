@@ -27,6 +27,8 @@
     * [Integrated Deep Speech](https://github.com/mozilla/androidspeech/pull/9) in to Firefox Reality browser!
 
   * **Tilman**
+    * Augmentation work continuing
+    * Fixing Common Voice 2.0 importer
     * Reading GPT-1 and GPT-2 papers
     * Journal club presentation on GPT papers
     * Reviewing PR 1919
