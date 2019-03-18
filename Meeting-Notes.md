@@ -17,8 +17,9 @@
     * Getting back from [Kyrgyz Voice Technology Hackathon](https://jrmeyer.github.io/kyrgyz-voice-hackathon/)
 
   * **Reuben**
-    * TF 1.13
-    * Updating Deep Speech to newer TF API's
+    * TF 1.13 (Infra problems maybe solved!)
+    * Updating Deep Speech to newer TF Data API's
+    * Training w/Deep Speech on newer TF Data API's
 
   * **Alex**
     * Working on WebSpeech API in Firefox
