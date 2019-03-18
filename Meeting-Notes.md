@@ -38,6 +38,7 @@
     * Reviewing PR 1919
     * Negotiating contract with EU grant's audit firm (data protection terms) 
     * Getting DS product requirements from MR
+    * Hindi importer for GramVaani
 
 ## Agenda (11/03/2019)
 
