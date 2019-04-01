@@ -23,7 +23,8 @@
 
   * **Alex**
     * Working on WebSpeech API in Firefox
-    * Deep Speech windows taskcluster support done
+    * Kabyle hackathon
+    * Selective registration and/or limiting CUDA compute compatibility to limit distro size
 
   * **Tilman**
     * Augmentation work continuing?
