@@ -33,6 +33,7 @@
   * **Kelly**
     * Answering email
     * Negotiated contract with EU grant's audit + payroll firm
+    * Setting up kick-off meeting EU grant audit + payroll firm
     * Getting DS product requirements from MR
     * Hindi importer for GramVaani
 
