@@ -3,7 +3,7 @@
 ## Agenda (01/04/2019)
 
 * **Announcements**
-  * ?
+  * Kabyle hackathon
 
 * **Review of on-going work**
   * **Eren**
