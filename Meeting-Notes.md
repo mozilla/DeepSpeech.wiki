@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (01/04/2019)
+
+* **Announcements**
+  * ?
+
+* **Review of on-going work**
+  * **Eren**
+    * Refactored BN changes
+    * Collecting/reviewing voice talent data batch 21-22 (9.8 hours)
+    * Training Nancy with T2+WaveRNN (Dropout hack seems to work a bit)
+    * Working on WaveRNN precision w/Gaussian and Gaussians
+    * Start training Tacotron on Mozilla voice dataset (we've 10 hours of (too clean!) data)
+
+  * **Josh**
+    * Interspeech paper
+    * UTF-8??
+
+  * **Reuben**
+    * Updating Deep Speech to newer TF Data API's, TF MFCC's
+    * Training w/Deep Speech on newer TF Data API's, TF MFCC's, 1.13
+
+  * **Alex**
+    * Working on WebSpeech API in Firefox
+    * Deep Speech windows taskcluster support done
+
+  * **Tilman**
+    * Augmentation work continuing?
+    * Fixing Common Voice 2.0 importer
+
+  * **Kelly**
+    * Answering email
+    * Negotiated contract with EU grant's audit + payroll firm
+    * Getting DS product requirements from MR
+    * Hindi importer for GramVaani
+
 ## Agenda (18/03/2019)
 
 * **Announcements**
