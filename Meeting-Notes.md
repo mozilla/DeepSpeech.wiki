@@ -15,7 +15,7 @@
 
   * **Josh**
     * Interspeech paper
-    * UTF-8??
+    * UTF-8 (English as Multi-Byte idea)
 
   * **Reuben**
     * Updating Deep Speech to newer TF Data API's, TF MFCC's
