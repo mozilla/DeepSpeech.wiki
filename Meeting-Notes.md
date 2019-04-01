@@ -7,10 +7,10 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Refactored BN changes
-    * Collecting/reviewing voice talent data batch 21-22 (9.8 hours)
-    * Training Nancy with T2+WaveRNN (Dropout hack seems to work a bit)
-    * Working on WaveRNN precision w/Gaussian and Gaussians
+    * Collecting/reviewing voice talent data
+    * Training Nancy with T2+WaveRNN (Dropout + BN hack seems to work a bit)
+    * Working on WaveRNN precision w/Gaussian and Gaussians (Train LJ fine tune Nancy)
+    * Starting working/debugging on multi-GPU training
     * Start training Tacotron on Mozilla voice dataset (we've 10 hours of (too clean!) data)
 
   * **Josh**
