@@ -3,7 +3,7 @@
 ## Agenda (01/04/2019)
 
 * **Announcements**
-  * Kabyle hackathon
+  * TBD
 
 * **Review of on-going work**
   * **Eren**
@@ -14,28 +14,32 @@
     * Start training Tacotron on Mozilla voice dataset (we've 10 hours of (too clean!) data)
 
   * **Josh**
-    * Interspeech paper
     * UTF-8 (English as Multi-Byte idea)
 
   * **Reuben**
     * Updating Deep Speech to newer TF Data API's, TF MFCC's
     * Training w/Deep Speech on newer TF Data API's, TF MFCC's, 1.13
+    * Add version info to exported graphs
+    * Adding in extended info, transcript probability
+    * Fixing crash bug, no way to properly deallocate transcripts
+    * UTF-8 (Germany Training on all Germany CV data)
 
   * **Alex**
-    * Working on WebSpeech API in Firefox
-    * Kabyle hackathon
+    * Working on WebSpeech API in Firefox (DeepSpeech server on GPC)
+    * Windows Python bindings 
+    * Add Windows Python packages to upload tasks
     * Selective registration and/or limiting CUDA compute compatibility to limit distro size
 
   * **Tilman**
-    * Augmentation work continuing?
+    * Augmentation work continuing
     * Fixing Common Voice 2.0 importer
 
   * **Kelly**
-    * Answering email
-    * Negotiated contract with EU grant's audit + payroll firm
-    * Setting up kick-off meeting EU grant audit + payroll firm
+    * Kick-off meeting EU grant audit + payroll firm this Friday
     * Getting DS product requirements from MR
-    * Hindi importer for GramVaani
+    * Training initial Hindi models using GramVaani (100 hr) data set
+    * Met with GIZ to work on structure of long term partnership
+    * Working on getting more info on MR requirements (Meeting w/Janice tomorrow)
 
 ## Agenda (18/03/2019)
 
