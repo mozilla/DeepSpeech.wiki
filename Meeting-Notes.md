@@ -29,7 +29,7 @@
 
   * **Alex**
     * Working on WebSpeech API in Firefox (DeepSpeech server on GPC)
-    * Windows Python bindings 
+    * Windows Python bindings!
     * Add Windows Python packages to upload tasks
     * Selective registration and/or limiting CUDA compute compatibility to limit distro size
 
