@@ -9,6 +9,7 @@
   * **Eren**
     * Start training on Mozilla voice dataset, various models. We've 15+ hours of (too clean!) data
     * Met with Telekom + Amazon on TTS, possible joint work with Telekom pending NDA
+    * Working on new release for LJSpeech for Tacotron 2
     * Created demo of current voice reading "The Pocket Article" for MOS test against other commercial engines
     * Trying experiments with forward attention
 
