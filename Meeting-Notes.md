@@ -7,7 +7,7 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Start training on Mozilla voice dataset, various models We've 15+ hours of (too clean!) data
+    * Start training on Mozilla voice dataset, various models. We've 15+ hours of (too clean!) data
     * Met with Telekom + Amazon on TTS, possible joint work with Telekom pending NDA
     * Created demo of current voice reading "The Pocket Article" for MOS test against other commercial engines
     * Trying experiments with forward attention
