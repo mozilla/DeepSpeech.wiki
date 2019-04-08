@@ -12,6 +12,7 @@
     * Working on new release for LJSpeech for Tacotron 2
     * Created demo of current voice reading "The Pocket Article" for MOS test against other commercial engines
     * Trying experiments with forward attention
+    * Trying to create music with Tacotron
 
   * **Josh**
     * UTF-8 (English as Multi-Byte idea)
