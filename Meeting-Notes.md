@@ -35,7 +35,6 @@
 
   * **Kelly**
     * Kick-off meeting EU grant audit + payroll firm this Friday
-    * Getting DS product requirements from MR
     * Training initial Hindi models using GramVaani (100 hr) data set
     * Met with GIZ to work on structure of long term partnership
     * Working on getting more info on MR requirements (Meeting w/Janice tomorrow)
