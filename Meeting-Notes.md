@@ -1,6 +1,6 @@
 # DeepSpeech Weekly
 
-## Agenda (01/04/2019)
+## Agenda (08/04/2019)
 
 * **Announcements**
   * TBD
