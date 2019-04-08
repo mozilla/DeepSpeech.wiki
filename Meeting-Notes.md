@@ -35,6 +35,7 @@
 
   * **Tilman**
     * Augmentation work continuing (Fixed bug in voice-corpus-tool)
+    * Train, dev, test split of noise data
     * Fixing Common Voice 2.0 importer
 
   * **Kelly**
