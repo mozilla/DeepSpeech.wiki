@@ -16,6 +16,8 @@
 
   * **Josh**
     * UTF-8 (English as Multi-Byte idea)
+    * Writing NSF grant proposal
+    * Writing Mozilla Fellow grant proposal
 
   * **Reuben**
     * Update Deep Speech to newer TF Data API's, TF MFCC's
