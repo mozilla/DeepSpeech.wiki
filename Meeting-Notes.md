@@ -16,8 +16,8 @@
     * UTF-8 (English as Multi-Byte idea)
 
   * **Reuben**
-    * Updating Deep Speech to newer TF Data API's, TF MFCC's
-    * Training w/Deep Speech on newer TF Data API's, TF MFCC's, 1.13
+    * Update Deep Speech to newer TF Data API's, TF MFCC's
+    * Trained w/Deep Speech on newer TF Data API's, TF MFCC's, 1.13
     * Add version info to exported graphs
     * Adding to extended info, transcript probability
     * Fixing crash bug, no way to properly deallocate transcripts
