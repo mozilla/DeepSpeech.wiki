@@ -34,7 +34,7 @@
     * Selective registration and/or limiting CUDA compute compatibility to 3.5 to limit distro size
 
   * **Tilman**
-    * Augmentation work continuing
+    * Augmentation work continuing (Fixed bug in voice-corpus-tool)
     * Fixing Common Voice 2.0 importer
 
   * **Kelly**
