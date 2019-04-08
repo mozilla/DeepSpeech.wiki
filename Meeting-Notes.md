@@ -37,6 +37,7 @@
     * Augmentation work continuing (Fixed bug in voice-corpus-tool)
     * Train, dev, test split of noise data
     * Fixing issue #2020
+    * Working on GPT-2 ideas/demo
     * Fixing Common Voice 2.0 importer
 
   * **Kelly**
