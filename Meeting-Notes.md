@@ -7,11 +7,10 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Collecting/reviewing voice talent data
-    * Training Nancy with T2+WaveRNN (Dropout + BN hack seems to work a bit)
-    * Working on WaveRNN precision w/Gaussian and Gaussians (Train LJ fine tune Nancy)
-    * Starting working/debugging on multi-GPU training
-    * Start training Tacotron on Mozilla voice dataset (we've 10 hours of (too clean!) data)
+    * Start training on Mozilla voice dataset, various models We've 15+ hours of (too clean!) data
+    * Met with Telekom + Amazon on TTS, possible joint work with Telekom pending NDA
+    * Created demo of current voice reading "The Pocket Article" for MOS test against other commercial engines
+    * Trying experiments with forward attention
 
   * **Josh**
     * UTF-8 (English as Multi-Byte idea)
