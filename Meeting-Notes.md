@@ -4,6 +4,7 @@
 
 * **Announcements**
   * Alex: PTO
+  * David Bryant: In Berlin this week
 
 * **Review of on-going work**
   * **Eren**
