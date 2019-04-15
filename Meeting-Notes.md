@@ -8,8 +8,8 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Start training on Mozilla voice dataset, various models. We've 15+ hours of (too clean!) data
-    * Working on new release for LJSpeech for Tacotron 2
+    * Start training on Mozilla voice dataset, various models. We've about 20 hours of (clean) data
+    * Release for LJSpeech and WaveRNN models
     * Trying experiments with forward attention
     * Trying to create music with Tacotron!
 
@@ -20,12 +20,17 @@
 
   * **Reuben**
     * UTF-8 (Germany Training on all Germany CV data)
+      * Fixing importer to not throw away data
+      * Remove punctuation from text
+      * Longer runs
+    * May integrate "Portuguese streaming patch"
 
   * **Alex (PTO)**
 
   * **Tilman**
-    * Augmentation work training continuing
     * Working on GPT-2 ideas/demo
+    * Augmentation work training continuing
+    * pit added various commands + bug fixes
 
   * **Kelly**
     * Kick-off meeting EU grant audit + payroll firm
