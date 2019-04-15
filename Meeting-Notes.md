@@ -1,5 +1,43 @@
 # DeepSpeech Weekly
 
+## Agenda (15/04/2019)
+
+* **Announcements**
+  * Alex: PTO
+
+* **Review of on-going work**
+  * **Eren**
+    * Start training on Mozilla voice dataset, various models. We've 15+ hours of (too clean!) data
+    * Working on new release for LJSpeech for Tacotron 2
+    * Trying experiments with forward attention
+    * Trying to create music with Tacotron!
+
+  * **Josh**
+    * UTF-8 (English as Multi-Byte idea)
+    * Writing NSF grant proposal
+    * Writing Mozilla Fellow grant proposal
+
+  * **Reuben**
+    * UTF-8 (Germany Training on all Germany CV data)
+
+  * **Alex (PTO)**
+
+  * **Tilman**
+    * Augmentation work training continuing
+    * Working on GPT-2 ideas/demo
+
+  * **Kelly**
+    * Kick-off meeting EU grant audit + payroll firm
+    * Working on getting more info on MR requirements
+    * Working on a validation plan for when we obtain "MT" mandarin data
+    * Debugging the n-byte runs
+    * H2020 grant poster design
+    * Reading Neural Ordinary Diffirential Equations
+    * Journal Club Presentation
+    * Automatic Summarization demo
+    * Small platform STT demo (VW Demo)
+
+
 ## Agenda (08/04/2019)
 
 * **Announcements**
