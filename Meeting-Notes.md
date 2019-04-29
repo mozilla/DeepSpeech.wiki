@@ -19,6 +19,8 @@
 
   * **Alex**
     * Meta-data exposed to all bindings!
+    * Added NodeJS 12 support
+    * Docker for fr training
     * WebSpeech API backed but on-device Deep Speech
 
   * **Tilman**
