@@ -25,6 +25,7 @@
 
   * **Tilman**
     * Back from PTO
+    * Matrix run with no-noise, noise 1, and noise 2
     * Augmented run with lower learning rate
     * Snakepit features
 
