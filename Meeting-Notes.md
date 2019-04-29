@@ -18,7 +18,7 @@
     * AISHELL tests
 
   * **Alex**
-    * Go bindings finished
+    * Meta-data exposed to all bindings!
     * WebSpeech API backed but on-device Deep Speech
 
   * **Tilman**
