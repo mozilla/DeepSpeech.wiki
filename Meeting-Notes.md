@@ -31,7 +31,7 @@
     * Snakepit features [pit exec + pit (big) file transfer]
 
   * **Kelly**
-    * 2-byte run w low LR
+    * 2-byte run w/ low LR
     * Working on getting more info on MR requirements
     * Working on a validation plan for when we obtain "MT" mandarin data
     * Met with legal on Telekom partnership
