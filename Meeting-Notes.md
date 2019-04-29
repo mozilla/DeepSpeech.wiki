@@ -1,5 +1,41 @@
 # DeepSpeech Weekly
 
+## Agenda (29/04/2019)
+
+* **Announcements**
+  * Live access to TensorBoard?
+
+* **Review of on-going work**
+  * **Eren**
+    * Training on Mozilla voice dataset, various models. We've about 20 hours of (clean) data
+
+  * **Reuben**
+    * UTF-8 (Germany Training on all Germany CV data)
+    * May integrate "Portuguese streaming patch"
+    * AISHELL tests
+
+  * **Alex**
+    * Go bindings finished
+    * WebSpeech API backed but on-device Deep Speech
+
+  * **Tilman**
+    * Back from PTO
+    * Augmented run with lower learning rate
+    * Snakepit features
+
+  * **Kelly**
+    * Working on getting more info on MR requirements
+    * Working on a validation plan for when we obtain "MT" mandarin data
+    * Met with legal on Telekom partnership
+    * Translating Hindi data from Latin script to Devanagari script
+    * Getting H2020 positions into GreenHouse and posted on Mozilla's jobs site
+    * Deriving MOS scores from the latest TTS tests
+    * 0.5.0 v1 training run
+    * Preparing talk for re;publica
+    * Preparing talk for re*work Boston
+    * Preparing talk for LPSS
+
+
 ## Agenda (15/04/2019)
 
 * **Announcements**
