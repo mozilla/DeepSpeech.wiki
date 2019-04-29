@@ -8,6 +8,9 @@
 * **Review of on-going work**
   * **Eren**
     * Training on Mozilla voice dataset, various models. We've about 20 hours of (clean) data
+      * Overfitting data too clean
+      * Using WaveRNN
+      * Pruning for future looks on-device use cases
 
   * **Reuben**
     * UTF-8 (Germany Training on all Germany CV data)
