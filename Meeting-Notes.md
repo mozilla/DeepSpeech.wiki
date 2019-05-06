@@ -29,7 +29,7 @@
     * LinguaLibre/TrainingSpeech/French CV2 training run
       * Fixing importers
     * Training inside Docker
-    * Trying to create a workflow directly from a Common Voice release to be able to update quickly
+    * Creating a training workflow directly from a Common Voice release to be able to iterate quickly when there's new data
     * Creating report on our work for last year for French govt. grant
 
   * **Tilman**
