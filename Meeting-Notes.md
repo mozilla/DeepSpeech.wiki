@@ -20,6 +20,10 @@
   * **Reuben**
     * AISHELL baseline grapheme training run
       * UTF8 run got similar performance to German CV2 runs
+    * Test epochs as well as native client can't handle super large alphabets due to caching of logits
+      * Uses too much memory
+      * Test epoch needs to be pipelined instead of caching all logits in memory
+      * Native client would need to have a streaming decoder
 
   * **Alex**
     * LinguaLibre/TrainingSpeech/French CV2 training run
