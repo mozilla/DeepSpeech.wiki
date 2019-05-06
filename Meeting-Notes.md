@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (06/05/2019)
+
+* **Announcements**
+  * Kelly at re:publica
+  * Serious Firefox incident over the weekend, recommend watching the project meeting
+
+* **Review of on-going work**
+  * **Eren**
+    * Continuing training on Mozilla voice dataset
+      * Comparing different runs to find settings for next run
+    * Reading papers to investigate different architectures (alternative to Tacotron)
+    * Collaborating with Thomas Werkmeister on Global Style Tokens implementation
+    * Will apply for German govt. grant
+    * Created Discourse category for TTS
+    * Mozilla dataset voice collection done (25h)
+      * For now data is not releasable, only for internal use
+
+  * **Reuben**
+    * AISHELL baseline grapheme training run
+      * UTF8 run got similar performance to German CV2 runs
+
+  * **Alex**
+    * LinguaLibre/TrainingSpeech/French CV2 training run
+      * Fixing importers
+    * Training inside Docker
+    * Trying to create a workflow directly from a Common Voice release to be able to update quickly
+    * Creating report on our work for last year for French govt. grant
+
+  * **Tilman**
+    * Noise augmentation runs
+      * Halved LR runs not looking so promising
+    * Snakepit large file FS operations (upload/download) with continue
+      * Should release soon
+
+  * **Kelly** (did not attend, at re:publica)
+
+
 ## Agenda (29/04/2019)
 
 * **Announcements**
