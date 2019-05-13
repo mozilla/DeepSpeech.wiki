@@ -21,6 +21,9 @@
 
   * **Alex**
     * PSU Replacement
+    * Demangled symbols
+    * Updated to newest SWIG
+    * Removed Python 2.7 support
     * Deep Speech (TFLite) on device with Firefox
 
   * **Tilman**
