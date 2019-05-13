@@ -9,7 +9,6 @@
   * **Eren**
     * Aligning with Gentle
     * Testing word based TTS
-    * 
 
   * **Reuben**
     * ...
@@ -17,7 +16,6 @@
   * **Alex**
     * PSU Replacement
     * Deep Speech (TFLite) on device with Firefox
-    * 
 
   * **Tilman**
     * Noise training
