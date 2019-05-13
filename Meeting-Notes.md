@@ -1,5 +1,26 @@
 # DeepSpeech Weekly
 
+## Agenda (13/05/2019)
+
+* **Announcements**
+  * Journal Club Volunteers
+
+* **Review of on-going work**
+  * **Eren**
+    * ...
+
+  * **Reuben**
+    * ...
+
+  * **Alex**
+    * ...
+
+  * **Tilman**
+    * ...
+
+  * **Kelly**
+    * ...
+
 ## Agenda (06/05/2019)
 
 * **Announcements**
