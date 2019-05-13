@@ -16,6 +16,7 @@
   * **Reuben**
     * Immigration bureaucracy
     * Aishell runs (UTF-8 branch promising)
+    * Fixed pre-processing of data (Spaces incorrect)
     * Other Mandarin importers
 
   * **Alex**
