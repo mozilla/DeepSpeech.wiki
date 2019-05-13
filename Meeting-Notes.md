@@ -11,7 +11,9 @@
     * Testing word based TTS
 
   * **Reuben**
-    * ...
+    * Immigration bureaucracy
+    * Aishell runs
+    * Other Mandarin importers
 
   * **Alex**
     * PSU Replacement
