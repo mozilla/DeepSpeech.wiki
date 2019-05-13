@@ -7,19 +7,30 @@
 
 * **Review of on-going work**
   * **Eren**
-    * ...
+    * Aligning with Gentle
+    * Testing word based TTS
+    * 
 
   * **Reuben**
     * ...
 
   * **Alex**
-    * ...
+    * PSU Replacement
+    * Deep Speech (TFLite) on device with Firefox
+    * 
 
   * **Tilman**
-    * ...
+    * Noise training
+    * Fixing image on cluster
+    * Running test of standard 0.5.0 training run against the noise test set
 
   * **Kelly**
-    * ...
+    * Met with OI on sentence collection lessons
+    * Met with spoken.io on possible collaboration
+    * Preparing talk for re*work Boston
+    * Working on internal mana page for ML
+    * Working on NMT First Dissemination Plan
+    * Reviewing Deep Speech PR 2111
 
 ## Agenda (06/05/2019)
 
