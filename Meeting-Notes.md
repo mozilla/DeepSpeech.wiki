@@ -11,7 +11,7 @@
     * Testing word based TTS
     * Training various models with the "Voice of Mozilla" (Seems to not work well.)
     * Reducing vocoder size, pruning + arch changes
-    * [https://discourse.mozilla.org/c/tts](Discourse TTS)
+    * [Discourse TTS](https://discourse.mozilla.org/c/tts)
 
   * **Reuben**
     * Immigration bureaucracy
