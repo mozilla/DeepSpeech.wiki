@@ -9,6 +9,9 @@
   * **Eren**
     * Aligning with Gentle
     * Testing word based TTS
+    * Training various models with the "Voice of Mozilla" (Seems to not work well.)
+    * Reducing vocoder size, pruning + arch changes
+    * [https://discourse.mozilla.org/c/tts](Discourse TTS)
 
   * **Reuben**
     * Immigration bureaucracy
