@@ -29,6 +29,8 @@
   * **Tilman**
     * Noise training
     * Fixing image on cluster
+    * Cleaning up snakepit user code
+    * Adding port forwarding to cluster snakepit
     * Running test of standard 0.5.0 training run against the noise test set
 
   * **Kelly**
