@@ -10,6 +10,7 @@
     * Examination of the "Voice of Mozilla" data set
     * Training various models with the "Voice of Mozilla" (Seems to not work well.)
     * Training Merlin
+    * Applied to H2020 pair making conference, looking for others to work with
 
   * **Reuben**
     * Aishell runs (UTF-8 branch promising)
