@@ -21,10 +21,14 @@
     * Deep Speech (TFLite) on device with Firefox
       * Initial integration
       * Integration with proper threading
+    * Working on French model
+    * Interview with French newspaper tomorrow
+    * Meeting in 1 week w/French government on CV
 
   * **Tilman**
     * Cleaning up snakepit user code
     * Deep Speech (TFLite) on Firefox Reality
+    * Getting Android dev env setup for FxR + DS
 
   * **Kelly**
     * Preparing talk for re*work Boston
