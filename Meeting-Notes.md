@@ -21,6 +21,7 @@
       * Integration with proper threading
       * Turning on sandbox
     * Working on French model
+    * Cleaning French Common Voice data/sentences
 
   * **Tilman**
     * Continued noise1-only training
