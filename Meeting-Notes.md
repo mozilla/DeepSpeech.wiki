@@ -1,5 +1,47 @@
 # DeepSpeech Weekly
 
+## Agenda (31/05/2019)
+
+* **Announcements**
+  * Rishi starts this week
+
+* **Review of on-going work**
+  * **Eren**
+    * Examination of the "Voice of Mozilla" data set
+    * Training various models with the "Voice of Mozilla" (Seems to not work well.)
+    * Training Merlin
+    * Applied to H2020 pair making conference, looking for others to work with
+
+  * **Reuben**
+    * Aishell runs (UTF-8 branch promising)
+    * Other Mandarin importers
+    * Reviewing streaming decoder PR 2121
+
+  * **Alex**
+    * Deep Speech (TFLite) on device with Firefox
+      * Initial integration
+      * Integration with proper threading
+    * Working on French model
+    * Interview with French newspaper tomorrow
+    * Meeting in 1 week w/French government on CV
+
+  * **Tilman**
+    * Cleaning up snakepit user code
+    * Deep Speech (TFLite) on Firefox Reality
+    * Getting Android dev env setup for FxR + DS
+
+  * **Kelly**
+    * Preparing talk for re*work Boston
+    * Re-Engaged with Marketing for naming/branding of STT & TTS
+    * Writing up Rishi's new Onboarding Plan
+    * ParaCrawl based models legal issues
+    * NDA for Telekom
+    * Looking TTS German training data
+    * Reviewing CV's of applicants wanting to join the NMT project
+    * Obtaining new worker servers
+    * Working on NMT First Dissemination Plan
+    * Met with OI on Data Commons
+
 ## Agenda (20/05/2019)
 
 * **Announcements**
