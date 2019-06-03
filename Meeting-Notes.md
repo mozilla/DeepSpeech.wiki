@@ -3,6 +3,45 @@
 ## Agenda (31/05/2019)
 
 * **Announcements**
+  * Rishi at NAACL this week presenting a paper _[SPARSE: Structured Prediction using Argument-Relative Structured Encoding](http://structuredprediction.github.io/SPNLP19/ac/)_
+  * Starting work on another H2020 grant working with other EU partners (CNR, RISE, Luminem, Intel, PoliTO) dealing with secure IoT where we'd be lead partner
+
+* **Review of on-going work**
+  * **Eren**
+    * Training Tacotron with the "Voice of Mozilla"
+    * Looking for better German dataset
+    *  Working on Tacotron to merge it with WaveRNN
+
+  * **Reuben (PTO)**
+    * Decoder optimizations PR
+    * TF and TFLite Refactor
+
+  * **Alex**
+    * Deep Speech (TFLite) on device with Firefox
+      * Initial integration
+      * Integration with proper threading
+      * Turning on sandbox
+      * TC Green!
+    * Working on French model
+    * Cleaning French Common Voice data/sentences
+
+  * **Tilman**
+    * Continued noise1-only training
+    * Deep Speech (TFLite) on Firefox Reality
+      * Implementing streamable downloding of models
+      * Testing streamable downloding of models
+
+  * **Kelly**
+    * Sent out NDA to Telekom
+    * Ordering new worker servers
+    * ParaCrawl based models legal issues
+    * Reviewing CV's of applicants wanting to join the NMT project
+    * Working on NMT First Dissemination Plan, due to the EU June 30th
+    * Working on NMT Data Management Plan, due to the EU June 30th
+
+## Agenda (31/05/2019)
+
+* **Announcements**
   * Rishi starts this week
 
 * **Review of on-going work**
