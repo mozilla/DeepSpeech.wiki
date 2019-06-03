@@ -3,7 +3,7 @@
 ## Agenda (31/05/2019)
 
 * **Announcements**
-  * 0.5.0 (Decoder optimizations and done?)
+  * 0.5.0 ("Decoder optimizations" PR and done?)
   * Rishi at NAACL this week presenting a paper _[SPARSE: Structured Prediction using Argument-Relative Structured Encoding](http://structuredprediction.github.io/SPNLP19/ac/)_
   * Starting work on another H2020 grant working with other EU partners (CNR, RISE, Luminem, Intel, PoliTO) dealing with secure IoT where we'd be lead partner
   * Eren is going to present a this week's Journal Club
