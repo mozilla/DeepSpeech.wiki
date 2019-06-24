@@ -18,6 +18,8 @@
   * **Eren**
     * Commandline TTS tools
     * Working on universal vocoder
+    * Traning with global style tokens
+    * About to train with global style tokens
     * Got German TTS working to Telekom demo
 
   * **Reuben**
