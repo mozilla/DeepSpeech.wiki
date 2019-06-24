@@ -20,6 +20,7 @@
     * Working on universal vocoder
     * Traning with global style tokens
     * About to train with global style tokens
+    * Got funding attend the H2020 conference in Istanbul
     * Got German TTS working to Telekom demo
 
   * **Reuben**
