@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (24/06/2019)
+
+* **Announcements**
+  * All-Hands
+    * On-Device WebSpeech API demo at all-hands well recieved
+    * DeepSpeech + androidspeech merged into an experimental Firefox Reality branch
+  * 0.5.1 and v0.6.0-alpha.0 "Out the door"
+  * Starting work on another German Government grant working with DFKI
+  * Eren is going to present at week's Journal Club! (Really this time!?)
+
+* **Discussion**
+  * Torrent models? (Statistics on model donwloads?)
+
+* **Review of on-going work**
+  * **Eren**
+    * Commandline TTS tools
+    * Working on universal vocoder
+    * Got German TTS working to Telekom demo
+
+  * **Reuben **
+    * Moving!
+    * Fixing macOS task failures
+
+  * **Alex**
+    * Updating ds-srv to 0.5.1
+    * Looking at performance of DS on RPi 4
+    * Cleaning French Common Voice data/sentences
+
+  * **Tilman (PTO)**
+    * Forced alignment
+
+  * **Kelly**
+    * Ordering new worker servers
+    * Got NDA back from Telekom now our lawyers are looking over their changes
+    * Reviewing CV's of applicants wanting to join the NMT project
+    * Interviewing applicants wanting to join the NMT project
+    * Dealing with legal SNAFU on EU grant with respect to the office the purchases are made from
+    * Dealing with legal SNAFU on EU grant with respect to the office the employees are hired into
+    * Working on NMT First Dissemination Plan, due to the EU June 30th
+
 ## Agenda (31/05/2019)
 
 * **Announcements**
