@@ -3,6 +3,7 @@
 ## Agenda (24/06/2019)
 
 * **Announcements**
+  * Deep Speech reached 100k downloads
   * All-Hands
     * On-Device WebSpeech API demo at all-hands well recieved
     * DeepSpeech + androidspeech merged into an experimental Firefox Reality branch
@@ -11,7 +12,7 @@
   * Eren is going to present at week's Journal Club! (Really this time!?)
 
 * **Discussion**
-  * Torrent models? (Statistics on model donwloads?)
+  * Torrent models? (Statistics on model downloads?)
 
 * **Review of on-going work**
   * **Eren**
