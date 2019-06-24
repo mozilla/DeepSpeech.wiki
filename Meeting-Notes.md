@@ -26,6 +26,7 @@
   * **Reuben**
     * Moving!
     * Fixing macOS task failures
+    * Working on testing loss normalizaion
 
   * **Alex**
     * Updating ds-srv to 0.5.1
