@@ -20,7 +20,7 @@
     * Working on universal vocoder
     * Got German TTS working to Telekom demo
 
-  * **Reuben **
+  * **Reuben**
     * Moving!
     * Fixing macOS task failures
 
