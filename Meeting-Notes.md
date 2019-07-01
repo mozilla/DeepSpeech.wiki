@@ -15,7 +15,7 @@
       * Created working model w/24KHz sampling
       * Working on model w/16KHz sampling
     * Starting on pruning work, reading research
-    * working on adding phase prediction net to Giffin-Lim
+    * Working on adding phase prediction net to Giffin-Lim
 
   * **Reuben (Moving)**
     * Moving!
