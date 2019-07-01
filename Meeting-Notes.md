@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (01/07/2019)
+
+* **Announcements**
+  * Rishi is going to present at week's Journal Club!
+
+* **Discussion**
+  * No topics?
+
+* **Review of on-going work**
+  * **Eren**
+    * Work on optimizing WaveRNN for inference
+    * Trying to train Libri TTS w/300 speakers
+      * Created working model w/24KHz sampling
+      * Working on model w/16KHz sampling
+    * Starting on pruning work, reading research
+    * working on adding phase prediction net to Giffin-Lim
+
+  * **Reuben (Moving)**
+    * Moving!
+
+  * **Alex**
+    * Investigating nodejs 9x issues
+    * Cleaning French Common Voice data/sentences
+
+  * **Tilman (PTO)**
+    * Forced alignment
+
+  * **Kelly**
+    * Telekom NDA signed!
+    * Ordering new worker servers
+    * Reviewing CV's/Interviewing for grant positons on hold due to SNAFU (ApS vs GmbH)
+    * Working on SNAFU, met with auditor, financial advisor, and meeting with legal later today
+    * Finished NMT First Dissemination Plan, turned into EC.
+    * Finished NMT Data Plan, turned into EC.
+
 ## Agenda (24/06/2019)
 
 * **Announcements**
