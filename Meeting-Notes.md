@@ -17,6 +17,7 @@
     * Starting on pruning work, reading research
     * Working on adding phase prediction net to Giffin-Lim
     * Adding speaking embedding with Thomas
+    * Going to Istanbul for H2020 meeting
 
   * **Reuben (Moving)**
     * Moving!
