@@ -32,7 +32,7 @@
   * **Kelly**
     * Telekom NDA signed!
     * Ordering new worker servers
-    * Reviewing CV's/Interviewing for grant positons on hold due to SNAFU (ApS vs GmbH)
+    * Reviewing CV's/Interviewing for grant positions on hold due to SNAFU (ApS vs GmbH)
     * Working on SNAFU, met with auditor, financial advisor, and meeting with legal later today
     * Finished NMT First Dissemination Plan, turned into EC.
     * Finished NMT Data Plan, turned into EC.
