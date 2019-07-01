@@ -16,6 +16,7 @@
       * Working on model w/16KHz sampling
     * Starting on pruning work, reading research
     * Working on adding phase prediction net to Giffin-Lim
+    * Adding speaking embedding with Thomas
 
   * **Reuben (Moving)**
     * Moving!
