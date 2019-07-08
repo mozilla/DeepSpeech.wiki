@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (08/07/2019)
+
+* **Announcements**
+  * Journal Club volunteers?
+  * ICTurkey in Istanbul
+
+* **Review of on-going work**
+  * **Eren**
+    * ICTurkey in Istanbul
+    * Train TTS in Libri-TTS with 300 speakers
+    * Improving on Griffin–Lim with 1903.03971
+    * Work on optimizing WaveRNN for inference
+    * Starting on pruning work, reading research
+    * Adding speaking embedding with Thomas
+
+  * **Reuben (Moving)**
+    * Moving!
+    * TF 1.14 update
+    * Baseline Mandarin grapheme run
+    * Rebasing CuDNN RNN branch to PR after 1.14 lands
+
+  * **Alex**
+    * Implemented libdeepspeech download from about:deepspeech
+    * Implementing json model descriptor
+    * Implementing model download from about:deepspeech
+
+  * **Tilman (PTO)**
+    * Forced alignment
+
+  * **Kelly**
+    * Met with Viamo + GIZ on possible use of DS in Viamo's many IVR installs
+    * Working on Te Hiku Media grant
+    * Working on SNAFU ApS vs GmbH
+    * New H2020 grant legwork
+    * Ordering new worker servers
+    * Reviewing CV's/Interviewing for grant positions on hold due to SNAFU (ApS vs GmbH)
+
 ## Agenda (01/07/2019)
 
 * **Announcements**
