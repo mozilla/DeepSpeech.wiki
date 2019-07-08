@@ -25,9 +25,10 @@
     * Fixing TC problems with npm
     * Updated nodejs versions
     * Fixed nodejs destructor crashes
-    * Implemented libdeepspeech download from about:deepspeech
-    * Implementing json model descriptor
-    * Implementing model download from about:deepspeech
+    * Firefox
+      * Implementing json model descriptor
+      * Implementing model download from about:deepspeech
+      * Implemented libdeepspeech download from about:deepspeech
 
   * **Tilman**
     * Forced alignment
