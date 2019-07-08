@@ -22,6 +22,7 @@
     * Rebasing CuDNN RNN branch to PR after 1.14 lands
 
   * **Alex**
+    * Fixing TC problems with npm
     * Implemented libdeepspeech download from about:deepspeech
     * Implementing json model descriptor
     * Implementing model download from about:deepspeech
