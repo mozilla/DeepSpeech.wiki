@@ -16,7 +16,7 @@
     * Adding speaking embedding with Thomas
 
   * **Reuben (Moving)**
-    * Moving!
+    * Apartments!
     * TF 1.14 update
     * Baseline Mandarin grapheme run
     * Rebasing CuDNN RNN branch to PR after 1.14 lands
