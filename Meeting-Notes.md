@@ -15,7 +15,7 @@
     * Starting on pruning work, reading research
     * Adding speaking embedding with Thomas
 
-  * **Reuben (Moving)**
+  * **Reuben **
     * Apartments!
     * TF 1.14 update
     * Baseline Mandarin grapheme run
@@ -26,7 +26,7 @@
     * Implementing json model descriptor
     * Implementing model download from about:deepspeech
 
-  * **Tilman (PTO)**
+  * **Tilman **
     * Forced alignment
 
   * **Kelly**
