@@ -11,6 +11,7 @@
   --checkpoint_dir "../keep" \
   --summary_dir "../keep/summaries"
 
+```
 [2019-07-11 08:01:38] [worker 0] Testing model on /data/rw/group-ml/ds/mandarin/aishell_test.csv
 Test epoch | Steps: 149 | Elapsed Time: 0:03:27
 [2019-07-11 08:05:08] [worker 0] Test on /data/rw/group-ml/ds/mandarin/aishell_test.csv - WER: 0.883529, CER: 0.219048, loss: 12.814047
@@ -143,7 +144,7 @@ Test epoch | Steps: 104 | Elapsed Time: 0:10:27
 [2019-07-11 08:17:38] [worker 0]  - src: "但是由觞沒百点瘤砸桌茨她"
 [2019-07-11 08:17:38] [worker 0]  - res: "但是由觞沒百点瘤砸桌茨沒"
 [2019-07-11 08:17:38] [worker 0] --------------------------------------------------------------------------------
-
+```
 
 ***
 
