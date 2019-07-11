@@ -148,3 +148,45 @@ Test epoch | Steps: 104 | Elapsed Time: 0:10:27
 
 ***
 
+### LM creation from training sets and wikipedia dump
+
+```python
+In [1]: import pandas
+
+In [2]: import os
+
+In [3]: from util.feeding import read_csvs
+
+In [4]: df = read_csvs(['aishell_train.csv', 'freestmandarin_train.csv', 'primewords_train.csv'])
+
+In [5]: sentences = df['transcript'].tolist()
+
+In [8]: with open('/Users/rmorais/Downloads/sentences-zh-cn-1400k.txt') as fin:
+   ...:     zh = fin.readlines()
+   ...:
+   ...:
+
+In [26]: import unicodedata as udimport regex as re
+
+In [39]: import regex as re
+
+In [42]: zh = [re.sub(r'[^\p{Letter}]', ' ', s) for s in zh]
+
+In [43]: sentences = [re.sub(r'[^\p{Letter}]', ' ', s) for s in sentences]
+
+In [44]: sentences += zh
+
+In [45]: sentences = [s.replace(' ', '') for s in sentences]
+
+In [46]: sentences = [' '.join(s) for s in sentences]
+
+In [49]: with open('zh_chars.txt', 'w') as fout:
+    ...:     fout.write('\n'.join(sentences))
+    ...:
+
+In [50]: !lmplz --order 3 --text zh_chars.txt --arpa zh.arpa
+
+In [51]: !build_binary trie zh.arpa zh.binary
+
+In [52]: !~/Development/tensorflow/bazel-bin/native_client/generate_trie data/alphabet.txt zh.binary zh.trie
+```
