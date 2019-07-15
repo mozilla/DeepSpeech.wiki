@@ -1,5 +1,49 @@
 # DeepSpeech Weekly
 
+## Agenda (15/07/2019)
+
+* **Announcements**
+  * Journal Club volunteers?
+
+* **Review of on-going work**
+  * **Eren**
+    * Train TTS in Libri-TTS with 300 speakers
+    * Implemented Deep Griffin–Lim via 1903.03971
+    * Try to predict phase from amplitude spectrogram
+    * Added speaking embedding with Thomas
+
+  * **Reuben**
+    * Apartments!
+    * Setup of new laptop
+    * Preparing CuDNN RNN PR
+    * Fixing TF 1.14 regression
+    * Baseline Mandarin grapheme run
+
+  * **Alex**
+    * Improving macOS build time
+    * Fixing at Firefox crash on windows
+    * Firefox
+      * Implementing json model descriptor
+      * Implementing model download from about:deepspeech
+      * Implemented libdeepspeech download from about:deepspeech
+
+  * **Tilman**
+    * Forced alignment
+      * Writing README for repo
+      * Finishing up alpha version
+
+  * **Kelly**
+    * Submitted grant w/Te Hiku Media to NZ government
+    * Working on SNAFU ApS vs GmbH
+      * Getting VAT Extract from Bundeszentralamt für Steuer
+      * Got registration extract for the GmbH from Handelsregister in Berlin
+      * Filled out FEL Form private entity form for GmbH
+      * Got signature from Chris Beard on FEL Form
+      * Starting process of getting LEAR appointment
+    * New H2020 grant legwork
+    * Ordering new worker servers
+    * Reviewing CV's/Interviewing for grant positions (On hold due to ApS vs GmbH SNAFU)
+
 ## Agenda (08/07/2019)
 
 * **Announcements**
