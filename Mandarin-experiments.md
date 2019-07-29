@@ -1,4 +1,4 @@
-### Grapheme baseline run. AISHELL, Primewords, FreeST. No LM used.
+### Grapheme baseline run. /data/rw/group-ml/ds/mandarin/*_train.csv. No LM used.
 
   --train_batch_size 24 \
   --dev_batch_size 48 \
