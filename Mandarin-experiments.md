@@ -166,7 +166,7 @@ In [8]: with open('/Users/rmorais/Downloads/sentences-zh-cn-1400k.txt') as fin:
    ...:
    ...:
 
-In [26]: import unicodedata as udimport regex as re
+In [26]: import unicodedata as ud
 
 In [39]: import regex as re
 
