@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (05/08/2019)
+
+* **Announcements**
+  * Asking Rishi for Journal Club presentation
+
+* **Review of on-going work**
+  * **Eren (PTO)**
+
+  * **Reuben**
+    * TTS C/C++ API
+    * Landed CuDNN RNN PR
+    * Fixed TF 1.14 regression
+    * Baseline Mandarin grapheme runs
+
+  * **Alex(PTO)**
+
+  * **Tilman**
+    * Forced alignment
+      * Writing README for repo
+      * Finishing up alpha version
+      * Recursive split/decent approach for remaining short/bad-matches
+
+  * **Kelly**
+    * ACL/NMT/NLP for Conversational AI conferences
+    * NMT Project WebSite updates
+    * NMT Project Coalition Meeting
+    * Working w/Google W3C on modifications to the Web Speech API
+    * Working on SNAFU ApS vs GmbH
+      * Got PIC number validated
+      * In the process of getting LEAR appointment
+        * LEAR appointment letter
+        * Declaration of Consent
+        * Legal Representative identity document
+        * LEAR identity document
+    * Preping for Celtic Language Technology Workshop
+    * New H2020 grants legwork
+    * Ordering new worker servers (Waiting for Godot to sign)
+    * Reviewing CV's/Interviewing for grant positions (On hold due to ApS vs GmbH SNAFU)
+
 ## Agenda (15/07/2019)
 
 * **Announcements**
