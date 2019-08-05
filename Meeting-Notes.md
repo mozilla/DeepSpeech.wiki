@@ -4,7 +4,7 @@
 
 * **Announcements**
   * Journal Club
-    * Rishi _Walking backwards on Sesame Street_ - An evaluation of context independent word vectors derivces from context dependent ones
+    * Rishi _Walking backwards on Sesame Street_ - An evaluation of context independent word vectors derived from context dependent ones
   * Register for a conference if you want:
     * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
     * [NeurIPS](https://nips.cc/)
