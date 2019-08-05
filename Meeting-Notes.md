@@ -3,7 +3,7 @@
 ## Agenda (05/08/2019)
 
 * **Announcements**
-  * Asking Rishi for Journal Club presentation
+  * Asking Rishi if he can present for the Journal Club
 
 * **Review of on-going work**
   * **Eren (PTO)**
