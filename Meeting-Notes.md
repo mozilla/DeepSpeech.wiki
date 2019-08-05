@@ -13,13 +13,13 @@
 * **Review of on-going work**
   * **Eren (PTO)**
 
+  * **Alex(PTO)**
+
   * **Reuben**
     * TTS C/C++ API
     * Landed CuDNN RNN PR
     * Fixed TF 1.14 regression
     * Baseline Mandarin grapheme runs
-
-  * **Alex(PTO)**
 
   * **Tilman**
     * Forced alignment
