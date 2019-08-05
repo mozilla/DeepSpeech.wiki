@@ -3,7 +3,8 @@
 ## Agenda (05/08/2019)
 
 * **Announcements**
-  * Asking Rishi if he can present for the Journal Club
+  * Rishi will present for the Journal Club this week
+  * Interspeech 2019 and or NeurIPS...
 
 * **Review of on-going work**
   * **Eren (PTO)**
