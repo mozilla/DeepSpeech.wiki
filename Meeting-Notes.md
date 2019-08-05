@@ -3,7 +3,8 @@
 ## Agenda (05/08/2019)
 
 * **Announcements**
-  * Rishi will present his research _Walking backwards on Sesame Street_ for the Journal Club this week
+  * Journal Club
+    * Rishi _Walking backwards on Sesame Street_ Context independent word vectors from context dependent ones
   * Register for a conference if you want:
     * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
     * [NeurIPS](https://nips.cc/)
