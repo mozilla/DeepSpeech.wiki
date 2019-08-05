@@ -4,7 +4,7 @@
 
 * **Announcements**
   * Rishi will present for the Journal Club this week
-  * [Interspeech 2019](https://interspeech2019.org/program/schedule/) and or NeurIPS...
+  * [Interspeech 2019](https://interspeech2019.org/program/schedule/) and or [NeurIPS](https://nips.cc/)...
 
 * **Review of on-going work**
   * **Eren (PTO)**
