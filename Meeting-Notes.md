@@ -20,11 +20,7 @@
     * TTS C/C++ API
     * Baseline Mandarin grapheme runs
 
-  * **Tilman**
-    * Forced alignment
-      * Writing README for repo
-      * Finishing up alpha version
-      * Recursive split/decent approach for remaining short/bad-matches
+  * **Tilman (PTO)**
 
   * **Kelly**
     * Working w/Google W3C on modifications to the Web Speech API
