@@ -1,5 +1,40 @@
 # DeepSpeech Weekly
 
+## Agenda (12/08/2019)
+
+* **Announcements**
+  * Journal Club on PTO, conflicts with ET Monthly All Hands
+  * Register for a conference if you want:
+    * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
+    * [NeurIPS](https://nips.cc/)
+    * ...
+
+* **Review of on-going work**
+  * **Eren**
+    * Just back from PTO
+
+  * **Alex**
+    * Just back from PTO
+
+  * **Reuben**
+    * TTS C/C++ API
+    * Baseline Mandarin grapheme runs
+
+  * **Tilman**
+    * Forced alignment
+      * Writing README for repo
+      * Finishing up alpha version
+      * Recursive split/decent approach for remaining short/bad-matches
+
+  * **Kelly**
+    * Working w/Google W3C on modifications to the Web Speech API
+    * Working on SNAFU ApS vs GmbH
+      * Got PIC number validated
+      * In the process of getting LEAR appointment
+    * Preping for Celtic Language Technology Workshop
+    * New H2020 grants legwork
+    * Ordering new worker servers
+
 ## Agenda (05/08/2019)
 
 * **Announcements**
