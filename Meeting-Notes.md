@@ -1,5 +1,37 @@
 # DeepSpeech Weekly
 
+## Agenda (19/08/2019)
+
+* **Announcements**
+  * Register for a conference if you want:
+    * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
+    * [NeurIPS](https://nips.cc/)
+
+* **Review of on-going work**
+  * **Eren**
+    * Merging gradual training (gradual decrease of r-value during training)
+    * In the dev branch, waiting for tests before merging into master
+    * Started work on German dataset again
+    * Decided to have a demo model for Telekom
+    * If demo goes well we'll be better able to record a better German dataset
+
+  * **Alex** (did not attend)
+
+  * **Reuben**
+    * TTS C/C++ API
+    * Baseline Mandarin grapheme runs
+    * Decoder refactor
+
+  * **Tilman**
+    * Forced alignment
+    * Working on edge cases from alignemnt algorithm to deal with weaknesses in STT model
+    * Finished the README for aligner and some related polish work
+    * Parallelizing DeepSpeech transcription process
+    * Then will start testing with a subset of the NPR data
+
+  * **Kelly** (Celtic Language Technology Workshop)
+
+
 ## Agenda (12/08/2019)
 
 * **Announcements**
