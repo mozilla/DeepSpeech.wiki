@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (26/08/2019)
+
+* **Announcements**
+  * Register for a conference if you want:
+    * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
+    * [NeurIPS](https://nips.cc/)
+
+* **Review of on-going work**
+  * **Eren**
+    * Testing new non-linearity
+    * Got server setup and set uot to others for DE TTS
+    * Working on getting VCTK data set working
+    * Talking to Vestel on possible partnership
+
+  * **Alex** (did not attend)
+
+  * **Reuben**
+    * TTS C/C++ API
+    * Baseline Mandarin grapheme runs
+    * Decoder refactor
+
+  * **Tilman**
+    * Forced alignment
+    * Working on edge cases from alignemnt algorithm to deal with weaknesses in STT model
+    * Finished the README for aligner and some related polish work
+    * Parallelizing DeepSpeech transcription process
+    * Started testing with a subset of the NPR data
+
+  * **Kelly**
+    * Catching up on email
+    * Celtic Language Technology Workshop Keynote
+    * The Next Web/Common Voice interview
+    * EU NMT grant contractural work
+      * Finding out how the contract should be changed
+      * Becoming LEAR got GmbH
+      * Writing letter for ApS to leave grant
+      * Gathering documents required for the GmbH to sign to enter the grant
+    * Getting Firefox build setup to integrate the Edinburgh's NMT engine server-side
+
 ## Agenda (19/08/2019)
 
 * **Announcements**
