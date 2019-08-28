@@ -190,3 +190,126 @@ In [51]: !build_binary trie zh.arpa zh.binary
 
 In [52]: !~/Development/tensorflow/bazel-bin/native_client/generate_trie data/alphabet.txt zh.binary zh.trie
 ```
+
+
+### Byte Error Rate patch
+
+```diff
+diff --git a/bin/run-ldc93s1.sh b/bin/run-ldc93s1.sh
+index 2454ac7..6eb8d4e 100755
+--- a/bin/run-ldc93s1.sh
++++ b/bin/run-ldc93s1.sh
+@@ -25,7 +25,7 @@ python -u DeepSpeech.py --noshow_progressbar \
+   --test_files data/ldc93s1/ldc93s1.csv \
+   --train_batch_size 1 \
+   --test_batch_size 1 \
+-  --n_hidden 256 \
+-  --epochs 200 \
++  --n_hidden 100 \
++  --epochs 400 \
+   --checkpoint_dir "$checkpoint_dir" \
+   "$@"
+diff --git a/evaluate.py b/evaluate.py
+index af46398..0559624 100755
+--- a/evaluate.py
++++ b/evaluate.py
+@@ -124,21 +124,23 @@ def evaluate(test_csvs, create_model, try_loading):
+ 
+             bar.finish()
+ 
+-            wer, cer, samples = calculate_report(wav_filenames, ground_truths, predictions, losses)
++            wer, cer, ber, samples = calculate_report(wav_filenames, ground_truths, predictions, losses)
+             mean_loss = np.mean(losses)
+ 
+             # Take only the first report_count items
+             report_samples = itertools.islice(samples, FLAGS.report_count)
+ 
+-            print('Test on %s - WER: %f, CER: %f, loss: %f' %
+-                  (dataset, wer, cer, mean_loss))
++            print('Test on %s - WER: %f, CER: %f, BER: %f, loss: %f' %
++                  (dataset, wer, cer, ber, mean_loss))
+             print('-' * 80)
+             for sample in report_samples:
+-                print('WER: %f, CER: %f, loss: %f' %
+-                      (sample.wer, sample.cer, sample.loss))
++                print('WER: %f, CER: %f, BER: %f, loss: %f' %
++                      (sample.wer, sample.cer, sample.ber, sample.loss))
+                 print(' - wav: file://%s' % sample.wav_filename)
+-                print(' - src: "%s"' % sample.src)
+-                print(' - res: "%s"' % sample.res)
++                print(' - src: %s' % sample.src)
++                print(' - src_d: "%s"' % sample.src_d)
++                print(' - res: %s' % sample.res)
++                print(' - res_d: "%s"' % sample.res_d)
+                 print('-' * 80)
+ 
+             return samples
+diff --git a/util/evaluate_tools.py b/util/evaluate_tools.py
+index ed69578..1d6db78 100644
+--- a/util/evaluate_tools.py
++++ b/util/evaluate_tools.py
+@@ -26,28 +26,43 @@ def wer_cer_batch(samples):
+     """
+     wer = sum(s.word_distance for s in samples) / sum(s.word_length for s in samples)
+     cer = sum(s.char_distance for s in samples) / sum(s.char_length for s in samples)
++    ber = sum(s.byte_distance for s in samples) / sum(s.byte_length for s in samples)
+ 
+     wer = min(wer, 1.0)
+     cer = min(cer, 1.0)
++    ber = min(ber, 1.0)
+ 
+-    return wer, cer
++    return wer, cer, ber
+ 
+ 
+ def process_decode_result(item):
+     wav_filename, ground_truth, prediction, loss = item
+-    char_distance = levenshtein(ground_truth, prediction)
+-    char_length = len(ground_truth)
+-    word_distance = levenshtein(ground_truth.split(), prediction.split())
+-    word_length = len(ground_truth.split())
++    byte_distance = levenshtein(ground_truth, prediction)
++    byte_length = len(ground_truth)
++
++    ground_truth_d = ground_truth.decode('utf8', errors='replace')
++    prediction_d = prediction.decode('utf8', errors='replace')
++
++    char_distance = levenshtein(ground_truth_d, prediction_d)
++    char_length = len(ground_truth_d)
++
++    word_distance = levenshtein(ground_truth_d.split(), prediction_d.split())
++    word_length = len(ground_truth_d.split())
++
+     return AttrDict({
+         'wav_filename': wav_filename,
+         'src': ground_truth,
++        'src_d': ground_truth_d,
+         'res': prediction,
++        'res_d': prediction_d,
+         'loss': loss,
++        'byte_distance': byte_distance,
++        'byte_length': byte_length,
+         'char_distance': char_distance,
+         'char_length': char_length,
+         'word_distance': word_distance,
+         'word_length': word_length,
++        'ber': byte_distance / byte_length,
+         'cer': char_distance / char_length,
+         'wer': word_distance / word_length,
+     })
+@@ -62,7 +77,7 @@ def calculate_report(wav_filenames, labels, decodings, losses):
+     samples = pmap(process_decode_result, zip(wav_filenames, labels, decodings, losses))
+ 
+     # Getting the WER and CER from the accumulated edit distances and lengths
+-    samples_wer, samples_cer = wer_cer_batch(samples)
++    samples_wer, samples_cer, samples_ber = wer_cer_batch(samples)
+ 
+     # Order the remaining items by their loss (lowest loss on top)
+     samples.sort(key=lambda s: s.loss)
+@@ -70,4 +85,4 @@ def calculate_report(wav_filenames, labels, decodings, losses):
+     # Then order by WER (highest WER on top)
+     samples.sort(key=lambda s: s.wer, reverse=True)
+ 
+-    return samples_wer, samples_cer, samples
++    return samples_wer, samples_cer, samples_ber, samples
+```
