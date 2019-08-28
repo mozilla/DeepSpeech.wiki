@@ -195,20 +195,6 @@ In [52]: !~/Development/tensorflow/bazel-bin/native_client/generate_trie data/al
 ### Byte Error Rate patch
 
 ```diff
-diff --git a/bin/run-ldc93s1.sh b/bin/run-ldc93s1.sh
-index 2454ac7..6eb8d4e 100755
---- a/bin/run-ldc93s1.sh
-+++ b/bin/run-ldc93s1.sh
-@@ -25,7 +25,7 @@ python -u DeepSpeech.py --noshow_progressbar \
-   --test_files data/ldc93s1/ldc93s1.csv \
-   --train_batch_size 1 \
-   --test_batch_size 1 \
--  --n_hidden 256 \
--  --epochs 200 \
-+  --n_hidden 100 \
-+  --epochs 400 \
-   --checkpoint_dir "$checkpoint_dir" \
-   "$@"
 diff --git a/evaluate.py b/evaluate.py
 index af46398..0559624 100755
 --- a/evaluate.py
