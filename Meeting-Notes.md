@@ -12,7 +12,7 @@
     * Working on speaker vocoder, trying to overfit test set
     * Got multi-speaker working well
 
-  * **Alex** (did not attend)
+  * **Alex** (PTO)
 
   * **Reuben**
     * Baseline Mandarin grapheme runs
