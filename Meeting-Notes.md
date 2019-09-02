@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (02/09/2019)
+
+* **Announcements**
+  * Register for a conference if you want:
+    * [Interspeech 2019](https://interspeech2019.org/program/schedule/)
+    * [NeurIPS](https://nips.cc/)
+
+* **Review of on-going work**
+  * **Eren**
+    * Working on speaker vocoder, trying to overfit test set
+    * Got multi-speaker working well
+
+  * **Alex** (did not attend)
+
+  * **Reuben**
+    * Baseline Mandarin grapheme runs
+    * Testing data augmentation
+    * Profiling native client
+
+  * **Tilman**
+    * Forced alignment
+    * Started testing with a subset of the NPR data
+    * Almost finished transcribing NPR data
+
+  * **Kelly**
+    * New servers on order should be built in 3 weeks
+    * Working with OI over Mandarin data set mitigation plan
+    * Debugging German Firefox build with Edinburgh NMT addition
+    * Reviewing rasa's approach to conversational AI 
+      * Read "Rasa: Open Source Language Understanding and Dialog Management"
+      * Read "Few-Shot Generalization Across Dialog Tasks"
+      * Went through getting started tutorial
+      * Going through STT/TTS tutorial
+    * EU NMT grant contractural work
+      * Getting C. Beard sign the GA Declaration + Accession Form
+      * Getting the Opinion Letter of the Leaving Beneficiary signed by the ApS
+
 ## Agenda (26/08/2019)
 
 * **Announcements**
