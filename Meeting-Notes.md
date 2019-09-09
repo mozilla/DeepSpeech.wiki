@@ -1,5 +1,39 @@
 # DeepSpeech Weekly
 
+## Agenda (09/09/2019)
+
+* **Announcements**
+  * N/A
+
+* **Review of on-going work**
+  * **Eren (OOO)**
+    * Implement voice encoder 
+    * Trained the voice encoder with LibriTTS
+    * Phoneme alingments with attention
+    * Implement Duration Predictor
+    * Implemented VCTK loader
+
+  * **Alex** (PTO)
+
+  * **Reuben**
+    * Baseline Mandarin grapheme runs
+    * Testing data augmentation
+    * API cleanup
+
+  * **Tilman**
+    * First NPR forced alignment done!
+
+  * **Kelly**
+    * New servers on order should be built in 3 weeks
+    * First version of Firefox build with Edinburgh NMT addition
+    * Preparing for Meta Forum 2019 - European Language Grid conference
+      * Designing poster
+      * Purchasing poster holder
+      * Getting poster printed
+    * EU NMT grant contractural work
+      * Getting C. Beard sign the GA Declaration + Accession Form
+      * Getting the Opinion Letter of the Leaving Beneficiary signed by the ApS
+
 ## Agenda (02/09/2019)
 
 * **Announcements**
