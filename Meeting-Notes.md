@@ -22,7 +22,7 @@
     * API cleanup
 
   * **Tilman**
-    * First NPR forced alignment done!
+    * First NPR forced alignment run done!
 
   * **Kelly**
     * New servers on order should be built in 3 weeks
