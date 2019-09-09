@@ -3,7 +3,7 @@
 ## Agenda (09/09/2019)
 
 * **Announcements**
-  * N/A
+  * N/A?
 
 * **Review of on-going work**
   * **Eren (OOO)**
