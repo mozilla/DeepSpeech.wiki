@@ -18,6 +18,7 @@
   * **Reuben**
     * Baseline Mandarin grapheme runs
     * Testing data augmentation
+    * Data augmentation PR
     * API cleanup
 
   * **Tilman**
