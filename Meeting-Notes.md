@@ -13,7 +13,7 @@
     * Implement Duration Predictor
     * Implemented VCTK loader
 
-  * **Alex** (PTO)
+  * **Alex (PTO)**
 
   * **Reuben**
     * Baseline Mandarin grapheme runs
