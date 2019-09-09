@@ -7,11 +7,9 @@
 
 * **Review of on-going work**
   * **Eren (OOO)**
-    * Implement voice encoder 
-    * Trained the voice encoder with LibriTTS
-    * Phoneme alingments with attention
+    * Multi-speaker embedding
+    * Multi-headed attention test
     * Implement Duration Predictor
-    * Implemented VCTK loader
 
   * **Alex (PTO)**
 
