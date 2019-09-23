@@ -11,9 +11,10 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Multi-speaker embedding
-    * Multi-headed attention test
     * Implement Duration Predictor
+    * Train Duration Predictor 
+    * Compute phoneme alingments with attention
+    * Try multi-head attention
 
   * **Alex**
     * Documentation
