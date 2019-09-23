@@ -18,7 +18,7 @@
   * **Alex**
     * Unified documentation!
     * Examples now run in PR's!
-    * RPi4 work. Realtime!
+    * RPi4 works in realtime!
 
   * **Reuben**
     * Baseline Mandarin grapheme runs
