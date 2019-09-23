@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (23/09/2019)
+
+* **Announcements**
+  * London ReWork
+  * Interspeech
+  * Meta-Fourm
+  * New H2020 Grant
+  * New server delivered
+
+* **Review of on-going work**
+  * **Eren**
+    * Multi-speaker embedding
+    * Multi-headed attention test
+    * Implement Duration Predictor
+
+  * **Alex**
+    * Documentation
+    * RPi4 work
+
+  * **Reuben**
+    * Baseline Mandarin grapheme runs
+    * Testing data augmentation
+    * Augmentation documentation
+
+  * **Tilman**
+    * First NPR forced alignment run done!
+    * Fixing some data problems
+
+  * **Kelly**
+    * ICLR 2020
+      * Writing/revising submission with Rishi
+    * LPSS 2020
+      * Writing submission
+    * Preparing for Meta Forum 2019 - European Language Grid conference
+      * Getting poster printed
+      * Preparing talk
+    * EU NMT grant contractural work
+      * Got C. Beard sign the GA Declaration + Accession Form
+      * Got the Opinion Letter of the Leaving Beneficiary signed by the ApS
+
 ## Agenda (09/09/2019)
 
 * **Announcements**
