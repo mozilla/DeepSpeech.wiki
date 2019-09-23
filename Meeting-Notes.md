@@ -16,8 +16,9 @@
     * Try multi-head attention
 
   * **Alex**
-    * Documentation
-    * RPi4 work
+    * Documentation!
+    * Examples now run in PR's!
+    * RPi4 work. Realtime!
 
   * **Reuben**
     * Baseline Mandarin grapheme runs
