@@ -6,7 +6,6 @@
   * London ReWork
   * Interspeech
   * Meta-Fourm
-  * New H2020 Grant
   * New server delivered
 
 * **Review of on-going work**
@@ -40,6 +39,7 @@
     * EU NMT grant contractural work
       * Got C. Beard sign the GA Declaration + Accession Form
       * Got the Opinion Letter of the Leaving Beneficiary signed by the ApS
+    * New H2020 Grant
 
 ## Agenda (09/09/2019)
 
