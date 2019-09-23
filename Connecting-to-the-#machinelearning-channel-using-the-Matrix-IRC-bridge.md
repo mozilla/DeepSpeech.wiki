@@ -1,7 +1,7 @@
 Since Mozilla IRCCloud is dying, here's how to replace it with Riot.IM:
 
-1. Create an account/validate it/etc at https://riot.im/app/
 1. Change your nickname on IRCCloud to something else
+1. Create an account/validate it/etc at https://riot.im/app/
 1. Once into the main chat UI, start a conversation with the following account (not room): @mozilla-irc:matrix.org
 1. Change your nickname using `!nick nickname`
 1. Start a conversation with the following account (not room): @mozilla_NickServ:matrix.org
