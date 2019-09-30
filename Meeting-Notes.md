@@ -19,7 +19,6 @@
   * **Reuben**
     * UTF-8 Mandarin training runs with Magicdata
     * Creating Mandarin LM from Wikipedia
-    * 
 
   * **Tilman**
     * First NPR training run
