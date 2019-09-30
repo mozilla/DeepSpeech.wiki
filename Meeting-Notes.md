@@ -20,8 +20,9 @@
 
   * **Reuben**
     * Tackled the UTF-8 decoder head-on
+    * UTF-8 close to grapheme performance
     * UTF-8 Mandarin training runs with Magicdata
-    * Creating Mandarin LM from Wikipedia
+    * Creating Mandarin LM from Wikipedia using CV scripts
 
   * **Tilman**
     * First NPR training run
