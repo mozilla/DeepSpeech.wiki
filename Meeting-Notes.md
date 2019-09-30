@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (30/09/2019)
+
+* **Announcements**
+  * Regisetr for All-Hands!
+
+* **Review of on-going work**
+  * **Eren**
+    * Implement Duration Predictor
+    * Train Duration Predictor 
+    * Compute phoneme alingments with attention
+    * Try multi-head attention
+
+  * **Alex**
+    * Unified documentation!
+    * Examples now run in PR's!
+    * RPi4 works in realtime!
+
+  * **Reuben**
+    * Baseline Mandarin grapheme runs
+    * Testing data augmentation
+    * Augmentation documentation
+
+  * **Tilman**
+    * First NPR forced alignment run done!
+    * Fixing some data problems
+
+  * **Kelly**
+    * ICLR 2020
+      * Writing/revising submission with Rishi
+    * LPSS 2020
+      * Writing submission
+    * Preparing for Meta Forum 2019 - European Language Grid conference
+      * Getting poster printed
+      * Preparing talk
+    * EU NMT grant contractural work
+      * Got C. Beard sign the GA Declaration + Accession Form
+      * Got the Opinion Letter of the Leaving Beneficiary signed by the ApS
+    * New H2020 Grant
+
 ## Agenda (23/09/2019)
 
 * **Announcements**
