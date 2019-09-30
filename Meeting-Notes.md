@@ -15,8 +15,7 @@
   * **Alex**
     * Trying to work around the duplication problems in French Common Voice (Duplicates hurt WER a lot)
     * Integrating DeepSpeech into WebThings for on-device STT
-    * Evaluating M-AILABS dataset for French
-    * Integrating Deep Speech into WebThings
+    * Evaluating M-AILABS dataset for French (Looking good fot STT use)
     * Taskcluster: Fixing disk space issue on macOS
 
   * **Reuben**
