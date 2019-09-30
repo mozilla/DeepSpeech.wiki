@@ -43,8 +43,10 @@
       * Wrote [document](https://github.com/browsermt/coordination/blob/master/docs/D6_1_Basic_Firefox_Integration.pdf) for deliverable D6.1, [code](https://github.com/browsermt/firefox/tree/D6.1-Basic-Firefox-Integration) for Firefox integration, and [video](https://youtu.be/ptmLzVeU0dk?vq=hd2160) of it working.
     * New H2020 Grant
       * Writing grant
-      * Organizing meetup of coallition
+      * Organizing meetup of coalition
       * Organizing funds for Intelligentsia to help with grant writing
+   * Branding "Kickoff" meeting for TTS and STT
+   * 100k hours engineering sync up meeting
 
 ## Agenda (23/09/2019)
 
