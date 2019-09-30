@@ -3,7 +3,7 @@
 ## Agenda (30/09/2019)
 
 * **Announcements**
-  * Regisetr for All-Hands!
+  * Register for All-Hands!
 
 * **Review of on-going work**
   * **Eren**
