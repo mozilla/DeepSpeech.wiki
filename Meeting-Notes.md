@@ -33,6 +33,7 @@
       * Finshed submission with Rishi
     * LPSS 2020
       * Writing submission
+      * Preparing plenary 
     * Preparing for Meta Forum 2019 - European Language Grid conference
       * Got poster printed
       * Preparing talk
