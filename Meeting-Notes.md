@@ -41,6 +41,7 @@
     * EU NMT grant contractural work
       * Sent grant amendment (Aps to GmbH) to EU waiting on them to approve
       * Wrote [document](https://github.com/browsermt/coordination/blob/master/docs/D6_1_Basic_Firefox_Integration.pdf) for deliverable D6.1, [code](https://github.com/browsermt/firefox/tree/D6.1-Basic-Firefox-Integration) for Firefox integration, and [video](https://youtu.be/ptmLzVeU0dk?vq=hd2160) of it working.
+      * Monthly finance report/time cards
     * New H2020 Grant
       * Writing grant
       * Organizing meetup of coalition
