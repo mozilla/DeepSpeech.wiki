@@ -19,6 +19,7 @@
     * Taskcluster: Fixing disk space issue on macOS
 
   * **Reuben**
+    * Tackled the UTF-8 decoder head-on
     * UTF-8 Mandarin training runs with Magicdata
     * Creating Mandarin LM from Wikipedia
 
