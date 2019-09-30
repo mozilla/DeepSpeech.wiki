@@ -7,37 +7,42 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Implement Duration Predictor
-    * Train Duration Predictor 
-    * Compute phoneme alingments with attention
-    * Try multi-head attention
+    * Enabled using multiple datasets for TTS
+    * Training Tacotron2 with x-vectors
 
   * **Alex**
-    * Unified documentation!
-    * Examples now run in PR's!
-    * RPi4 works in realtime!
+    * Evaluating M-AILABS dataset for French
+    * Integrating Deep Speech into WebThings
+    * Tring to work around the duplication problem in French Common Voice
+    * Taskcluster: Fixing disk space issue on macOS
 
   * **Reuben**
-    * Baseline Mandarin grapheme runs
-    * Testing data augmentation
-    * Augmentation documentation
+    * UTF-8 Mandarin training runs with Magicdata
+    * Creating Mandarin LM from Wikipedia
+    * 
 
   * **Tilman**
-    * First NPR forced alignment run done!
-    * Fixing some data problems
+    * First NPR training run
+    * Writing German importers for
+      * "Spoken Wikipedia Corpora"
+      * "German Distant Speech Corpus (TUDA)"
+      * ...
 
   * **Kelly**
     * ICLR 2020
-      * Writing/revising submission with Rishi
+      * Finshed submission with Rishi
     * LPSS 2020
       * Writing submission
     * Preparing for Meta Forum 2019 - European Language Grid conference
-      * Getting poster printed
+      * Got poster printed
       * Preparing talk
     * EU NMT grant contractural work
-      * Got C. Beard sign the GA Declaration + Accession Form
-      * Got the Opinion Letter of the Leaving Beneficiary signed by the ApS
+      * Sent grant amendment (Aps to GmbH) to EU waiting on them to approve
+      * Wrote document for deliverable D6.1, [code](https://github.com/browsermt/firefox/tree/D6.1-Basic-Firefox-Integration) for Firefox integration, and [video](https://youtu.be/ptmLzVeU0dk?vq=hd2160) of it working.
     * New H2020 Grant
+      * Writing grant
+      * Organizing meetup of coallition
+      * Organizing funds for Intelligentsia to help with grant writing
 
 ## Agenda (23/09/2019)
 
