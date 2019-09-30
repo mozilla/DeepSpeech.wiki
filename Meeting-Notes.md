@@ -7,8 +7,10 @@
 
 * **Review of on-going work**
   * **Eren**
+    * Working on multi-speaker model (Got 900 speakers working, females work better)
     * Enabled using multiple datasets for TTS
     * Training Tacotron2 with x-vectors
+    * Looking to move to TF2.0
 
   * **Alex**
     * Evaluating M-AILABS dataset for French
