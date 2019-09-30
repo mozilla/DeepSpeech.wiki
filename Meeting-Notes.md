@@ -15,7 +15,7 @@
   * **Alex**
     * Evaluating M-AILABS dataset for French
     * Integrating Deep Speech into WebThings
-    * Tring to work around the duplication problem in French Common Voice
+    * Trying to work around the duplication problems in French Common Voice
     * Taskcluster: Fixing disk space issue on macOS
 
   * **Reuben**
