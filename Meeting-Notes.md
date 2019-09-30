@@ -45,8 +45,8 @@
       * Writing grant
       * Organizing meetup of coalition
       * Organizing funds for Intelligentsia to help with grant writing
-   * Branding "Kickoff" meeting for TTS and STT
-   * 100k hours engineering sync up meeting
+    * Branding "Kickoff" meeting for TTS and STT
+    * 100k hours engineering sync up meeting
 
 ## Agenda (23/09/2019)
 
