@@ -25,7 +25,7 @@
     * Creating Mandarin LM from Wikipedia using CV scripts
 
   * **Tilman**
-    * First NPR training run
+    * First NPR training run!
     * Writing German importers for
       * "Spoken Wikipedia Corpora"
       * "German Distant Speech Corpus (TUDA)"
