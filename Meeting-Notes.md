@@ -1,5 +1,38 @@
 # DeepSpeech Weekly
 
+## Agenda (07/10/2019)
+
+* **Announcements**
+  * 
+
+* **Review of on-going work**
+  * **Eren** traveling to conference
+
+  * **Alex**
+    * Refactoring of documentation to RST format
+    * Looking into memory leaks reported by Carlos
+    * Landed m-AI Labs importer
+    * Working on French model with m-AI Labs dataset
+
+  * **Reuben**
+    * Creating Mandarin LM from Wikipedia using CV scripts
+      * LM leads to very marginal improvement in CER
+      * Latin alphabet being present in LM vocabulary biases decoder towards beams with Latin characters because they get scored first
+      * Building the LM from the same data but excluding Latin characters to see how big the impact is
+      * Depending on results need to think about how to make the model handle Latin alphabets for things like brand names, country names, etc.
+    * Trying (unsuccessfully) to replicate the weirdly low validation loss from 5127 run (compared to test loss)
+
+  * **Tilman**
+    * First NPR training run!
+      * Investigating weird results from 5127 run: high test WER, high test loss compared to validation
+    * Writing German importers for
+      * "Spoken Wikipedia Corpora" <- focusing on this one, kind of complicated to import
+      * "German Distant Speech Corpus (TUDA)"
+      * ...
+
+  * **Kelly** Traveling to Meta Forum
+
+
 ## Agenda (30/09/2019)
 
 * **Announcements**
