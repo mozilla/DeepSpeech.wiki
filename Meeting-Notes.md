@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (14/10/2019)
+
+* **Announcements**
+  * At Meta-Fourm Mozilla won the Meta Seal of Recognition
+
+* **Review of on-going work**
+  * **Eren**
+    * Train Tacotron with x-vectors
+    * Implementing different TTS architectures (Nx conv encoder)
+    * Implementing TTS in TF 2.0
+
+  * **Alex**
+    * PR for exposing LM parameters
+    * Creating a french model v0.3
+    * Experimenting with metadata for tflite
+
+  * **Reuben**
+    * Experiments with Mandarin data from OI
+    * Adapting scorer clean-up patches to replace current character-level code paths with codepoint-level logic + utf-8 instead
+    * Testing 5127 checkpoint against other datasets
+    * Re-testing utf-8 checkpoints with test/export graph fix
+    * pt-BR training runs after reducing sentence duplication in the dataset
+    * Importing CV 2.0 English in the cluster
+    * Improving how native client handles sample rates
+
+  * **Tilman**
+    * Spoken Wikipedia  data/importer
+    * Prepating statistics about LibriVox
+
+  * **Kelly**
+    * EU 9 month review
+    * Server installation
+    * Recommendation for Rishi
+    * Letter of support for EAR proposal
+    * SIFIS-Home H2020 grant proposal
+    * AIZEN H2020 grant proposal
+    * Preparing for 2020 planing meeting at MV next week
+    * Writing ApS Termination Report for NMT H2020 grant
+
 ## Agenda (07/10/2019)
 
 * **Announcements**
