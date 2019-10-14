@@ -18,7 +18,7 @@
     * WS API 2 out of 3 positive reviews!
     * PR for exposing LM parameters
     * Creating a french model v0.3
-    * Experimenting with metadata for tflite
+    * Experimenting with metadata for tflite, e.g. graph version
 
   * **Reuben**
     * Experiments with Mandarin data from OI
