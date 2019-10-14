@@ -14,6 +14,8 @@
     * Implementing TTS in TF 2.0
 
   * **Alex**
+    * WS API Patch work with A and R
+    * WS API 2 out of 3 positive reviews!
     * PR for exposing LM parameters
     * Creating a french model v0.3
     * Experimenting with metadata for tflite
