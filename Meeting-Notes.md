@@ -4,6 +4,8 @@
 
 * **Announcements**
   * At Meta-Fourm Mozilla won the Meta Seal of Recognition
+  * Server installation this week!
+  * Power going out in the Berlin office Wed/Thur nights, but **not** in the server rooms!
 
 * **Review of on-going work**
   * **Eren**
