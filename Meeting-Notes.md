@@ -1,5 +1,48 @@
 # DeepSpeech Weekly
 
+## Agenda (21/10/2019)
+
+* **Announcements**
+  * Some nodes' GPUs are falling off the PCIe bus (2 or 3 GPUs)
+
+* **Review of on-going work**
+  * **Eren**
+    * TF2 implementatin of DeepSpeech
+      * Started training on multi-GPU (on local machine)
+      * Then will try the cluster
+    * Forward-backwards attention still training
+    * Fixed some workstation problems
+    * Will continue experiments on TTS
+    * Train Tacotron with x-vectors
+      * Not good quality
+
+  * **Alex**
+    * Fixed client memory leak last week
+      * Valgrind is completely happy with our code now
+    * Using feeding code to extract a representative dataset for TFLite quantization
+    * Submitted and got accepted to talk at an event about Common Voice and DeepSpeech. Event is on 16/11/2019.
+    * Contacted by French company interested in using DeepSpeech in their products for people with a hearing impairment.
+    * Benchmarking different batch sizes with CuDNN RNN and French data.
+    * Disabling early stopping and training for longer helps the accuracy of the French model (WER 9.5% w/ 15 epochs -> 7.5% w/ 20 epochs).
+
+  * **Reuben**
+    * Experiments with Mandarin data from OI
+      * Re-importing from scratch with all checks and clean-up passes in a single script to make sure nothing is left out.
+      * Then OI can use the script to check the data as it's provided by the vendor.
+    * Adapting scorer clean-up patches to replace current character-level code paths with codepoint-level logic + utf-8 instead
+    * Re-testing utf-8 checkpoints with test/export graph fix (need to re-test baseline)
+
+  * **Tilman**
+    * Cluster set-up last week went smoothly
+    * Today realized some GPUs are dropping off the PCIe bus
+      * Doing some stress tests
+      * Conterintuitively things seem more stable under stress, but need more testing
+    * Did some binary search for max batch size on new machines, seems like we can get 180 on the Q6000
+    * Talked to lawyers about German copyright(-equivalent) law
+    * Thinking about presenting about online hard example mining in Journal Club next week
+
+  * **Kelly** Did not attend
+
 ## Agenda (14/10/2019)
 
 * **Announcements**
