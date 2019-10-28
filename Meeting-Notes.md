@@ -4,6 +4,7 @@
 
 * **Announcements**
   * 2020 Planning Meeting
+  * All-Hands demos?
 
 * **Review of on-going work**
   * **Eren**
