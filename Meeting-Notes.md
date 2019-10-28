@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (28/10/2019)
+
+* **Announcements**
+  * 2020 Planning Meeting
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS w/TF (Slow)
+    * Merging bidirectional TTS decoder
+
+  * **Alex**
+    * Fixed framabook and wikisource data extractors for unicode normalization
+    * Fixing evaluate_tflite
+    * Running a non-optimized french model for WER comparision of representative_dataset usage
+
+  * **Reuben**
+    * Landing UTF-8 changes
+      * Merged and rebased preliminary changes 
+      * Replacing current character-based mode with UTF-8 mode
+      * Shift byte values by 1 to keep alphabet size 256
+    * Writing blog post about new things in DeepSpeech 0.6.0
+    * Experiments with Mandarin data from OI
+
+  * **Tilman**
+    * Importer fixes
+    * Importing CV-de, M-AILABS, SWC and TUDA on cluster
+    * Thinking about presenting about online hard example mining in Journal Club next week
+
+  * **Kelly**
+    * Voice 2020 planning
+      * 2 day planning meeting
+      * Writing up 2020 OKR's
+    * New H2020 grants legwork
+      * Writing up grant for secure WoT work including on-device STT
+      * Writing up grant for AIZEN, PhD "interns" at Mozilla
+    * Helping security group navigate H2020 grants
+
 ## Agenda (21/10/2019)
 
 * **Announcements**
