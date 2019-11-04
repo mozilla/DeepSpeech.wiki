@@ -4,7 +4,7 @@
 
 * **Announcements**
   * All-Hands demos?
-  * TODO's for 0.6.0 Release
+  * Release 0.6.0 TODO's
     * Blog post
     * Release notes
     * Language model from new corpus?
