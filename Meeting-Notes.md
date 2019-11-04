@@ -1,5 +1,47 @@
 # DeepSpeech Weekly
 
+## Agenda (04/11/2019)
+
+* **Announcements**
+  * All-Hands demos?
+  * TODO's for 0.6.0 Release
+    * Blog post
+    * Release notes
+    * Language model from new corpus?
+    * Train model using latest Common Voice
+  * 1.0 Before All-Hands?
+
+* **Review of on-going work**
+  * **Eren**
+    * Evaluating different TTS architectures (N x Conv Encoder for different N)
+    * Fine tuning with a small corpus (Attention fails)
+    * Implementing TTS in TF 2.0 for deployment (TF2 needs more to make TTS on par with pytorch.)
+    * Forward backward decoder training
+    * Looking again at Location-Relative Attention Mechanisms
+
+  * **Alex**
+    * Taskcluster migration
+
+  * **Reuben**
+    * Landing UTF-8 changes (Replacing current character-based mode with UTF-8 mode)
+    * Experimenting with OpenWebText corpus for LM
+    * Blog post about DeepSpeech 0.6.0
+    * Experiments with Mandarin data from OI (Test model quality)
+    * Optimizing UTF-8 training code
+
+  * **Tilman**
+    * Imported all German data to server
+    * Preping for test epoch of all German data
+    * Building German LM
+    * Uplifting transcribe.py to work with calatog files
+
+  * **Kelly**
+    * New H2020 IoT grant legwork (Writing proposal, due November 19th)
+    * Preparing talk for LPSS 
+    * Organizing CV demo for LT4All conference
+    * Bergamot WebSite (Re-working the partner page)
+    * New H2020 grant proposal "AIZEN" (Writing proposal, due November 19th)
+
 ## Agenda (28/10/2019)
 
 * **Announcements**
