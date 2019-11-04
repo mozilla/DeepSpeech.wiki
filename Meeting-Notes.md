@@ -25,6 +25,7 @@
 
   * **Alex**
     * Taskcluster migration
+    * TFLite representative data set optimization does not optimize
 
   * **Reuben**
     * Landing UTF-8 changes (Replacing current character-based mode with UTF-8 mode)
