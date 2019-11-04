@@ -9,6 +9,7 @@
     * Release notes
     * Language model from new corpus?
     * Train model using latest Common Voice
+    * Benchmark model using latest Common Voice
   * 1.0 Before All-Hands?
 
 * **Review of on-going work**
