@@ -29,6 +29,7 @@
 
   * **Reuben**
     * Landing UTF-8 changes (Replacing current character-based mode with UTF-8 mode)
+    * Embedded alphabet in model!
     * Experimenting with OpenWebText corpus for LM
     * Blog post about DeepSpeech 0.6.0
     * Experiments with Mandarin data from OI (Test model quality)
