@@ -11,6 +11,9 @@
     * Train model using latest Common Voice
     * Benchmark model using latest Common Voice
   * 1.0 Before All-Hands?
+    * Downloader for models?
+    * Downloader allows for 3rd parties?
+    * ...
 
 * **Review of on-going work**
   * **Eren**
