@@ -13,11 +13,11 @@
     * TTS Poem/Prose sayer? [Eren]
     * Standard TTS demo showing quality [Eren]
   * Release 0.6.0 TODO's
-    * Blog post
-    * Release notes
-    * Language model from new corpus?
-    * Train model using latest Common Voice
-    * Benchmark model using latest Common Voice
+    * Blog post [Reuben]
+    * Release notes [All]
+    * Language model from new corpus? [Reuben]
+    * Train model using latest Common Voice [Kelly]
+    * Benchmark model using latest Common Voice [Kelly/Reuben]
   * [Deep Speech 1.0](https://docs.google.com/document/d/1NT_TbW8aaTcZL1qmGdA98CqZWeINDY5I1NeEtPviEO0/edit?usp=sharing)
 
 * **Review of on-going work**
