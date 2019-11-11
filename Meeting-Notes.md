@@ -22,19 +22,33 @@
 
 * **Review of on-going work**
   * **Eren**
-    * ...
+    * Training a Parallel WaveGAN model
+    * Forward backward decoder training
+    * Looking again at Location-Relative Attention Mechanisms
 
   * **Alex**
-    * ...
+    * Preparing for talk next week at Toulouse's Capitole du Libre
+    * TFLite representative data set optimization does not optimize
 
   * **Reuben**
-    * ...
+    * Landing UTF-8 changes (Replacing current character-based mode with UTF-8 mode)
+    * Experimenting with OpenWebText corpus for LM
+    * Blog post about DeepSpeech 0.6.0
+    * Experiments with Mandarin data from OI (Test model quality)
+    * Optimizing UTF-8 training code
 
   * **Tilman**
-    * ...
+    * Building German LM
+    * Imported all German data to server
+    * Preping for test epoch of all German data
+    * Uplifting transcribe.py to work with calatog files
 
   * **Kelly**
-    * ...
+    * Preparing talk for LPSS 
+    * Bergamot WebSite (Re-working the partner page)
+    * Organizing CV demo for LT4All conference
+    * New H2020 IoT grant legwork (Writing proposal, due November 19th)
+    * New H2020 grant proposal "AIZEN" (Writing proposal, due November 19th)
 
 ## Agenda (04/11/2019)
 
