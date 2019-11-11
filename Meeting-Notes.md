@@ -44,6 +44,7 @@
     * Uplifting transcribe.py to work with calatog files
 
   * **Kelly**
+    * Training 0.6.0 model
     * Preparing talk for LPSS 
     * Bergamot WebSite (Re-working the partner page)
     * Organizing CV demo for LT4All conference
