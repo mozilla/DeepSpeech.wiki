@@ -3,7 +3,7 @@
 ## Agenda (11/11/2019)
 
 * **Announcements**
-  * All-Hands demos?
+  * All-Hands demos
     * Rasa integration of STT + TTS [Kelly]
     * NMT integration into Firefox [Kelly]
     * DSAlign demo? [Tilman]
