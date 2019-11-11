@@ -1,5 +1,41 @@
 # DeepSpeech Weekly
 
+## Agenda (11/11/2019)
+
+* **Announcements**
+  * All-Hands demos?
+    * Rasa integration of STT + TTS [Kelly]
+    * NMT integration into Firefox [Kelly]
+    * DSAlign demo? [Tilman]
+    * WebThings Deep Speech integration? [Alex]
+    * STT in German? [Tilman]
+    * STT+TTS Summarization? [Eren]
+    * TTS Poem/Prose sayer? [Eren]
+    * Standard TTS demo showing quality [Eren]
+  * Release 0.6.0 TODO's
+    * Blog post
+    * Release notes
+    * Language model from new corpus?
+    * Train model using latest Common Voice
+    * Benchmark model using latest Common Voice
+  * [Deep Speech 1.0](https://docs.google.com/document/d/1NT_TbW8aaTcZL1qmGdA98CqZWeINDY5I1NeEtPviEO0/edit?usp=sharing)
+
+* **Review of on-going work**
+  * **Eren**
+    * ...
+
+  * **Alex**
+    * ...
+
+  * **Reuben**
+    * ...
+
+  * **Tilman**
+    * ...
+
+  * **Kelly**
+    * ...
+
 ## Agenda (04/11/2019)
 
 * **Announcements**
