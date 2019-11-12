@@ -12,8 +12,8 @@
     * STT+TTS Summarization? [Eren]
     * TTS Poem/Prose sayer? [Eren]
     * Standard TTS demo showing quality [Eren]
-    * STT in Firefox [?]
-    * STT in MR [?]
+    * STT in Firefox [Alex?]
+    * STT in MR [Alex?]
   * Release 0.6.0 TODO's
     * Blog post [Reuben]
     * Release notes [All]
