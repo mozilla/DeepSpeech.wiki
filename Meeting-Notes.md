@@ -8,7 +8,7 @@
     * NMT integration into Firefox [Kelly]
     * WebThings Deep Speech integration [Alex]
     * STT in German [Tilman]
-    * Standard TTS demo showing quality [Eren]
+    * Standard TTS demo showing quality w/BERT generator [Eren]
     * STT in Firefox [Alex?]
     * STT in MR [Alex?]
   * Release 0.6.0 TODO's
