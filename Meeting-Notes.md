@@ -6,7 +6,6 @@
   * All-Hands demos
     * Rasa integration of STT + TTS [Kelly]
     * NMT integration into Firefox [Kelly]
-    * DSAlign demo? [Tilman]
     * WebThings Deep Speech integration [Alex]
     * STT in German? [Tilman]
     * STT+TTS Summarization? [Eren]
