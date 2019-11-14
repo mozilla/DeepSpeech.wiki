@@ -7,7 +7,7 @@
     * Rasa integration of STT + TTS (English) [Kelly]
     * NMT integration into Firefox (German-to-English) [Kelly]
     * WebThings Deep Speech integration (English) [Alex]
-    * STT in German [Tilman]
+    * STT (German) [Tilman]
     * Standard TTS demo showing quality w/BERT generator (English) [Eren]
     * STT in Firefox (English + client-server) [Alex]
     * STT in MR (English) [Alex]
