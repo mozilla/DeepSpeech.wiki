@@ -4,12 +4,12 @@
 
 * **Announcements**
   * All-Hands demos
-    * Rasa integration of STT + TTS [Kelly]
-    * NMT integration into Firefox [Kelly]
-    * WebThings Deep Speech integration [Alex]
+    * Rasa integration of STT + TTS (English) [Kelly]
+    * NMT integration into Firefox (German-to-English) [Kelly]
+    * WebThings Deep Speech integration (English) [Alex]
     * STT in German [Tilman]
-    * Standard TTS demo showing quality w/BERT generator [Eren]
-    * STT in Firefox (English client-server) [Alex]
+    * Standard TTS demo showing quality w/BERT generator (English) [Eren]
+    * STT in Firefox (English + client-server) [Alex]
     * STT in MR (English) [Alex]
   * Release 0.6.0 TODO's
     * Blog post [Reuben]
