@@ -9,7 +9,7 @@
     * WebThings Deep Speech integration [Alex]
     * STT in German [Tilman]
     * Standard TTS demo showing quality w/BERT generator [Eren]
-    * STT in Firefox (Client-server) [Alex]
+    * STT in Firefox (English client-server) [Alex]
     * STT in MR (English) [Alex]
   * Release 0.6.0 TODO's
     * Blog post [Reuben]
