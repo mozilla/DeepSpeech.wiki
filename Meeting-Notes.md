@@ -21,23 +21,33 @@
 
 * **Review of on-going work**
   * **Eren**
-    * ...
+    * TTS developer support
+    * Updating/fixing colab example
+    * Merge Zoneout and new Forward attention to dev branch 
+    * Check incompatibility of PWGAN results wrt ESPNet
+    * New audio parameters w/PWGAN experiments
+    * Use Zoneout instead of Dropout w/Forward attention and Tacotron2 experiments
+    * Implement Guided Attention
 
   * **Alex**
-    * ...
+    * Fixing french commonvoice/sentence collector dataset
+    * Webspeech API (temp) patch for noise cancellation
+    * WebThings integrations with Deep Speech
 
   * **Reuben**
     * ...
 
   * **Tilman**
-    * ...
+    * Landing transcribe.py
+    * Working on alignment-automation
 
   * **Kelly**
-    * Training 0.6.0 model
+    * Training 0.6.0 model (Low learning rates with high droputs, smooth convergence)
     * Preparing talk for LPSS 
     * Organizing CV demo for LT4All conference
     * New H2020 IoT grant legwork (Writing proposal, due November 19th)
     * New H2020 grant proposal "AIZEN" submitted
+    * Flying to Taipei tomorrow
 
 ## Agenda (11/11/2019)
 
