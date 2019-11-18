@@ -35,7 +35,11 @@
     * WebThings integrations with Deep Speech
 
   * **Reuben**
-    * ...
+    * Experimenting with OpenWebText corpus for LM
+    * Blog post about DeepSpeech 0.6.0
+    * Experiments with Mandarin data from OI (Test model quality)
+    * Optimizing UTF-8 training code
+
 
   * **Tilman**
     * Landing transcribe.py
