@@ -15,7 +15,7 @@
     * Blog post [Reuben]
     * Release notes [All]
     * Language model from new corpus [Reuben]
-    * Train model using latest Common Voice [Kelly]
+    * Train models using latest Common Voice [Kelly]
     * Benchmark model using latest Common Voice [Kelly/Reuben]
   * [Deep Speech 1.0](https://docs.google.com/document/d/1NT_TbW8aaTcZL1qmGdA98CqZWeINDY5I1NeEtPviEO0/edit?usp=sharing)
 
