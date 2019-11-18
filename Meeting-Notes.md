@@ -33,6 +33,7 @@
     * Fixing french commonvoice/sentence collector dataset
     * Webspeech API (temp) patch for noise cancellation
     * WebThings integrations with Deep Speech
+    * Spoke at Toulouse's Capitole du Libre
 
   * **Reuben**
     * Experimenting with OpenWebText corpus for LM
