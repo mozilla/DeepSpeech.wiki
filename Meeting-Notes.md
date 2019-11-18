@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (18/11/2019)
+
+* **Announcements**
+  * All-Hands demos
+    * Rasa integration of STT + TTS (English) [Kelly]
+    * NMT integration into Firefox (German-to-English) [Kelly]
+    * WebThings Deep Speech integration (English) [Alex]
+    * STT (German) [Tilman]
+    * Standard TTS demo showing quality w/BERT generator (English) [Eren]
+    * STT in Firefox (English + client-server) [Alex]
+    * STT in MR (English) [Alex]
+  * Release 0.6.0 TODO's
+    * Blog post [Reuben]
+    * Release notes [All]
+    * Language model from new corpus [Reuben]
+    * Train model using latest Common Voice [Kelly]
+    * Benchmark model using latest Common Voice [Kelly/Reuben]
+  * [Deep Speech 1.0](https://docs.google.com/document/d/1NT_TbW8aaTcZL1qmGdA98CqZWeINDY5I1NeEtPviEO0/edit?usp=sharing)
+
+* **Review of on-going work**
+  * **Eren**
+    * ...
+
+  * **Alex**
+    * ...
+
+  * **Reuben**
+    * ...
+
+  * **Tilman**
+    * ...
+
+  * **Kelly**
+    * Training 0.6.0 model
+    * Preparing talk for LPSS 
+    * Organizing CV demo for LT4All conference
+    * New H2020 IoT grant legwork (Writing proposal, due November 19th)
+    * New H2020 grant proposal "AIZEN" submitted
+
 ## Agenda (11/11/2019)
 
 * **Announcements**
