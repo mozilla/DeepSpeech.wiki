@@ -7,6 +7,7 @@
     * [W3C Workshop on Web & Machine Learning](https://w3c.github.io/machine-learning-workshop/)
     * [Towards a Web & Machine Learning Workshop](https://www.w3.org/2019/Talks/dhm-ml-workshop/)
   * All-Hands demos
+  * Intern interviews
   * Release 0.6.0 TODO's
     * Blog post [Reuben]
     * Release notes [All]
@@ -16,21 +17,34 @@
   * [Deep Speech 1.0](https://docs.google.com/document/d/1NT_TbW8aaTcZL1qmGdA98CqZWeINDY5I1NeEtPviEO0/edit?usp=sharing)
 
 * **Review of on-going work**
-  * **Eren**
-    * ...
+  * **Eren (PTO)**
 
   * **Alex**
-    * ...
+    * MozIoT addon for STT
+    * Updating WebSpeech API patches
+    * Starting work on RemoteDataDecoder
 
   * **Reuben**
-    * ...
-
+    * API for TTS models
+      * Making REST server easy to use via wheel packaging
+      * Testing TTS wheel on Linux
+      * Writing instructions
+    * Blog post about DeepSpeech 0.6.0
+    * Obtained remainder of the OI's 1950 hours of Mandarin
 
   * **Tilman**
-    * ...
+    * Improving DSAlign
+      * Getting better alignment logging 
+      * Getting (speaker) meta-data
 
   * **Kelly**
-    * ...
+    * Gave LPSS keynote
+    * Kicking off talks with our voice talent over public use of her voice data
+    * Getting first draft of contract for a German Voice talent reviewed by legal + voice talent
+    * Getting Intelligentsia Consultants paid for their work on the new IoT H2020 grant
+    * Working with Diane Tate on All-Hands demo admin
+    * Preparing talk for LT4All Conference
+    * Training, and eventually benchmarking on many data sets, models for 0.6.0
 
 ## Agenda (18/11/2019)
 
