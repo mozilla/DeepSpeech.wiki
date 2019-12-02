@@ -1,5 +1,46 @@
 # DeepSpeech Weekly
 
+## Agenda (2/12/2019)
+
+* **Announcements**
+  * Release 0.6.0 TODO's
+    * Blog post [Reuben]
+    * Partner email [Kelly]
+    * Benchmark models [Kelly]
+    * Release notes [Reuben/Kelly]
+
+* **Review of on-going work**
+  * **Eren (PTO)**
+
+  * **Alex**
+    * Working on presentation
+
+  * **Reuben**
+    * Blog post about DeepSpeech 0.6.0
+    * Improving word timing demo
+    * Somewhat stable API for TTS models
+    * Obtained remainder of the OI's 1950 hours of Mandarin
+
+  * **Tilman**
+    * Re-Export of NPR data
+    * Continued work on LibriVox sourcing code
+      * More reliable ZIM indexing/book-fetching
+      * Calibre based tool to go from formatted book to plain text
+
+  * **Kelly**
+    * IGF Conference
+    * LREC 2020 paper on Common Voice
+    * ACL 2020 paper on Interpreting Contextualized Representations via Static Embedding Analysis
+    * Continuing talks with our voice talent over public use of her voice data
+    * Getting contract for a German Voice talent signed
+    * Getting Intelligentsia Consultants paid for their work on the new IoT H2020 grant
+    * Preparing talk for LT4All Conference
+    * Denmark GovTech-Program meeting
+    * Deep Speech 0.6.0
+      * Training, and benchmarking final 0.6.0 model
+      * Readthedocs documentation
+      * Wrote partner email + gathered partner emails
+
 ## Agenda (25/11/2019)
 
 * **Announcements**
