@@ -13,8 +13,10 @@
   * **Eren (PTO)**
 
   * **Alex**
-    * Working on presentation
-
+    * Working on presentation for Open Source conference
+    * Firefox DeepSpeech process isolation
+    * Meetup on Wed w/Deep Speech + Video Streaming integration group
+ 
   * **Reuben**
     * Blog post about DeepSpeech 0.6.0
     * Improving word timing demo
