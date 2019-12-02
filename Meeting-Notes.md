@@ -18,6 +18,7 @@
     * Meetup on Wed w/Deep Speech + Video Streaming integration group
  
   * **Reuben**
+    * Finished awesome TTS packaging
     * Blog post about DeepSpeech 0.6.0
     * Improving word timing demo
     * Somewhat stable API for TTS models
