@@ -1,4 +1,5 @@
 * [ ] Update release notes in draft release
+* [ ] Update hyperparameters in draft release
 * [ ] Update contributor list in draft release
 * [ ] Package and upload checkpoint, models, and audio examples
 * [ ] Upload models somewhere else (e.g. personal fork release) and link prod model tests and examples tests to new URLs
