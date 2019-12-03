@@ -16,3 +16,4 @@
   * [ ] https://www.npmjs.com/package/deepspeech-gpu
   * [ ] https://www.nuget.org/packages/DeepSpeech
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
+* [ ] Make the new version the default on https://deepspeech.readthedocs.io/
