@@ -8,3 +8,11 @@
 * [ ] Merge PR bumping VERSION file, then tag new version on the merge commit
 * [ ] Push tag
 * [ ] Publish the draft release pointing to the existing tag
+* [ ] Monitor task group created from the tag to make sure everything is built and published
+* [ ] Manually check package repositories after publish is complete
+  * [ ] https://pypi.org/project/deepspeech/
+  * [ ] https://pypi.org/project/deepspeech-gpu/
+  * [ ] https://www.npmjs.com/package/deepspeech
+  * [ ] https://www.npmjs.com/package/deepspeech-gpu
+  * [ ] https://www.nuget.org/packages/DeepSpeech
+  * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
