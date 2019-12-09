@@ -1,5 +1,52 @@
 # DeepSpeech Weekly
 
+## Agenda (9/12/2019)
+
+* **Announcements**
+  * Kelly at NeurIPS
+
+* **Review of on-going work**
+  * **Eren**
+    * Picking things back up after vacation
+    * Inspecting experiments that finished over vacation
+    * Working around sshfs problems by spawning a separate mount per experiment
+    * Comparing vocoder architectures
+    * Talking to some companies that are interested in TTS collaboration
+
+  * **Alex**
+    * Talked at Open Source conference
+      * Got some feedback from people integrating DeepSpeech
+      * Talk was well received
+      * Talked to people working integrating DeepSpeech French model for automatic video transcripts
+      * Collaboration between several universities
+      * Following up on conversations
+    * Firefox DeepSpeech process isolation
+      * Need to get in touch with maintainer
+      * Check assumptions on what's doable/acceptable
+ 
+  * **Reuben**
+    * Fixing some problems that popped up in the 0.6 release
+      * Moving examples off-repo
+      * Publishing TFLite package on Linux/Windows/macOS
+      * Using simpler README in online package listings
+      * Following up on feedback from release
+      * Talked to Ryan Hileman from https://talonvoice.com/
+      * He mentioned that using all of Common Voice valid.tsv lead to significant improvements for people with non-US accents
+      * We should experiment with using all of valid (subtracting dev/test) to see if it helps
+    * Experimenting with QuartzNet https://arxiv.org/abs/1910.10261
+
+  * **Tilman**
+    * Continued work on automatic sourcing of Librivox data
+      * More reliable ZIM indexing/book-fetching
+      * Calibre based tool to go from formatted book to plain text
+      * Started a basic run on home box to test whole setup end-to-end
+      * Modulo export step, everything seems to be working
+      * Can improve throughput by parallelizing downloads
+
+  * **Kelly**
+    * At NeurIPS
+
+
 ## Agenda (2/12/2019)
 
 * **Announcements**
