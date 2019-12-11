@@ -4,7 +4,7 @@
 * [ ] Package and upload checkpoint, models, and audio examples
 * [ ] Upload models somewhere else (e.g. personal fork release) and link prod model tests and examples tests to new URLs
 * [ ] Update all references to previous release in documentation
-* [ ] Bump VERSION file to new version
+* [ ] Bump VERSION file to new version, remove note from README.rst about "This documentation applies to the master branch of DeepSpeech only. [...]".
 * [ ] Merge PR bumping VERSION file, then tag new version on the merge commit
 * [ ] Push tag
 * [ ] Publish the draft release pointing to the existing tag
@@ -17,3 +17,4 @@
   * [ ] https://www.nuget.org/packages/DeepSpeech
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
 * [ ] Make the new version the default on https://deepspeech.readthedocs.io/
+* [ ] Add the notice about "This documentation applies to the master branch of DeepSpeech only. [...]" to README.rst again
