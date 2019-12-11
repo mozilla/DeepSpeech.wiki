@@ -6,7 +6,7 @@
 * [ ] Update all references to previous release in documentation
 * [ ] Bump VERSION file to new version, remove note from README.rst about "This documentation applies to the master branch of DeepSpeech only. [...]".
 * [ ] Merge PR bumping VERSION file, then tag new version on the merge commit
-* [ ] Push tag
+* [ ] Push the tag
 * [ ] Publish the draft release pointing to the existing tag
 * [ ] Monitor task group created from the tag to make sure everything is built and published
 * [ ] Manually check package repositories after publish is complete
