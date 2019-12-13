@@ -2,6 +2,8 @@
 * [ ] Update hyperparameters in draft release
 * [ ] Update contributor list in draft release
 * [ ] Package and upload checkpoint, models, and audio examples
+  * [ ] Remember to include alphabet.txt in checkpoint package, as it's no longer needed for the models
+  * [ ] If packaging from a best_dev checkpoint, `cp best_dev_checkpoint checkpoint` to avoid problems when loading the checkpoint from code that doesn't handle the separate checkpoint/best_dev_checkpoint logic
 * [ ] Upload models somewhere else (e.g. personal fork release) and link prod model tests and examples tests to new URLs
 * [ ] Update all references to previous release in documentation
 * [ ] Bump VERSION file to new version, remove note from README.rst about "This documentation applies to the master branch of DeepSpeech only. [...]".
