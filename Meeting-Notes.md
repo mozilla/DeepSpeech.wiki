@@ -1,6 +1,6 @@
 # DeepSpeech Weekly
 
-## Agenda (9/12/2019)
+## Agenda (6/1/2020)
 
 * **Announcements**
   * Welcome back!
