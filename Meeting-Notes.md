@@ -4,6 +4,7 @@
 
 * **Announcements**
   * Welcome back!
+  * 0.6.1?
 
 * **Review of on-going work**
   * **Eren**
