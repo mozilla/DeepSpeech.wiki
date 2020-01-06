@@ -3,6 +3,37 @@
 ## Agenda (9/12/2019)
 
 * **Announcements**
+  * Welcome back!
+
+* **Review of on-going work**
+  * **Eren**
+    * Mel-GAN experiments 
+    * PWGAN experiments
+    * Forward attention and Tacotron2 experiments
+    * Fast Speech
+    * DeepSpeech with TF2
+
+  * **Alex**
+    * Discourse/GitHub support
+    * Cross-compiling KenLM for RPI to dynamically build on-device LM (Cool!)
+ 
+  * **Reuben**
+    * In Copenhagen with Alex talking with Denmark government on their STT challenge
+    * Experimenting with QuartzNet https://arxiv.org/abs/1910.10261
+
+  * **Tilman**
+    * Continued work on automatic sourcing of Librivox data
+      * More reliable ZIM indexing/book-fetching
+      * Calibre based tool to go from formatted book to plain text
+      * Started a run server, currently aligned **27K hours of English**!
+    * Working on experimental data format
+
+  * **Kelly**
+    * Nothing useful, answering emails all day (Inbox was over 500 now is at 34)
+
+## Agenda (9/12/2019)
+
+* **Announcements**
   * Kelly at NeurIPS
 
 * **Review of on-going work**
