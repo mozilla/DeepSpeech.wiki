@@ -8,10 +8,11 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Mel-GAN experiments 
-    * PWGAN experiments
+    * Fast Speech (Attention to Feedforward)
+    * PWGAN experiments (CPU realtime GPU much faster than realtime)
+    * Post-Net/Decoder decoupling
+    * Mel-GAN experiments
     * Forward attention and Tacotron2 experiments
-    * Fast Speech
     * DeepSpeech with TF2
 
   * **Alex**
