@@ -1,5 +1,48 @@
 # DeepSpeech Weekly
 
+## Agenda (13/1/2020)
+
+* **Announcements**
+  * Deep Speech 0.6.1 out!
+  * Copenhagen Report
+  * Hyperparameter tuning
+  * Deep Speech 1.0.0
+
+* **Review of on-going work**
+  * **Eren**
+    * Fast Speech (Attention to Feedforward)
+    * PWGAN experiments (CPU realtime GPU much faster than realtime)
+    * Post-Net/Decoder decoupling
+    * Mel-GAN experiments
+    * Forward attention and Tacotron2 experiments
+    * DeepSpeech with TF2
+
+  * **Alex**
+    * Discourse/GitHub support
+    * Cross-compiled KenLM for RPI to dynamically build on-device LM (Cool!)
+ 
+  * **Reuben**
+    * 0.6.1 out the door
+    * Create Mandarin LMs from OSCAR
+    * Experimenting with different LM sizes
+    * Experimenting with QuartzNet
+    * Training Mandarin models
+    * TensorFlow 1.15 update
+
+  * **Tilman**
+    * Continued work on automatic sourcing of Librivox data
+      * Calibre based tool to go from formatted book to plain text
+      * Started a run server, currently aligned **27K hours of English**!
+    * SDB file format
+
+  * **Kelly**
+    * Getting acoustic office booth for All-Hands
+    * Setting up Firefox w/Bergamot tranlation engine again for All-Hands demo
+    * Planning for meeting Edinburgh Group in Berlin before All-Hands for demo work
+    * Proof reading 1E9 interview
+    * Training English models on the 6000's (Optimizing dropout, alpha, and beta)
+    * Figuring out legalities of billing + hiring for the EU grant
+
 ## Agenda (6/1/2020)
 
 * **Announcements**
