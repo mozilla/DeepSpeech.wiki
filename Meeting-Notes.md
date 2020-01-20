@@ -3,9 +3,11 @@
 ## Agenda (20/1/2020)
 
 * **Announcements**
+  * Internal Q+A
   * Objectives
-  * Demos
-  * Ligtning talks
+  * All-Hands
+    * Demos
+    * Ligtning talks
 
 * **Review of on-going work**
   * **Eren** (PTO)
