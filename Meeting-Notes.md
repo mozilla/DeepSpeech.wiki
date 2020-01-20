@@ -1,5 +1,35 @@
 # DeepSpeech Weekly
 
+## Agenda (20/1/2020)
+
+* **Announcements**
+  * Objectives
+  * Demos
+  * Ligtning talks
+
+* **Review of on-going work**
+  * **Eren** (PTO)
+
+  * **Alex**
+    * Discourse/GitHub support
+    * Updating WebSpeech API code
+    * Cross-compiled KenLM for RPI to dynamically build on-device LM (Cool!)
+ 
+  * **Reuben**
+    * Single file packaging for LM
+    * API changes as a result of single file packaging for LM
+
+  * **Tilman**
+    * SDB file format (Finished coding on external sorting)
+
+  * **Kelly**
+    * Bergamot demo (Compiling + running server on cluster)
+    * Rasa demo (Getting initial version running and modifying it)
+    * Getting acoustic office booth for All-Hands (Solidifying shipping date + movers)
+    * Monthly Bergamot Meeting
+    * Getting Intelligentsia Consultants paid
+    * Getting new contract signed for auditor
+
 ## Agenda (13/1/2020)
 
 * **Announcements**
