@@ -13,9 +13,9 @@
     * TTS (Pytorch based STFT, Train only with log domain mel...)
 
   * **Alex**
-    * Discourse/GitHub support
-    * Updating WebSpeech API code
-    * Cross-compiled KenLM for RPI to dynamically build on-device LM (Cool!)
+    * Landing CTC decoder checks
+    * Rebasing French docker to current 0.7.0a1 + Running training to verify no regression
+    * Playing with MATRIX Voice
  
   * **Reuben**
     * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
