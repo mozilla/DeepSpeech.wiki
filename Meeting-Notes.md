@@ -1,5 +1,39 @@
 # DeepSpeech Weekly
 
+## Agenda (3/2/2020)
+
+* **Discussion**
+  * All-Hands
+  * DeepSpeech model installation UX
+
+* **Review of on-going work**
+  * **Eren**
+    * Mel-GAN experiments
+    * PWGAN experiments (Train with larger discriminator, No normalization only db conversion...)
+    * TTS (Pytorch based STFT, Train only with log domain mel...)
+
+  * **Alex**
+    * Discourse/GitHub support
+    * Updating WebSpeech API code
+    * Cross-compiled KenLM for RPI to dynamically build on-device LM (Cool!)
+ 
+  * **Reuben**
+    * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
+    * Embed beam width into model and simplified CreateModel API
+    * Analyzing DeepSpeech errors in Firefox Voice
+    * Create Mandarin LMs from OSCAR
+    * QuartzNet explorations
+    * Client library for TTS server
+
+  * **Tilman** (PTO)
+
+  * **Kelly**
+    * Some "BizDev" for Petpooja
+    * Bergamot travel/conference planning
+    * Training English models on the 6000's
+    * Talking with new finance about the EU grant
+    * Working on getting auditor's declaration to EU on signed
+
 ## Agenda (20/1/2020)
 
 * **Announcements**
