@@ -26,7 +26,7 @@
   * **Kelly**
     * Review PR 2723
     * Training English models on the 6000's
-    * benchmarking pre MFCC fix English models on the 6000's
+    * Benchmarking pre MFCC fix English models on the 6000's
     * Talking with new finance about the EU grant
     * Working on Mozilla India Voice Strategy
     * Working on Mozilla+GIZ Call for Proposals
