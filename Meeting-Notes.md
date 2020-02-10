@@ -5,8 +5,10 @@
 * **Review of on-going work**
   * **Eren**
     * Released the best LJSpeech TTS and PWGAN model
-    * Train only with log domain mel
-    * Train with larger discriminator
+    * Add Decouples Linear Loss to Dev branch
+    * Pytorch based STFT
+    * Train only with log domain mel w/o any further preprocessing
+    * Train with larger discriminator as in
 
   * **Alex**
     * Landing CTC decoder checks
