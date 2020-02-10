@@ -4,9 +4,9 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Mel-GAN experiments
-    * PWGAN experiments (Train with larger discriminator, No normalization only db conversion...)
-    * TTS (Pytorch based STFT, Train only with log domain mel...)
+    * Pytorch based STFT
+    * Train only with log domain mel
+    * Train with larger discriminator
 
   * **Alex**
     * Landing CTC decoder checks
@@ -15,13 +15,14 @@
  
   * **Reuben**
     * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
-    * Embed beam width into model and simplified CreateModel API
+    * Analyzing the speech proxy data dump
     * Analyzing DeepSpeech errors in Firefox Voice
     * Create Mandarin LMs from OSCAR
-    * QuartzNet explorations
-    * Client library for TTS server
+    * Gathering and sending DanSpeech student project ideas
 
-  * **Tilman** (PTO)
+  * **Tilman**
+    * SDB PR follow-up
+    * Implemented SDB export in DSAlign
 
   * **Kelly**
     * Review PR 2723
