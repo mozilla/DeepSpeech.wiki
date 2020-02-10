@@ -4,7 +4,7 @@
 
 * **Review of on-going work**
   * **Eren**
-    * Pytorch based STFT
+    * Released the best LJSpeech TTS and PWGAN model
     * Train only with log domain mel
     * Train with larger discriminator
 
