@@ -11,9 +11,8 @@
     * Train with larger discriminator as in
 
   * **Alex**
-    * Landing CTC decoder checks
-    * Rebasing French docker to current 0.7.0a1 + Running training to verify no regression
-    * Playing with MATRIX Voice
+    * Landing node-gyp cache
+    * Local SWIG build
  
   * **Reuben**
     * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
