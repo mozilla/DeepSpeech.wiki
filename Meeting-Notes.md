@@ -1,5 +1,37 @@
 # DeepSpeech Weekly
 
+## Agenda (10/2/2020)
+
+* **Review of on-going work**
+  * **Eren**
+    * Mel-GAN experiments
+    * PWGAN experiments (Train with larger discriminator, No normalization only db conversion...)
+    * TTS (Pytorch based STFT, Train only with log domain mel...)
+
+  * **Alex**
+    * Landing CTC decoder checks
+    * Rebasing French docker to current 0.7.0a1 + Running training to verify no regression
+    * Playing with MATRIX Voice
+ 
+  * **Reuben**
+    * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
+    * Embed beam width into model and simplified CreateModel API
+    * Analyzing DeepSpeech errors in Firefox Voice
+    * Create Mandarin LMs from OSCAR
+    * QuartzNet explorations
+    * Client library for TTS server
+
+  * **Tilman** (PTO)
+
+  * **Kelly**
+    * Review PR 2723
+    * Training English models on the 6000's
+    * benchmarking pre MFCC fix English models on the 6000's
+    * Talking with new finance about the EU grant
+    * Working on Mozilla India Voice Strategy
+    * Working on Mozilla+GIZ Call for Proposals
+    * Working on getting auditor's declaration to EU on signed
+
 ## Agenda (3/2/2020)
 
 * **Discussion**
