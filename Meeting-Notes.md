@@ -14,7 +14,8 @@
 
   * **Alex**
     * Landing node-gyp cache
-    * Local SWIG build
+    * Trying to get local SWIG build working w/TC
+    * Working on Matrix on RPi4 with DeepSpeech and WebThings
  
   * **Reuben**
     * API stabilization for DeepSpeech v1 (Single file packaging for LM, model packaging...)
