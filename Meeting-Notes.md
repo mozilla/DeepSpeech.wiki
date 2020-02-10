@@ -6,6 +6,7 @@
   * **Eren**
     * Released the best LJSpeech TTS and PWGAN model
     * Writing examples for TTS
+    * Working with German TTS talent to fix some examples + add data
     * Add Decouples Linear Loss to Dev branch
     * Pytorch based STFT
     * Train only with log domain mel w/o any further preprocessing
