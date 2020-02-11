@@ -83,7 +83,7 @@ Starting with binaries after `v0.1.1`, we changed the ordering of the command li
 
 This is not yet possible. This depends on TensorFlow's OpenCL support through SYCL and CodePlay's CompteCpp library, which is kind of not as perfect. We are hacking on that, and we know it kind of works at least on Intel GPUs using the in-development `Neo` driver. Unfortunately, the currently stable driver `Beignet` does not work, and it will not because Intel is putting efforts on the new one.
 
-Please chime in on Discourse or on IRC if you are interested in hacking / helping on that topic.
+Please chime in on Discourse or on Matrix if you are interested in hacking / helping on that topic.
 
 ### Are we using Deep Speech 2 or Deep Speech 1 paper implementation?
 
