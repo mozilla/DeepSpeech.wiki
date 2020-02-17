@@ -24,16 +24,14 @@
     * Implemented SDB export in DSAlign
 
   * **Kelly**
-    * Working on Mozilla India Voice Strategy [done?]
-    * Creating optimizer built on optuna to optimize lm_alpha + lm_beta [doing]
-    * Working on Mozilla ML Web Site [doing]
-    * Continued training English models on the 6000's [doing]
-    * Revising KR's [doing]
+    * Creating optimizer built on optuna to optimize lm_alpha + lm_beta
+    * Working on Mozilla ML Web Site
+    * Continued training English models on the 6000's
+    * Revising KR's
     * Bergamot
-      * Reviewing applicants again [doing]
-      * Obtained a graphics designer [done]
-      * Working with graphics designer on poster/flyer design [doing]
-      * Working on TC integrations [doing]
+      * Reviewing applicants again
+      * Working with graphics designer on poster/flyer design
+      * Working on TC integrations
 
 
 
