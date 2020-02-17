@@ -21,8 +21,8 @@
     * Reviewing top_paths != 1 PR
 
   * **Tilman**
-    * SDB PR follow-up
-    * Implemented SDB export in DSAlign
+    * Worked on catalog combiner
+    * Worked on export.py of DSAlign 
 
   * **Kelly**
     * Creating optimizer built on optuna to optimize lm_alpha + lm_beta
