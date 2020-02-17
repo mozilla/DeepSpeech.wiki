@@ -1,5 +1,42 @@
 # DeepSpeech Weekly
 
+## Agenda (17/2/2020)
+
+* **OKR's***
+
+* **Review of on-going work**
+  * **Eren**
+    * Punctuation
+    * Dealing with the german dataset
+
+  * **Alex**
+    * Landing node-gyp cache
+    * Trying to get local SWIG build working w/TC
+    * Working on Matrix on RPi4 with DeepSpeech and WebThings
+ 
+  * **Reuben**
+    * Analyzing the speech proxy data dump
+    * Landing transfer learning PR
+    * Reviewing top_paths != 1 PR
+
+  * **Tilman**
+    * SDB PR follow-up
+    * Implemented SDB export in DSAlign
+
+  * **Kelly**
+    * Working on Mozilla India Voice Strategy [done?]
+    * Creating optimizer built on optuna to optimize lm_alpha + lm_beta [doing]
+    * Working on Mozilla ML Web Site [doing]
+    * Continued training English models on the 6000's [doing]
+    * Revising KR's [doing]
+    * Bergamot
+      * Reviewing applicants again [doing]
+      * Obtained a graphics designer [done]
+      * Working with graphics designer on poster/flyer design [doing]
+      * Working on TC integrations [doing]
+
+
+
 ## Agenda (10/2/2020)
 
 * **Review of on-going work**
