@@ -2,7 +2,8 @@
 
 ## Agenda (17/2/2020)
 
-* **OKR's***
+* **Discussion**
+  * KR's
 
 * **Review of on-going work**
   * **Eren**
