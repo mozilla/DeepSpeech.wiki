@@ -1,5 +1,34 @@
 # DeepSpeech Weekly
 
+## Agenda (24/2/2020)
+
+* **Discussion**
+  * Alex and [Trello](https://trello.com/mozillavoice/)
+
+* **Review of on-going work**
+  * **Eren**
+    * Batching server 
+
+  * **Alex**
+    * pyenv PR improvement
+    * Android emulator and gradle parts
+ 
+  * **Reuben**
+    * API changes for DeepSpeech v1.0
+    * Analyzing the speech proxy data dump 
+    * QuartzNet explorations
+
+  * **Tilman**
+    * Refactoring DSAlign exporter to consume less memory and run faster 
+
+  * **Kelly**
+    * Reviewing Bergamot applicants again
+    * Creating optimizer built on optuna to optimize lm_alpha + lm_beta
+    * Running lm_alpha + lm_beta on lowest loss model 
+    * Reading: "Concentration-of-measure Inequalities" from Lugosi
+    * Kick starting discussions on legal aspects of product data sets
+    * Kick starting discussions on IT's support of the DS server
+
 ## Agenda (17/2/2020)
 
 * **Discussion**
