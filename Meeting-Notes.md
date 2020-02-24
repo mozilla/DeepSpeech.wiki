@@ -25,7 +25,7 @@
   * **Kelly**
     * Reviewing Bergamot applicants _again_
     * Creating optimizer built on optuna to optimize lm_alpha + lm_beta
-    * Running lm_alpha + lm_beta on lowest loss model 
+    * Running optimizer lm_alpha + lm_beta on lowest loss model 
     * Reading: "Concentration-of-measure Inequalities" from Lugosi
     * Kick starting discussions on legal aspects of product data sets
     * Kick starting discussions on IT's support of the DS server
