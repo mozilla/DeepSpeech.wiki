@@ -11,6 +11,7 @@
     * Transferring all audio processing to Pytorch
 
   * **Alex**
+    * Making CI fast!
     * pyenv PR improvement
     * Android emulator and gradle parts
  
