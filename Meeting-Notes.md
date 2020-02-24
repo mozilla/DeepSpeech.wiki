@@ -23,7 +23,7 @@
     * Refactoring DSAlign exporter to consume less memory and run faster 
 
   * **Kelly**
-    * Reviewing Bergamot applicants again
+    * Reviewing Bergamot applicants _again_
     * Creating optimizer built on optuna to optimize lm_alpha + lm_beta
     * Running lm_alpha + lm_beta on lowest loss model 
     * Reading: "Concentration-of-measure Inequalities" from Lugosi
