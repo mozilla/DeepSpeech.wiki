@@ -8,6 +8,7 @@
 * **Review of on-going work**
   * **Eren**
     * Batching server 
+    * Transferring all audio processing to Pytorch
 
   * **Alex**
     * pyenv PR improvement
