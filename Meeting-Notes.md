@@ -3,7 +3,8 @@
 ## Agenda (2/3/2020)
 
 * **Discussion**
-  * Journal Club or [Berlin ML Seminar](https://docs.google.com/spreadsheets/d/1-euHAbPodiajoyT8WLcEvR_vHN2d-322KpXFOw1bpzU/edit#gid=0)? "Modelling of non-linear state space systems using deep neural network"[[1](http://dafx.de/paper-archive/2019/DAFx2019_paper_42.pdf)]
+  * Journal Club or Berlin ML Seminar?
+    * Berlin ML seminar is on "Modelling of non-linear state space systems using deep neural network"[[1](http://dafx.de/paper-archive/2019/DAFx2019_paper_42.pdf)]
 
 * **Review of on-going work**
   * **Eren**
