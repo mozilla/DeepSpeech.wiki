@@ -1,5 +1,37 @@
 # DeepSpeech Weekly
 
+## Agenda (2/3/2020)
+
+* **Discussion**
+  * Journal Club or [Berlin ML Seminar](https://docs.google.com/spreadsheets/d/1-euHAbPodiajoyT8WLcEvR_vHN2d-322KpXFOw1bpzU/edit#gid=0)? "Modelling of non-linear state space systems using deep neural network"[[1](http://dafx.de/paper-archive/2019/DAFx2019_paper_42.pdf)]
+
+* **Review of on-going work**
+  * **Eren**
+    * MelGan
+    * Guided attention
+    * German dataset
+
+  * **Alex**
+    * French model
+    * Getting MATRIX Voice and WebThings working together
+    * Generalized `validate_label`, i.e. local specific
+ 
+  * **Reuben** [PTO]
+
+  * **Tilman**
+    * First test training with LibriVox SDB English export
+    * Creating German LM from [Oscar](https://traces1.inria.fr/oscar/)
+    * Small SDB improvements
+
+  * **Kelly**
+    * Reviewing Bergamot applicants _again_
+    * Interviewing Bergamot applicants _again_
+    * Created optimizer built on optuna to optimize lm_alpha + lm_beta
+    * Ran optimizer of lm_alpha + lm_beta on dev set + lowest loss model, got WER 5.97 on LibriSpeech clean test
+    * Reading: "Concentration-of-measure Inequalities" from Lugosi
+    * Continuing discussions on legal aspects of product data sets
+    * Continuing discussions on IT's support of the DS server
+
 ## Agenda (24/2/2020)
 
 * **Discussion**
