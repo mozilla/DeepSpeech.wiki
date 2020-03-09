@@ -1,5 +1,35 @@
 # DeepSpeech Weekly
 
+## Agenda (9/3/2020)
+
+* **Discussion**
+  * Weekly Update Test
+
+* **Review of on-going work**
+  * **Eren**
+    * 
+
+  * **Alex**
+    * French model
+    * Getting MATRIX Voice and WebThings working together
+ 
+  * **Reuben** [PTO]
+
+  * **Tilman**
+    * Re-exporting English LibriVox to SDB
+    * Creating German LM from [Oscar](https://traces1.inria.fr/oscar/)
+    * Small SDB improvements
+
+  * **Kelly**
+    * Reviewing Bergamot applicants _again_
+    * Interviewing Bergamot applicants _again_
+    * Preparing for Bergamot (remote) work week this week, was going to travel
+    * Created optimizer built on optuna to optimize lm_alpha + lm_beta
+    * Reading: "Concentration-of-measure Inequalities" from Lugosi
+    * Continuing discussions on IT's support of the DS server
+    * Met with private.ai to discuss privacy preserving training
+    * Setting up TTS to read the Mozilla weekly update
+
 ## Agenda (2/3/2020)
 
 * **Discussion**
