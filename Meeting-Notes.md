@@ -7,9 +7,11 @@
 
 * **Review of on-going work**
   * **Eren**
-    * MelGan
-    * Guided attention
     * German dataset
+    * German model
+    * German vocoder
+    * Working on TTS normalization
+    * Implemented guided attention + training a model with it
 
   * **Alex**
     * French model
