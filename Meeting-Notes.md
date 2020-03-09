@@ -7,7 +7,9 @@
 
 * **Review of on-going work**
   * **Eren**
-    * 
+    * MelGan
+    * Guided attention
+    * German dataset
 
   * **Alex**
     * French model
