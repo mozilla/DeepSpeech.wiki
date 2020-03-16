@@ -7,6 +7,8 @@
 
 * **Review of on-going work**
   * **Eren**
+    * German TTS voice
+    * Boosting learners
     * Refactoring TTS audio processing
     * Implementing mean-var normalization in dev
 
