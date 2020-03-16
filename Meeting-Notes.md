@@ -3,7 +3,7 @@
 ## Agenda (16/3/2020)
 
 * **Discussion**
-  * How's home treaking you?
+  * How's home treating you?
 
 * **Review of on-going work**
   * **Eren**
