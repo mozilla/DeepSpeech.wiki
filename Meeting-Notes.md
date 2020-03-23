@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (23/3/2020)
+
+* **Discussion**
+  * How's it going?
+  * DS 0.7.0?
+
+* **Review of on-going work**
+  * **Eren**
+    * German TTS voice
+    * Boosting learners
+    * Refactoring TTS audio processing
+    * Implementing mean-var normalization in dev
+
+  * **Alex**
+    * Getting MATRIX Voice and WebThings working together
+ 
+  * **Reuben**
+    * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
+    * QuartzNet explorations
+
+  * **Tilman**
+    * Fixed/ing some issues with Oscar LM tool
+    * Training/benchmarking SDB's
+    * Starting to look at noise augmentation
+
+  * **Kelly**
+    * Bergamot
+      * Reviewing applicants
+      * Setting up applicant interviews
+      * Working on TC integrations
+    * SIFIS-HOME H2020 Grant
+      * Submitting Mz Denmark Gmbh's un-audited financial for 2017-2019 to the EC
+      * Trying to get back account setup to accept grant's funds 
+      * Kicking off the process of getting over the legal hurdles of the grant
+      * Prepare Annex A and B of the grant 
+    * TTS Voice negotiations
+    * Internal "sell" on STT SaaS service
+    * Continuing discussions on IT's support of the DS server
+
 ## Agenda (16/3/2020)
 
 * **Discussion**
