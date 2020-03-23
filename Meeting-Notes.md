@@ -20,9 +20,9 @@
     * QuartzNet explorations
 
   * **Tilman**
-    * Experiments arounf utf8 
+    * Experiments around utf8 
     * Training/benchmarking SDB's
-    * Working on unlabeled samples PR
+    * Working on unlabeled samples PR (Extension of 2622)
 
   * **Kelly**
     * Bergamot
