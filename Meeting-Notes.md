@@ -9,9 +9,8 @@
 * **Review of on-going work**
   * **Eren**
     * German TTS voice
-    * Boosting learners
-    * Refactoring TTS audio processing
-    * Implementing mean-var normalization in dev
+    * Working with Turkish TTS comapanies
+    * TTS with TF for 2.1 (Better this time?)
 
   * **Alex**
     * Getting MATRIX Voice and WebThings working together
@@ -21,9 +20,9 @@
     * QuartzNet explorations
 
   * **Tilman**
-    * Fixed/ing some issues with Oscar LM tool
+    * Experiments arounf utf8 
     * Training/benchmarking SDB's
-    * Starting to look at noise augmentation
+    * Working on unlabeled samples PR
 
   * **Kelly**
     * Bergamot
@@ -35,8 +34,8 @@
       * Trying to get back account setup to accept grant's funds 
       * Kicking off the process of getting over the legal hurdles of the grant
       * Prepare Annex A and B of the grant 
+      * Continuing with grant?
     * TTS Voice negotiations
-    * Internal "sell" on STT SaaS service
     * Continuing discussions on IT's support of the DS server
 
 ## Agenda (16/3/2020)
