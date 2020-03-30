@@ -1,5 +1,36 @@
 # DeepSpeech Weekly
 
+## Agenda (30/3/2020)
+
+* **Discussion**
+  * DS 0.7.0?
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS with TF for 2.1
+
+  * **Alex**
+    * New hardware
+    * Getting MATRIX Voice and WebThings working together
+ 
+  * **Reuben**
+    * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
+    * Mandarin data preperation
+
+  * **Tilman**
+    * Updating the cluster
+
+  * **Kelly**
+    * Bergamot
+      * Reviewing applicants
+      * Setting up applicant interviews
+      * Working on TC integrations
+    * SIFIS-HOME H2020 Grant
+      * Submitting Mz Denmark Gmbh's un-audited financial for 2017-2019 to the EC
+      * Trying to get back account setup to accept grant's funds 
+      * Kicking off the process of getting over the legal hurdles of the grant
+      * Prepare Annex A and B of the grant 
+
 ## Agenda (23/3/2020)
 
 * **Discussion**
