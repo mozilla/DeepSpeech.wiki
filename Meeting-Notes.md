@@ -11,6 +11,7 @@
 
   * **Alex**
     * New hardware
+    * French Ministerial Transformation Fund data
     * Getting MATRIX Voice and WebThings working together
  
   * **Reuben**
