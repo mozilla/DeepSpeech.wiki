@@ -22,6 +22,8 @@
 
   * **Tilman**
     * Updating the cluster
+    * Setting up .compute w/cache on worker
+    * Training LM from Oscar for PT and DE
 
   * **Kelly**
     * Bergamot
