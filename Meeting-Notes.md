@@ -8,6 +8,8 @@
 * **Review of on-going work**
   * **Eren**
     * TTS with TF for 2.1
+    * Working with Turkish companies on getting TTS data + using CV for data collection
+    * Working with Turkish bank on creating a TTS data set
 
   * **Alex**
     * New hardware
