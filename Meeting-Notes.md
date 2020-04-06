@@ -20,6 +20,7 @@
     * TypeScript PR
     * Mentoing Kabyle model
     * Matrix integration with WebThings
+    * Intent parsing integrations with WebThings
  
   * **Reuben**
     * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
