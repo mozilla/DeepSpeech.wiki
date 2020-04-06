@@ -23,9 +23,7 @@
     * Looking into VAD/KWS decoder extensions
 
   * **Tilman**
-    * Updating the cluster
-    * Setting up .compute w/cache on worker
-    * Training LM from Oscar for PT and DE
+    * Refactoring (overlay-) augmentation code
 
   * **Kelly**
     * Bergamot
