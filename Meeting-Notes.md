@@ -8,6 +8,7 @@
     * Pr2876 (TypeScript Support)
     * Transfer-learning docs
     * Rewrite generate_lm.py to allow usage with other languages
+    * ...
 
 * **Review of on-going work**
   * **Eren**
