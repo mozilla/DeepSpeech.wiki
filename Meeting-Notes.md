@@ -11,9 +11,8 @@
 
 * **Review of on-going work**
   * **Eren**
-    * TTS with TF for 2.1
-    * Working with Turkish companies on getting TTS data + using CV for data collection
-    * Working with Turkish bank on creating a TTS data set
+    * Implemented Tacotron2 with TF
+    * Starting the process of passing weights from the Pytorch imp to the TF imp
 
   * **Alex**
     * New hardware
@@ -22,7 +21,7 @@
  
   * **Reuben**
     * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
-    * Mandarin data preperation
+    * Looking into VAD/KWS decoder extensions
 
   * **Tilman**
     * Updating the cluster
