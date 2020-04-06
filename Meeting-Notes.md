@@ -15,9 +15,8 @@
     * Starting the process of passing weights from the Pytorch imp to the TF imp
 
   * **Alex**
-    * New hardware
-    * French Ministerial Transformation Fund data
-    * Getting MATRIX Voice and WebThings working together
+    * TypeScript PR
+    * Mentoing Kabyle model
  
   * **Reuben**
     * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
