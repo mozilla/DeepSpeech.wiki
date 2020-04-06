@@ -1,5 +1,44 @@
 # DeepSpeech Weekly
 
+## Agenda (06/04/2020)
+
+* **Discussion**
+  * DS 0.7.0?
+    * Only allow graph/layer initialization at start of training
+    * Pr2876 (TypeScript Support)
+    * Transfer-learning docs
+    * Rewrite generate_lm.py to allow usage with other languages
+
+* **Review of on-going work**
+  * **Eren**
+    * TTS with TF for 2.1
+    * Working with Turkish companies on getting TTS data + using CV for data collection
+    * Working with Turkish bank on creating a TTS data set
+
+  * **Alex**
+    * New hardware
+    * French Ministerial Transformation Fund data
+    * Getting MATRIX Voice and WebThings working together
+ 
+  * **Reuben**
+    * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
+    * Mandarin data preperation
+
+  * **Tilman**
+    * Updating the cluster
+    * Setting up .compute w/cache on worker
+    * Training LM from Oscar for PT and DE
+
+  * **Kelly**
+    * Bergamot
+      * Reviewing applicants
+      * Setting up applicant interviews
+      * Giving applicant interviews
+      * Working on TC integrations
+    * SIFIS-HOME H2020 Grant
+      * Trying to get back account setup to accept grant's funds 
+      * Kicking off the process of getting over the legal hurdles of the grant
+
 ## Agenda (30/3/2020)
 
 * **Discussion**
