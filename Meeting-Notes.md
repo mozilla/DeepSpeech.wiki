@@ -26,6 +26,7 @@
     * Discourse support
     * Mineco data
     * Python version dance
+    * Working on Kabyle model
  
   * **Reuben**
     * Delayed beam expansion to fix timing bug 
