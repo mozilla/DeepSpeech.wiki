@@ -3,7 +3,7 @@
 ## Agenda (20/04/2020)
 
 * **Discussion**
-  * Sharing LibriVox Data Set?
+  * Sharing LibriVox Data Set on S3?
   * DS 0.7.0?
     * LM paramaters
     * Audio duration
