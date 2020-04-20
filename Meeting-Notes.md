@@ -1,5 +1,55 @@
 # DeepSpeech Weekly
 
+## Agenda (20/04/2020)
+
+* **Discussion**
+  * DS 0.7.0?
+    * LM paramaters
+    * Audio duration
+    * Add Python 3.7, 3.8 CI coverage
+    * Do not use m/mu ABI for Py3.8+
+    * M-AILAB importer: Ensure all samples are 16 kHz
+    * Add missing external scorer
+    * ...
+
+* **Review of on-going work**
+  * **Eren**
+    * Implemented Tacotron2 with TF
+    * Starting the process of passing weights from the Pytorch imp to the TF imp
+    * TTS overview document
+    * TF 2.0 version revisit
+    * Convert Torch Tacotron2 to TF
+    *....
+
+  * **Alex**
+    * Discourse support
+    * Mineco data
+    * Python version dance
+ 
+  * **Reuben**
+    * Delayed beam expansion to fix timing bug 
+    * Looking into VAD/KWS decoder extensions arxiv:1611.09405
+    * Prototyping a tool for quick inspection/correction/tagging of samples in the cluster
+
+  * **Tilman**
+    * Tests regarding potential duplicate samples
+    * Noise importing
+    * Fix for M-AILAB importer
+    * Preparing German fine-tuning
+    * Packaging Brazilian Portuguese models
+
+  * **Kelly**
+    * Bergamot
+      * Working on TC integrations
+    * SIFIS-HOME H2020 Grant
+      * Creating C-Level presentation on the grant
+      * Giving C-Level presentation on the grant 
+      * Creating estimates for Roxi of "hidden costs"
+      * Met with Intelligentsia to discuss the less than rapid progress of Mozilla's C-Levels
+      * Meeting with legal to touch base on the SIFIS agreements
+      * Trying to get back account setup to accept grant's funds 
+      * Kicking off the process of getting over the legal hurdles of the grant
+
 ## Agenda (06/04/2020)
 
 * **Discussion**
