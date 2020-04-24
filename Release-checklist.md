@@ -14,10 +14,13 @@
 * [ ] Monitor task group created from the tag to make sure everything is built and published
 * [ ] Manually check package repositories after publish is complete
   * [ ] https://pypi.org/project/deepspeech/
+  * [ ] https://pypi.org/project/deepspeech-tflite/
   * [ ] https://pypi.org/project/deepspeech-gpu/
   * [ ] https://www.npmjs.com/package/deepspeech
+  * [ ] https://www.npmjs.com/package/deepspeech-tflite
   * [ ] https://www.npmjs.com/package/deepspeech-gpu
   * [ ] https://www.nuget.org/packages/DeepSpeech
+  * [ ] https://www.nuget.org/packages/DeepSpeech-TFLite
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
 * [ ] Make the new version the default on https://deepspeech.readthedocs.io/
 * [ ] Make the new version the default on https://github.com/mozilla/DeepSpeech-examples
