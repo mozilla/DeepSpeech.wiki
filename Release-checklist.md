@@ -1,3 +1,4 @@
+* [ ] Create release branch in https://github.com/mozilla/DeepSpeech-examples
 * [ ] Update release notes in draft release
 * [ ] Update hyperparameters in draft release
 * [ ] Update contributor list in draft release
@@ -19,4 +20,5 @@
   * [ ] https://www.nuget.org/packages/DeepSpeech
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
 * [ ] Make the new version the default on https://deepspeech.readthedocs.io/
+* [ ] Make the new version the default on https://github.com/mozilla/DeepSpeech-examples
 * [ ] Add the notice about "This documentation applies to the master branch of DeepSpeech only. [...]" to README.rst again
