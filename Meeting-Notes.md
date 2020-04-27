@@ -3,8 +3,34 @@
 ## Agenda (27/04/2020)
 
 * **Discussion**
+  * DS 0.7.0 \o/!
   * Naming
   * Sharing LibriVox Data Set on S3
+
+* **Review of on-going work**
+  * **Eren**
+    * Convert Torch Tacotron2 to TF
+    * Automatize TTS
+    * Reproduction of melgan
+    * Melgan with PWGAN loss from scratch (4m iterations)
+    * Finetune Melgan model with TTS spectrograms
+    * Bidirectional Decoding with r=7 in backwards decoder
+  * **Alex**
+    * Discourse support
+    * qm215 investigation
+    * TF 2.2 + TFLite
+  * **Reuben**
+    * 0.7 release stuff 
+    * 0.8.0
+      * Remove links to docs in GitHub from main README
+      * Branching vs. reducing github visibility
+    * Upgrade paths to TF 2.x
+
+  * **Tilman**
+    * Tests for augmentation PR
+    * Improved augmentation PR
+    * German fine-tuning model (WER of 30% on current CV German test-set)
+  * **Kelly**
 
 ## Agenda (20/04/2020)
 
