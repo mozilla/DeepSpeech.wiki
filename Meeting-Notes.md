@@ -4,6 +4,7 @@
 
 * **Discussion**
   * Naming
+  * Sharing LibriVox Data Set on S3
 
 ## Agenda (20/04/2020)
 
