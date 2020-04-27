@@ -25,12 +25,21 @@
       * Remove links to docs in GitHub from main README
       * Branching vs. reducing github visibility
     * Upgrade paths to TF 2.x
-
   * **Tilman**
     * Tests for augmentation PR
     * Improved augmentation PR
     * German fine-tuning model (WER of 30% on current CV German test-set)
   * **Kelly**
+    * 0.7.0 Release
+    * SIFIS-HOME H2020 Grant
+      * Met with Finance + Intelligentsia on Indirect Costs
+      * Got approval from EC on transfer of Coordinator 
+      * Continuing the process of getting over the legal hurdles of the grant
+      * Setting up a meeting of partners' legal officers to discuss Coalition Agreement template
+    * Bergamot H2020 Grant
+      * Running several test training runs
+      * Started setting up training pipeline
+      * Working on Windows TC integrations
 
 ## Agenda (20/04/2020)
 
