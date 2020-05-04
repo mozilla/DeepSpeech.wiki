@@ -15,6 +15,49 @@
 * **Review of on-going work**
   * **Eren**
     * Convert Torch Tacotron2 to TF
+    * Fixing "Attention dies out after 18k iterations quite randomly"
+    * Automatize TTS
+    * Reproduction of melgan
+    * Melgan with PWGAN loss from scratch 4m iterations
+    * Bidirectional Decoding with r=7 in backwards decoder
+    * Graves attention after fix of "Attention dies out after 18k iterations quite randomly"
+  * **Alex**
+    * Nodejs/armv7 breakage
+    * Starting KaiOS Work
+  * **Reuben**
+    * Undoing concatenation of Mandarin samples for transcription
+    * 0.7.1 release work
+      * Fixing bug in 0.7.0 Node.JS binding
+      * Addressing docs pitfalls and other 0.7.0 regressions raised on discourse
+      * Adding --candidate_transcripts flag to Python client 
+      * 0.7.1-alpha.1 release
+      * Fixed bug due to poor error handling in DS_EnableExternalScorer 
+      * Fixing broken package README on NPM
+  * **Tilman**
+    * German LibriVox data set
+    * NTP server sync of cluster
+    * German model building
+  * **Kelly**
+    * SIFIS-HOME H2020 Grant
+      * Continuing the process of getting over the legal hurdles of the grant
+      * Setting up next meeting of partners' legal officers to discuss Coalition Agreement template
+    * Bergamot H2020 Grant
+      * Running several test training runs
+      * Started setting up training pipeline
+      * Downloading training data to the server
+      * Working on Windows TC integrations
+    * Attended meeting on organization of W3C Web & Machine Learning workshop as a virtual conference 
+
+## Agenda (27/04/2020)
+
+* **Discussion**
+  * DS 0.7.0 \o/!
+  * Naming
+  * Sharing LibriVox Data Set on S3
+
+* **Review of on-going work**
+  * **Eren**
+    * Convert Torch Tacotron2 to TF
     * Automatize TTS
     * Reproduction of melgan
     * Melgan with PWGAN loss from scratch (4m iterations)
