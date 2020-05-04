@@ -1,5 +1,10 @@
 # DeepSpeech Weekly
 
+## Agenda (04/05/2020)
+
+* **Discussion**
+  * KaiOS
+
 ## Agenda (27/04/2020)
 
 * **Discussion**
