@@ -5,13 +5,6 @@
 * **Discussion**
   * KaiOS
 
-## Agenda (27/04/2020)
-
-* **Discussion**
-  * DS 0.7.0 \o/!
-  * Naming
-  * Sharing LibriVox Data Set on S3
-
 * **Review of on-going work**
   * **Eren**
     * Convert Torch Tacotron2 to TF
