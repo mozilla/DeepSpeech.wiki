@@ -16,7 +16,7 @@
     * Graves attention after fix of "Attention dies out after 18k iterations quite randomly"
   * **Alex**
     * Nodejs/armv7 breakage
-    * TF 2.2 for runtime (Allows threading in TFLite)
+    * TF 2.2 for STT runtime (Allows threading in TFLite)
     * Starting KaiOS Work
   * **Reuben**
     * Undoing concatenation of Mandarin samples for transcription
