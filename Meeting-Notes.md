@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (11/05/2020)
+
+* **Discussion**
+  * 0.7.1
+
+* **Review of on-going work**
+  * **Eren**
+    * Checking out ICLR TTS papers
+    * Fixing "Attention dies out after 18k iterations quite randomly" issues
+    * Automatize TTS
+    * Reproduction of MelGAN
+  * **Alex**
+    * Nodejs/armv7 breakage
+    * TF 2.2 for STT runtime (Allows threading in TFLite)
+    * Starting KaiOS Work
+  * **Reuben**
+    * Transcribed Mandarin validation dat
+    * 0.7.1 work
+    * Monthly meeting with Bernardo from Iara Health
+    * 0.8.0 work (Usage docs, LM docs, NuGet docs, Java docs)
+  * **Tilman**
+    * Running tests on augmentation test-training;
+    * Preparing augmentation PR for review
+    * Considering addition of parameter scheduling
+  * **Kelly**
+    * SIFIS-HOME H2020 Grant
+      * Reviewing all partners legal's markup of the CA agreement [doing]
+      * Reviewing Mozilla legal's markup of the CA agreement [doing]
+      * Meeting with Mozilla's legal later today on CA agreement [doing]
+      * Organizing next CA meeting [doing]
+      * Continuing the process of getting over the legal hurdles of the grant [doing]
+    * Bergamot
+      * Review of UI work from work package one [doing]
+      * Creating work plan for implementation of UI specifications [doing]
+      * Running several test training runs [doing]
+      * Started setting up training pipeline [doing]
+      * Working on Windows TC integrations [doing]
+      * Preparing for the new hires [doing]
+    * Reading "Bandit based Monte-Carlo Planning" by Koscic [doing]
+
 ## Agenda (04/05/2020)
 
 * **Discussion**
