@@ -26,19 +26,19 @@
     * Considering addition of parameter scheduling
   * **Kelly**
     * SIFIS-HOME H2020 Grant
-      * Reviewing all partners legal's markup of the CA agreement [doing]
-      * Reviewing Mozilla legal's markup of the CA agreement [doing]
-      * Meeting with Mozilla's legal later today on CA agreement [doing]
-      * Organizing next CA meeting [doing]
-      * Continuing the process of getting over the legal hurdles of the grant [doing]
+      * Reviewing all partners legal's markup of the CA agreement
+      * Reviewing Mozilla legal's markup of the CA agreement
+      * Meeting with Mozilla's legal later today on CA agreement
+      * Organizing next CA meeting
+      * Continuing the process of getting over the legal hurdles of the grant
     * Bergamot
-      * Review of UI work from work package one [doing]
-      * Creating work plan for implementation of UI specifications [doing]
-      * Running several test training runs [doing]
-      * Started setting up training pipeline [doing]
-      * Working on Windows TC integrations [doing]
-      * Preparing for the new hires [doing]
-    * Reading "Bandit based Monte-Carlo Planning" by Koscic [doing]
+      * Review of UI work from work package one
+      * Creating work plan for implementation of UI specifications
+      * Running several test training runs
+      * Started setting up training pipeline
+      * Working on Windows TC integrations
+      * Preparing for the new hires
+    * Reading "Bandit based Monte-Carlo Planning" by Koscic
 
 ## Agenda (04/05/2020)
 
