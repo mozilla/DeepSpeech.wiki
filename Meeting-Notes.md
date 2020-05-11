@@ -4,6 +4,7 @@
 
 * **Discussion**
   * 0.7.1
+  * Snakepit and submodules
 
 * **Review of on-going work**
   * **Eren**
