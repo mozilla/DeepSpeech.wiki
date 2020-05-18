@@ -5,6 +5,36 @@
 * **Discussion**
   * Naming
 
+* **Review of on-going work**
+  * **Eren**
+    * Checking out ICLR TTS papers
+    * Fixing "Attention dies out after 18k iterations quite randomly" issues
+    * Automatize TTS
+    * Reproduction of MelGAN
+  * **Alex**
+    * Makeing the patches for WiFi on Gonk
+  * **Reuben**
+    * Improving error handling for scorer loading
+  * **Tilman**
+    * Started augmentation runs
+    * Augmentation PR
+  * **Kelly**
+    * Bergamot
+      * Preparing financial statements for the new FTE's for the EU finance group
+      * Determining if the quality estimation (QA) work package has models/code to estimate quality
+      * Integrating QA model into Firefox, if QA model/code exists 
+      * Review of UI work from work package one
+      * Creating work plan for implementation of UI specifications
+      * Running several test training runs
+      * Started setting up training pipeline for some more efficient models
+      * Preparing for the new hires
+    * SIFIS-HOME H2020 Grant
+      * Reviewing Ericsson markup of the CA agreement for IP vs FOSS license issues
+      * Organizing next all-partner CA meeting
+      * Continuing the process of getting over the legal hurdles of the grant
+    * Work on organizing the W3C Web + ML conference 
+    * Reading "Bandit based Monte-Carlo Planning" by Koscic
+
 ## Agenda (11/05/2020)
 
 * **Discussion**
