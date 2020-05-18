@@ -4,6 +4,10 @@
 
 * **Discussion**
   * Naming
+    * When is this due?
+    * Who's doing the legal review?
+    * Is branding helping with this?
+    * Can we intro new packages that point the the old ones?
 
 * **Review of on-going work**
   * **Eren**
