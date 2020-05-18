@@ -37,7 +37,7 @@
       * Organizing next all-partner CA meeting
       * Continuing the process of getting over the legal hurdles of the grant
     * Work on organizing the W3C Web + ML conference 
-    * Reading "Bandit based Monte-Carlo Planning" by Koscic
+    * Reading "A Survey of Monte Carlo Tree Search Methods" [doing]
 
 ## Agenda (11/05/2020)
 
