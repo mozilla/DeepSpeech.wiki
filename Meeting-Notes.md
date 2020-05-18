@@ -1,5 +1,10 @@
 # DeepSpeech Weekly
 
+## Agenda (18/05/2020)
+
+* **Discussion**
+  * Naming
+
 ## Agenda (11/05/2020)
 
 * **Discussion**
