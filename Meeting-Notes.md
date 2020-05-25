@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (25/05/2020)
+
+* **Discussion**
+  * Naming!
+
+* **Review of on-going work**
+  * **Eren**
+    * Fix isinf bug
+    * Release TTS v 0.0.2
+    * Write a wiki entry for converting Torch to TF
+    * Implementing a Vocoder module for TTS
+    * Implement MelGAN
+    * Writing 'Double Decoder Consistency' blog post
+  * **Alex**
+    * Trying to run emulator ourside of B2G build tree
+    * Dumping tflite matrices when using NEON / threads
+  * **Reuben**
+    * Training a new Mandarin model with latest training code + new validation data
+    * Testing Mandarin language models with old and new models
+    * 0.8 stuff, docs, TypeScript, PR reviews
+  * **Tilman**
+    * Examined augmentation runs
+    * Re-factoring augmentation cmd-line handling
+    * Looking into where cores are dumped on the cluster
+  * **Kelly**
+    * Reading "A Survey of Monte Carlo Tree Search Methods"
+    * Preparing presentation for Adam the new COO on the ML work
+    * SIFIS*HOME H2020 Grant
+      * Working with Ericsson on CA amendments
+      * Continuing the process of getting over the legal hurdles of the grant
+    * Bergamot
+      * Financial planning for the second period
+      * Determining if the quality estimation (QA) work package has models/code to estimate quality
+      * Integrating QA model into Firefox, if QA model/code exists
+      * Review of UI work from work package one
+      * Creating work plan for implementation of UI specifications
+      * Running several test training runs
+      * Started setting up training pipeline for some more efficient models
+      * Preparing for the new hire
+
 ## Agenda (18/05/2020)
 
 * **Discussion**
