@@ -8,7 +8,7 @@
 * **Review of on-going work**
   * **Eren**
     * Fix isinf bug
-    * Release TTS v 0.0.2
+    * Release TTS v 0.0.2!
     * Write a wiki entry for converting Torch to TF
     * Implementing a Vocoder module for TTS
     * Implement MelGAN
