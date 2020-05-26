@@ -33,5 +33,5 @@
   * [ ] https://www.nuget.org/packages/DeepSpeech
   * [ ] https://www.nuget.org/packages/DeepSpeech-TFLite
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
-* [ ] Make the new version the default on https://deepspeech.readthedocs.io/
+* [ ] Check that new version is the default on https://deepspeech.readthedocs.io/
 * [ ] Make the new version the default on https://github.com/mozilla/DeepSpeech-examples
