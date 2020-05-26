@@ -18,9 +18,9 @@
   * [ ] If packaging from a best_dev checkpoint, `cp best_dev_checkpoint checkpoint` to avoid problems when loading the checkpoint from code that doesn't handle the separate checkpoint/best_dev_checkpoint logic
 * [ ] Upload models somewhere else (e.g. personal fork release) and link prod model tests and examples tests to new URLs
 * [ ] Update all references to previous release in documentation
-* [ ] Bump VERSION file to new version, remove note from README.rst about "This documentation applies to the master branch of DeepSpeech only. [...]".
-* [ ] Merge PR bumping VERSION file, then tag new version on the merge commit
-* [ ] Push the tag
+* [ ] Bump VERSION file to new version, make PR.
+* [ ] Merge PR bumping VERSION file, pull changes locally, tag new version on the merge commit
+* [ ] Push the tag (`git push origin {tag_name}`)
 * [ ] Publish the draft release pointing to the existing tag
 * [ ] Monitor task group created from the tag to make sure everything is built and published
 * [ ] Manually check package repositories after publish is complete
@@ -35,4 +35,3 @@
   * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
 * [ ] Make the new version the default on https://deepspeech.readthedocs.io/
 * [ ] Make the new version the default on https://github.com/mozilla/DeepSpeech-examples
-* [ ] Add the notice about "This documentation applies to the master branch of DeepSpeech only. [...]" to README.rst again
