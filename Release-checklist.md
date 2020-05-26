@@ -6,7 +6,7 @@
   * [ ] Branch from master into new release branch (e.g. r0.8 for DS v0.8.x, or r1.0 for DS v1.0.x)
   * [ ] Push new branch with no extra commits to GitHub
   * [ ] Create a local branch based on the branch created above
-  * [ ] Change `.taskcluster.yml` and `taskcluster/github-events.cyml` to mention the new branch instead of master
+  * [ ] Change `.taskcluster.yml` and `taskcluster/github-events.cyml` to reference the new branch instead of master
   * [ ] Change `EXAMPLES_CHECKOUT_TARGET` in `taskcluster/win-opt-base.tyml` and `examples-base.tyml` to checkout the new release branch instead of master
   * [ ] Make a PR into the release branch with above changes and make sure CI works
   * [ ] Merge PR into new release branch
