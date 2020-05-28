@@ -1,5 +1,10 @@
 # DeepSpeech Weekly
 
+## Agenda (08/08/2020)
+
+* **Discussion**
+  * [Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0)
+
 ## Agenda (25/05/2020)
 
 * **Discussion**
