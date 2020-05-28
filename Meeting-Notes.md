@@ -3,7 +3,7 @@
 ## Agenda (08/08/2020)
 
 * **Discussion**
-  * [Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0)
+  * [Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0) (Signup by June 10th at 5pm PST)
 
 ## Agenda (25/05/2020)
 
