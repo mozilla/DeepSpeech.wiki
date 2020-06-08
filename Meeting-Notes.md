@@ -7,9 +7,47 @@
   * [Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0) (Signup by June 10th at 5pm PST)
   * [Demos](https://docs.google.com/forms/d/e/1FAIpQLSdOiuNnyi_XW4khBkr341pcLbQ8DFmavJtha9xmqcTdm3Zeeg/viewform)  (Signup by June 10th at 5pm PST)
   * All Hands Contributor Nominations? (Due today)
+  * Te Hiku Media contracted research
   * STT 0.8.0
   * STT 1.0.0 + TTS 0.1.0 what's to be done?
-  * Te Hiku Media contracted research
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Read paper: "Attention is all you need"
+    * Went through the Bergamot Project plan
+    * Reviewing Marian Seq2Seq framework
+  * **Eren**
+    * Implementing a Vocoder module for TTS
+    * Training models
+    * Learning rate scheduling
+    * Implementing forward TTS models
+    * Writing 'Double Decoder Consistency' blog post
+  * **Alex**
+    * TF 2.2 update
+    * Learning auditwheel
+    * Examining KaiOS status
+  * **Reuben**
+    * Adding read-only metrics
+    * Making new 0.8 alpha to test PyPI training tests
+    * Fixed throwing away of last uneven batch
+    * Flip order of VERSION and GRAPH_VERSION symlinks
+    * Fixing SWIG wrapper memory leak in decoder package
+    * Benchmarking UTF-8 decoding for Alex's grant documentation
+  * **Tilman**
+    * Implemented and tested new caching approach
+  * **Kelly**
+    * Preparing presentation for Sean on the ML work
+    * Bergamot
+      * Writing Deliverable 6.2 Mozilla Cluster Integration
+      * Writing Deliverable D7.3 First Dissemination Report
+      * Reviewing UX/UI work from Edinburgh
+      * Starting setup of student teacher traning runs
+      * Started setup of the the 8-bit training runs
+      * Determining if the quality estimation (QA) work package has models/code
+      * Integrating QA model into Firefox, if QA model/code exists
+      * Creating work plan for implementation of UI specifications
+    * SIFIS*HOME H2020 Grant
+      * Continuing the process of getting over the legal hurdles of the grant
 
 ## Agenda (25/05/2020)
 
