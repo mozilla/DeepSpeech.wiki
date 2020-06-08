@@ -6,7 +6,7 @@
   * Abhishek!
   * [All Hands Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0) (Signup by June 10th at 5pm PST)
   * [All Hands Demos](https://docs.google.com/forms/d/e/1FAIpQLSdOiuNnyi_XW4khBkr341pcLbQ8DFmavJtha9xmqcTdm3Zeeg/viewform)  (Signup by June 10th at 5pm PST)
-  * All Hands Contributor Nominations? (Due today)
+  * All Hands [Contributor Nominations](https://docs.google.com/spreadsheets/d/1t8XvE8q4JGyEaXNDXZGjslejN5Uk6F1dqsVwHTgxWfo/edit?usp=sharing)? (Due today)
   * Te Hiku Media contracted research
   * STT 0.8.0
   * STT 1.0.0 + TTS 0.1.0 what's to be done?
