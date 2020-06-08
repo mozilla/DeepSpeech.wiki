@@ -5,6 +5,7 @@
 * **Discussion**
   * Abhishek!
   * [Lightning Talks](https://docs.google.com/spreadsheets/d/1EOlrcchJY77zhQT_DX9PQUmVQlGpta_bW84ZamlqjX0/edit#gid=0) (Signup by June 10th at 5pm PST)
+  * [Demos](https://docs.google.com/forms/d/e/1FAIpQLSdOiuNnyi_XW4khBkr341pcLbQ8DFmavJtha9xmqcTdm3Zeeg/viewform)  (Signup by June 10th at 5pm PST)
   * All Hands Contributor Nominations? (Due today)
   * STT 0.8.0
   * STT 1.0.0 + TTS 0.1.0 what's to be done?
