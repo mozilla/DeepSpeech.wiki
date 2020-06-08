@@ -9,6 +9,7 @@
   * All Hands Contributor Nominations? (Due today)
   * STT 0.8.0
   * STT 1.0.0 + TTS 0.1.0 what's to be done?
+  * Te Hiku Media contracted research
 
 ## Agenda (25/05/2020)
 
