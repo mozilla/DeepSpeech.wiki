@@ -1,5 +1,12 @@
 # DeepSpeech Weekly
 
+## Agenda (15/08/2020)
+
+* **Discussion**
+  * Te Hiku Media contracted research
+  * STT 0.8.0
+  * STT 1.0.0 + TTS 0.1.0 what's to be done
+
 ## Agenda (08/08/2020)
 
 * **Discussion**
