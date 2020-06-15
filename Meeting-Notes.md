@@ -3,9 +3,44 @@
 ## Agenda (15/08/2020)
 
 * **Discussion**
+  * Rosana
   * Te Hiku Media contracted research
   * STT 0.8.0
   * STT 1.0.0 + TTS 0.1.0 what's to be done
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Reviewing Marian Seq2Seq framework
+    * Bergamot project plan clarifications
+    * Reading "Visualizing A Neural Machine Translation Model"
+  * **Eren**
+    * Make decoder and attention masking optional
+    * Getting Travis happy
+    * Multi-GPU training to vocoder module
+    * Writing 'Double Decoder Consistency' blog post
+  * **Alex**
+    * Traininig with Mineco dataset
+    * Discourse support
+    * Dockerfile split
+    * TF 2.2 rebase
+    * Common Voice interviews
+  * **Reuben**
+    * Helping Andre with some training
+    * Build libdeepspeech.so for iOS with TF 2.2
+    * Training Mandarin model 
+  * **Tilman**
+    * Implementing time limits for time-stretch augmentation
+    * Other minor fixes
+  * **Kelly**
+    * Bergamot
+      * Writing Deliverable D7.3 First Dissemination Report
+      * Starting integration of student teacher scripts
+      * Starting integration of 8-bit scripts
+      * Started setting up training pipeline for some more efficient models
+      * Handling feedback on Deliverable 6.2 Mozilla Cluster Integration
+    * SIFIS*HOME H2020 Grant
+      * Getting CA signed
+      * Continuing the process of getting over the legal hurdles of the grant
 
 ## Agenda (08/08/2020)
 
