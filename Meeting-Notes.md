@@ -32,7 +32,7 @@
     * Implementing time limits for time-stretch augmentation
     * Other minor fixes
   * **Kelly**
-    * Mozill Voice web site reviews
+    * Mozilla Voice web site reviews
     * Bergamot
       * Writing Deliverable D7.3 First Dissemination Report
       * Starting integration of student teacher scripts
