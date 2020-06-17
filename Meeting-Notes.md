@@ -1,5 +1,10 @@
 # DeepSpeech Weekly
 
+## Agenda (22/08/2020)
+
+* **Discussion**
+  * STT 1.0.0 training
+
 ## Agenda (15/08/2020)
 
 * **Discussion**
