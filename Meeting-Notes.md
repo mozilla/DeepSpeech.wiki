@@ -25,7 +25,7 @@
     * Benchmarking augmentation
     * Other minor fixes
   * **Kelly**
-    * Mozilla Voice web site reviews
+    * Mozilla Voice web site reviews + comms
     * Preparing to give presentation for ET at Mozilla weekly meeting
     * Deep Speech 1.0.0
       * Reviewing for the Nth time the Mozilla Voice website texts
