@@ -3,7 +3,42 @@
 ## Agenda (22/08/2020)
 
 * **Discussion**
+  * 1.0.0 timeline
   * STT 1.0.0 training
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Reproducing Firefox's machine translation workflow with older marian-server 
+    * Make machine translation from Firefox work with new marian-server
+  * **Eren**
+    * MelGAN's training
+    * PWGAN implementation
+    * FastSpeech implementation
+    * Writing 'Double Decoder Consistency' blog post
+  * **Alex**
+    * Dockerfile updating
+    * KaiOS xpcshell continuation
+  * **Reuben**
+    * Build libdeepspeech.so for iOS with TF 2.2
+    * Training Mandarin model 
+  * **Tilman**
+    * Benchmarking augmentation
+    * Other minor fixes
+  * **Kelly**
+    * Mozilla Voice web site reviews
+    * Preparing to give presentation for ET at Mozilla weekly meeting
+    * Deep Speech 1.0.0
+      * Reviewing for the Nth time the Mozilla Voice website texts
+      * Met with Alex over Comms planning
+      * Reviewing issues for 1.0.0 project on GitHub
+    * Bergamot
+      * Wrote Deliverable D7.3 First Dissemination Report
+      * Dealing with reviews of Deliverable D6.2 Mozilla Cluster Integration
+      * Starting integration of student teacher scripts
+      * Starting integration of 8-bit scripts
+    * SIFIS*HOME H2020 Grant
+      * Getting CA signed
+      * Continuing the process of getting over the legal hurdles of the grant
 
 ## Agenda (15/08/2020)
 
