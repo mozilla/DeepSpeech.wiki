@@ -1,5 +1,43 @@
 # DeepSpeech Weekly
 
+## Agenda (29/08/2020)
+
+* **Discussion**
+  * STT 1.0.0 training
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Reproducing Firefox's machine translation workflow with newer marian-server 
+    * Make machine translation from Firefox work with the quality estimation code
+  * **Eren** (PTO)
+  * **Alex**
+    * TF submodule
+    * KaiOS xpcshell work
+  * **Reuben**
+    * C++ generate_scorer_package 
+    * MSYS2 issue
+    * iOS shared library signing
+    * Training Mandarin model 
+  * **Tilman**
+    * Restarting trainings
+    * DSAlign documentation
+    * Upgrading DSAlign to DeepSpeech 0.7.X
+  * **Kelly**
+    * Bergamot
+      * Adressing review comments on deliverable D6.2 Mozilla Cluster Integration
+      * Adressing review comments on deliverable D7.3 First Dissemination Report 
+      * Starting integration of student teacher scripts
+      * Starting integration of 8-bit scripts
+      * Creating 8-bit models from the pre-trained student models
+    * W3C Workshop on Web and Machine Learning
+      * Recruiting speakers for the workshop
+    * NVIDIA + DSAlign's LibriVox data set
+      * Syncing with NVIDIA on LibriVox release + press
+      * Syncing with legal on license for LibriVox release
+    * SIFIS*HOME H2020 Grant
+      * Getting CA signed
+      * Continuing the process of getting over the legal hurdles of the grant
+
 ## Agenda (22/08/2020)
 
 * **Discussion**
