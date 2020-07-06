@@ -43,7 +43,7 @@
     * SIFIS*HOME H2020 Grant
       * Continuing the process of getting over the legal hurdles of the grant
   * **Rosana**
-    * Mandarin + FxR
+    * FxR UX for model integration done
     * Mozilla Voice WebSite development
 
 ## Agenda (29/06/2020)
