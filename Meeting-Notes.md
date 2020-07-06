@@ -1,6 +1,46 @@
 # DeepSpeech Weekly
 
-## Agenda (29/08/2020)
+## Agenda (06/07/2020)
+
+* **Discussion**
+  * STT 0.8.0
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Make machine translation from Firefox work with the quality estimation code
+  * **Eren** (PTO)
+  * **Alex**
+    * KaiOS xpcshell work
+    * Support on discourse
+    * Updating deepspeech-server to 0.7.X
+  * **Reuben**
+    * Training Mandarin model 
+    * Inference time measurements for UTF-8 on laptop + phone
+    * Making new master alpha
+    * iOS target
+    * 0.8.0 documentation
+  * **Tilman**
+    * DSAlign documentation
+    * Upgrading DSAlign to DeepSpeech 0.7.X
+    * Testing transcribe.py
+    * Fixing importers alphabet problem
+    * CV imports
+  * **Kelly**
+    * Bergamot
+      * Packaging server + model(s) as macOS application
+      * Starting integration of student teacher scripts
+      * Starting integration of 8-bit scripts
+      * Creating 8-bit models from the pre-trained student models
+      * Updating the website with pointers to released NMT models
+    * W3C Workshop on Web and Machine Learning
+      * Reviewing workshop proposals
+    * NVIDIA + DSAlign's LibriVox data set
+      * Syncing with NVIDIA on LibriVox release + press
+      * Syncing with legal on license for LibriVox release
+    * SIFIS*HOME H2020 Grant
+      * Continuing the process of getting over the legal hurdles of the grant
+
+## Agenda (29/06/2020)
 
 * **Discussion**
   * STT 1.0.0 training
@@ -38,7 +78,7 @@
       * Getting CA signed
       * Continuing the process of getting over the legal hurdles of the grant
 
-## Agenda (22/08/2020)
+## Agenda (22/06/2020)
 
 * **Discussion**
   * 1.0.0 timeline
@@ -78,7 +118,7 @@
       * Getting CA signed
       * Continuing the process of getting over the legal hurdles of the grant
 
-## Agenda (15/08/2020)
+## Agenda (15/06/2020)
 
 * **Discussion**
   * Rosana
@@ -121,7 +161,7 @@
       * Getting CA signed
       * Continuing the process of getting over the legal hurdles of the grant
 
-## Agenda (08/08/2020)
+## Agenda (08/06/2020)
 
 * **Discussion**
   * Abhishek!
