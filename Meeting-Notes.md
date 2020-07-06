@@ -12,6 +12,8 @@
   * **Alex**
     * KaiOS xpcshell work
     * Support on discourse
+    * Initial delagate support
+    * Docker support, building and publishing
     * Updating deepspeech-server to 0.7.X
   * **Reuben**
     * Training Mandarin model 
