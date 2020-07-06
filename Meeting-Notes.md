@@ -15,6 +15,7 @@
     * Initial delagate support
     * Docker support, building and publishing
     * Updating deepspeech-server to 0.7.X
+    * Prep for Ministry of Finance meeting tomorrow
   * **Reuben**
     * Training Mandarin model 
     * Inference time measurements for UTF-8 on laptop + phone
