@@ -39,6 +39,8 @@
       * Syncing with legal on license for LibriVox release
     * SIFIS*HOME H2020 Grant
       * Continuing the process of getting over the legal hurdles of the grant
+  * **Rosana**
+    * Mandarin + FxR
 
 ## Agenda (29/06/2020)
 
