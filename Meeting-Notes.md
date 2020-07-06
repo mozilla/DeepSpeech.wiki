@@ -45,6 +45,7 @@
   * **Rosana**
     * FxR UX for model integration done
     * Mozilla Voice WebSite development
+    * Product research
 
 ## Agenda (29/06/2020)
 
