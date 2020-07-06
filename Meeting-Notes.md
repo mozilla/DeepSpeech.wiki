@@ -44,6 +44,7 @@
       * Continuing the process of getting over the legal hurdles of the grant
   * **Rosana**
     * Mandarin + FxR
+    * Mozilla Voice WebSite development
 
 ## Agenda (29/06/2020)
 
