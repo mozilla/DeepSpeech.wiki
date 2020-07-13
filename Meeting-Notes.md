@@ -1,5 +1,46 @@
 # DeepSpeech Weekly
 
+## Agenda (13/07/2020)
+
+* **Discussion**
+  * STT 0.8.0!
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Make machine translation from Firefox work with the quality estimation code
+  * **Eren**
+  * **Alex (Can't Make Meeting)**
+    * Docker support, building and publishing
+  * **Reuben**
+    * iOS CI
+    * 0.8.0 documentation
+  * **Tilman (PTO)**
+    * Training 1.0.0 model
+  * **Kelly**
+    * Reworking for the ∞th time developer OKR's with David on his request 
+    * Foundation for the National Institutes of Health (FNIH)
+      * Met with FNIH to discuss inclusion of dysarthria speech into Common Voice
+      * Reviewing proposal by FNIH to join a grant working on collecting/opening dysarthria speech
+    * LANGEQ-2020 Proposal
+      * Talked with Bangor about a LANGEQ-2020 coalition
+      * Started the process of applying for a LANGEQ-2020 grant to fund CV + DS work
+    * OpenWRT
+      * Met with OpenWRT to discuss Deep Speech integration
+      * Following up with legal nd BizDev on work with OpenWRT
+      * Trying to read the tea leaves of Mozilla history with OpenWRT
+      * Setting up a meeting with Kathy on Mozilla's history with OpenWRT
+      * Setting up a meeting with David on Mozilla's history with OpenWRT
+    * Bergamot
+      * Packaging server + model(s) as macOS application
+      * Creating 8-bit models from the pre-trained student models
+      * Updating the website with pointers to released NMT models
+    * SIFIS*HOME H2020 Grant
+      * Continuing the process of getting over the legal hurdles of the grant
+  * **Rosana**
+    * FxR UX for model integration done
+    * Mozilla Voice WebSite development
+    * Product research
+
 ## Agenda (06/07/2020)
 
 * **Discussion**
