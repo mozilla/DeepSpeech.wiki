@@ -14,6 +14,7 @@
     * Implementing parallel wavegan
     * Training a (parallel wavegan) model 
     * Working on tflite export of models
+    * Working with contributors on multi-voice model
   * **Alex (Can't Make Meeting)**
     * Docker support, building and publishing
   * **Reuben**
