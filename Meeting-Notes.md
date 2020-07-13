@@ -11,6 +11,7 @@
   * **Abhishek**
     * Make machine translation from Firefox work with the quality estimation code
   * **Eren**
+    * 
   * **Alex (Can't Make Meeting)**
     * Docker support, building and publishing
   * **Reuben**
@@ -96,6 +97,9 @@
   * STT 1.0.0 training
 
 * **Review of on-going work**
+  * **Rosana**
+    * Working on product opourtunities research
+    * Working on model backend host
   * **Abhishek**
     * Reproducing Firefox's machine translation workflow with newer marian-server 
     * Make machine translation from Firefox work with the quality estimation code
