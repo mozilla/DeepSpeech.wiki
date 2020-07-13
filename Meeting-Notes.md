@@ -11,7 +11,9 @@
   * **Abhishek**
     * Make machine translation from Firefox work with the quality estimation code
   * **Eren**
-    * 
+    * Implementing parallel wavegan
+    * Training a (parallel wavegan) model 
+    * Working on tflite export of models
   * **Alex (Can't Make Meeting)**
     * Docker support, building and publishing
   * **Reuben**
