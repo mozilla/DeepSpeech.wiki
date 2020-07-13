@@ -4,6 +4,8 @@
 
 * **Discussion**
   * STT 0.8.0!
+    * Docker support, building and publishing
+    * 
 
 * **Review of on-going work**
   * **Abhishek**
