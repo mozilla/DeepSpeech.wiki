@@ -103,7 +103,7 @@ This requires integration with your system, and the same answer as above applies
 
 ### What is the process of making "custom trained DeepSpeech engines" available to the end user on web, Android apps and iOS apps?
 
-Being able to produce real-time inference speed requires GPU access, so as of now, we don't have a proper solution for the Web. Android apps and iOS also require proper babysitting, but targetting those efficiently mostly depends on TensorFlow Lite, which is being tracked in https://github.com/mozilla/DeepSpeech/issues/1224.
+Use TFLite for Android and iOS. Currently we don't have a good answer for TFLite. Last attempt that was made to leverage TensorFlowJS got blocked by missing support for some of the operations used in our graph (e.g. LSTM). Any explorations into testing TensorFlowJS again are welcome, feel free to open an issue to share your results or track your progress.
 
 ### In what form (java lib, C lib, javascript, objectiveC, ...) is the "recognition engine" integrated into the mobile apps?
 
