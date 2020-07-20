@@ -16,8 +16,7 @@
   * **Eren**
     * Implementing parallel wavegan
     * Trained a parallel wavegan model (High quality but a bit slow)
-    * Working with contributors on multi-voice model
-    * Refactoring TTS repo
+    * Refactoring TTS repo to be more python like
   * **Alex**
     * Butter Fuss!
     * Review iOS PR
