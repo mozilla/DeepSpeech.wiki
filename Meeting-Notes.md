@@ -25,7 +25,7 @@
   * **Reuben**
     * iOS CI!
     * Writing Android app + DS TFLite + microphone streaming tutorial for 1.0
-  * **Tilman (PTO)**
+  * **Tilman**
     * Training 1.0.0 model
     * Evaluation 1.0.0 trainings
     * Common Voice imports
