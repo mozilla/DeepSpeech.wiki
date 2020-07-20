@@ -5,6 +5,7 @@
 * **Discussion**
   * STT 0.8.0!
     * iOS CI!
+    * Remaining iOS issues
     * .NET Can not import DeepSpeech NuGet package
 
 * **Review of on-going work**
