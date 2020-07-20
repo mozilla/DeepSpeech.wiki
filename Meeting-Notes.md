@@ -15,7 +15,7 @@
     * Initial investigation of word alignment information returned by Bergamot rest-server
   * **Eren**
     * Implementing parallel wavegan
-    * Training a (parallel wavegan) model 
+    * Trained a parallel wavegan model (High quality but a bit slow)
     * Working with contributors on multi-voice model
     * Refactoring TTS repo
   * **Alex**
