@@ -1,5 +1,58 @@
 # DeepSpeech Weekly
 
+## Agenda (20/07/2020)
+
+* **Discussion**
+  * STT 0.8.0!
+    * iOS CI!
+    * .NET Can not import DeepSpeech NuGet package
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Tested Bergamot Rest server integration with Firefox on Mac machine
+    * Global Data Privacy training
+    * Initial investigation of word alignment information returned by Bergamot rest-server
+  * **Eren**
+    * Implementing parallel wavegan
+    * Training a (parallel wavegan) model 
+    * Working with contributors on multi-voice model
+    * Refactoring TTS repo
+  * **Alex**
+    * Butter Fuss!
+    * Review iOS PR
+    * cuDNN mystery
+  * **Reuben**
+    * iOS CI!
+    * Writing Android app + DS TFLite + microphone streaming tutorial for 1.0
+  * **Tilman (PTO)**
+    * Training 1.0.0 model
+    * Evaluation 1.0.0 trainings
+    * Common Voice imports
+  * **Kelly**
+    * Reworking for the ∞th time developer OKR's with David on his request 
+    * Foundation for the National Institutes of Health (FNIH)
+      * Reviewing proposal by FNIH to join a grant working on collecting/opening dysarthria speech
+      * Trying to setup a new meeting with FNIH
+    * LANGEQ-2020 Proposal
+      * Talked with Bangor about a LANGEQ-2020 coalition
+      * Started the process of applying for a LANGEQ-2020 grant to fund CV + DS work
+      * Started on writing the proposal
+    * OpenWRT
+      * Met with OpenWRT to discuss Deep Speech integration
+      * Following up with legal nd BizDev on work with OpenWRT
+      * Trying to read the tea leaves of Mozilla history with OpenWRT
+    * Bergamot
+      * Packaging server + model(s) as macOS application!
+      * Creating demo for Bergamot 18th Month Review
+      * Creating Demo and Integration Presentation for Bergamot 18th Month Review
+      * Creating Dissemination and Exploitation Presentation for Bergamot 18th Month Review
+      * Writing Bergamot Periodic Report for Bergamot 18th Month Review
+    * SIFIS*HOME H2020 Grant
+      * Continuing the process of getting over the legal hurdles of the grant
+  * **Rosana**
+    * Mozilla Voice WebSite development
+    * Product research
+
 ## Agenda (13/07/2020)
 
 * **Discussion**
