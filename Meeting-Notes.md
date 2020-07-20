@@ -21,6 +21,7 @@
     * Butter Fuss!
     * Review iOS PR
     * cuDNN mystery
+    * Finished Docker work!
   * **Reuben**
     * iOS CI!
     * Writing Android app + DS TFLite + microphone streaming tutorial for 1.0
