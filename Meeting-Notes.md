@@ -50,7 +50,7 @@
       * Writing Bergamot Periodic Report for Bergamot 18th Month Review
     * SIFIS*HOME H2020 Grant
       * Continuing the process of getting over the legal hurdles of the grant
-  * **Rosana**
+  * **Rosana (PTO)**
     * Mozilla Voice WebSite development
     * Product research
 
