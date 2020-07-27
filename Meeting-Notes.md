@@ -6,7 +6,7 @@
   * STT 0.8.0
     * [Add BuildFromBuffer init variant for Java binding](https://github.com/mozilla/DeepSpeech/issues/3152)
     * [Training Docker Image and Language Model Creation](https://github.com/mozilla/DeepSpeech/issues/3153)
-    * [Windows 10 uses DeepSpeech..](https://github.com/mozilla/DeepSpeech/issues/3167)
+    * [Windows 10 uses DeepSpeech...](https://github.com/mozilla/DeepSpeech/issues/3167)
   * CI Migration
   * LFS Migration
 
