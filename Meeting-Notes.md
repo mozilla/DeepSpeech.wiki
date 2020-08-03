@@ -1,5 +1,48 @@
 # DeepSpeech Weekly
 
+## Agenda (03/08/2020)
+
+* **Discussion**
+  * STT 0.8.0!
+  * STT 1.0.0
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Research on handling the markups
+  * **Eren**
+    * Discourse and GitHub issues
+    * Glow TTS experiments
+    * Documentation + Posts for 0.1.0
+  * **Alex**
+    * CI cleanup
+    * Dealing with Tensorflow bug
+  * **Reuben**
+    * Test of renaming
+    * Updating microphone streaming example
+  * **Tilman**
+    * Evaluation of newest augmentation runs
+    * Bug fixes in Snakepit client
+    * Documentation!
+  * **Kelly**
+    * Mozilla Machine Learning WebSite
+    * W3C Workshop on Web and Machine Learning
+      * Slides for Virtual W3C Workshop on Web and Machine Learning lecture
+      * Recording viddo of lecure for the W3C Workshop on Web and Machine
+    * Bergamot
+      * Preparing finances for the auditor
+        * Getting our financial consultant to review the finances
+        * Getting the Mozilla EU finance chief to review the finances
+        * Following up on the inevitable changes requested
+      * Getting legal/finance to (finally) pay the graphic designer
+    * Te Hiku Media
+      * Perfecting the contract legal setup to accept payment for STT/TTS work
+    * OpenWRT
+       * Following up with legal and BizDev on work with OpenWRT
+       * Setting up meeting with BizDev and OpenWRT 
+  * **Rosana**
+    * Mozilla Voice WebSite development
+    * Product research
+
 ## Agenda (27/07/2020)
 
 * **Discussion**
