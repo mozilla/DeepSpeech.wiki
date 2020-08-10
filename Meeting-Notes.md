@@ -16,7 +16,7 @@
   * **Alex**
     * CI cleanup
     * Dealing with Tensorflow bug
-    * Renaming
+    * Renaming!!!
   * **Reuben (PTO)**
   * **Tilman**
     * Evaluation of newest augmentation runs
