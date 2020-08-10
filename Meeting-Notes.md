@@ -1,5 +1,45 @@
 # DeepSpeech Weekly
 
+## Agenda (10/08/2020)
+
+* **Discussion**
+  * STT 0.8.1?
+  * STT 1.0.0
+
+* **Review of on-going work**
+  * **Abhishek**
+    * Research on handling the markups
+  * **Eren**
+    * Discourse and GitHub issues
+    * Glow TTS experiments
+    * Merging multi-speaker model
+  * **Alex**
+    * CI cleanup
+    * Dealing with Tensorflow bug
+    * Renaming
+  * **Reuben (PTO)**
+  * **Tilman**
+    * Evaluation of newest augmentation runs
+    * Librivox Data set
+    * Documentation!
+  * **Kelly**
+    * Mozilla Machine Learning WebSite
+    * Bergamot
+      * Preparing finances for the auditor
+        * Following up on financial consultant's requested changes
+        * Following up on Mozilla EU finance chief's requested changes
+        * Preparing time-sheets for myself for the financial consultant, Mozilla EU finance chief, auditor, and EU
+        * Preparing receipts for all Bergamot purchases for the last 18 months for the financial consultant, Mozilla EU finance chief, auditor, and EU
+      * Getting legal/finance to (finally) pay the graphic designer
+    * Te Hiku Media
+      * Writing the SoW for the contract legal setup to accept payment for STT/TTS work
+    * OpenWRT
+       * Following up with legal and BizDev on work with OpenWRT
+       * Meeting with BizDev and OpenWRT tomorrow
+  * **Rosana**
+    * Mozilla Voice WebSite development
+    * Product research
+
 ## Agenda (03/08/2020)
 
 * **Discussion**
